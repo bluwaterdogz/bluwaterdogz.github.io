@@ -6,7 +6,7 @@ $timeline-rail-left: -$space * 3;
 
 .story {
   display: grid;
-  gap: clamp($space * 6, 7vw, $space * 8);
+  gap: $space * 4;
   min-width: 0;
   width: 100%;
 
@@ -22,11 +22,12 @@ $timeline-rail-left: -$space * 3;
 
   h2 {
     @include section-heading;
-    margin-bottom: $space * 2;
+    margin-bottom: $space * 1.5;
   }
 
-  > p:last-child {
+  p {
     @include text;
+    max-width: none;
   }
 }
 
@@ -51,3 +52,7 @@ $timeline-rail-left: -$space * 3;
 
 
 .architectureSection > div { margin-top: $space * 3; }
+
+.copySubsection { margin-top: $space * 2;
+  h3 { @include subheading; margin-bottom: $space; }
+}

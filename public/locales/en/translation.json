@@ -50,7 +50,7 @@
       "scope": "Earlier roles included clinical-study tools at Faro Health and video streaming for Cams at Various Inc. ",
       "copy1": "I'm a full-stack software engineer with a strong foundation in frontend development and experience developing frontend applications, APIs, search functionality, and data-processing systems. My work spans search, analytics, data processing, APIs, and user interfaces across advertising technology, healthcare, and consumer platforms. I've also led frontend modernization efforts, working across teams to improve architecture, solve challenging technical problems, and deliver software that's reliable, scalable, and intuitive to use.",
       "copy2": "I built and refined search, filtering, pagination, autocomplete, CSV exports, statistics, cache behavior, ingestion tooling, and reporting workflows across Next.js, React, TypeScript, FastAPI, PostgreSQL, OpenSearch, Snowflake, Dagster, Redis, and AWS.",
-      "copy3": "The work regularly crossed frontend, backend, ETL, search, and infrastructure boundaries. I also fixed production issues, expanded test coverage, coordinated releases, brand reconciliation, and integrations across the frontend, Persona API, Content API, Video Brand Safety, ETL, and end-to-end testing repositories.",
+      "copy3": "The work regularly crossed frontend, backend, ETL, search, and infrastructure boundaries. I also resolved production issues, expanded test coverage, coordinated releases, and contributed to data integration and entity reconciliation across repositories.",
       "copy4": "Before Mobian, I helped build Faro Health's clinical-study design platform, contributing frontend features, service integrations, testing, and delivery improvements.",
       "copy5": "Earlier at Various Inc., I led frontend modernization work for Cams, moving high-traffic real-time video and chat applications toward a more scalable React, TypeScript, Next.js, WebSocket, and Python platform.",
       "link": "View my experience",
@@ -305,6 +305,12 @@
     "technologies": "{{name}} technologies",
     "viewProject": "View {{name}}",
     "detail": {
+      "decisionFields": {
+        "constraint": "Constraint",
+        "approach": "Approach",
+        "tradeoffs": "Tradeoffs",
+        "outcome": "Outcome"
+      },
       "eyebrow": "Project",
       "back": "All projects",
       "additionalTechnologies": "Additional technologies"
@@ -369,220 +375,354 @@
       "stories": {
         "1": {
           "kicker": "Clinical-study product engineering",
-          "summary": "Full-stack feature development, reactive data synchronization, event sourcing, automated testing and deployment tooling for a clinical-study design platform.",
+          "summary": "Full-stack development for a clinical-study design platform built around reactive interfaces, CQRS and event sourcing.",
           "sections": {
+            "outcome": {
+              "content": "The work expanded clinical-study functionality, automated test coverage, and support for ongoing development."
+            },
             "overview": {
               "title": "Clinical-study design platform",
-              "content": "Contributed to the development of Faro Study Designer, a healthcare product used to plan, document and evaluate clinical protocols. Developed features across React interfaces, TypeScript services and PostgreSQL data models using CQRS and event sourcing."
+              "content": "Faro Study Designer supports the planning, documentation and evaluation of clinical study protocols. Development involved translating product requirements into functionality spanning the browser, application services and the underlying clinical-study data model. Worked across React, TypeScript, Node.js and PostgreSQL, contributing new features and maintaining existing functionality within an established event-sourced architecture. The work combined interactive product development with service integration, data modeling and automated testing."
             },
-            "contributions": {
-              "title": "Technical contributions",
+            "interfaces": {
+              "title": "Interactive and reactive interfaces",
+              "content": "Developed drag-and-drop interactions, complex forms and interactive visualization modules for study-design workflows. These interfaces needed to reflect changes to application data as well as respond to direct user interaction. Used reactive programming to manage asynchronous updates and keep the displayed state consistent with application data. Worked on new functionality and resolved defects in existing interfaces."
+            },
+            "domain": {
+              "title": "CQRS and event-sourced feature development",
+              "content": "Implemented features as vertical slices across an existing Command Query Responsibility Segregation (CQRS) and event-sourcing architecture. Work on an individual feature could involve changes to domain models, commands and command handlers for modifying application state, queries and query handlers for retrieving data, and the React interfaces that consumed those services. Contributed to the integration of these application layers rather than treating frontend and backend changes as separate features."
+            },
+            "systemDiagram": {
+              "title": "CQRS and event sourcing",
+              "description": "Conceptual illustration of separate write and read operations in an event-sourced application.",
               "nodes": {
-                "features": {
-                  "label": "Interactive interfaces",
-                  "detail": "Developed drag-and-drop functionality, complex forms and interactive visualization modules."
+                "frontend": {
+                  "label": "Frontend",
+                  "detail": "User interface"
                 },
-                "reactive": {
-                  "label": "Reactive data synchronization",
-                  "detail": "Used RxJS to synchronize application state with asynchronous data updates."
+                "commands": {
+                  "label": "Commands",
+                  "detail": "Submit changes"
                 },
-                "cqrs": {
-                  "label": "CQRS and event sourcing",
-                  "detail": "Developed commands, queries, handlers, domain models and service integrations as part of vertical feature slices."
+                "queries": {
+                  "label": "Queries",
+                  "detail": "Read current state"
                 },
-                "database": {
-                  "label": "Database development",
-                  "detail": "Designed and modified PostgreSQL data models, queries and migrations."
+                "eventStore": {
+                  "label": "Event store",
+                  "detail": "Recorded changes"
                 },
-                "versioning": {
-                  "label": "Versioning and auditing",
-                  "detail": "Contributed to study versioning, auditing and change-tracking functionality."
+                "projections": {
+                  "label": "Projections",
+                  "detail": "Read models"
+                }
+              },
+              "groups": {
+                "api": {
+                  "label": "Application service"
                 },
-                "testing": {
-                  "label": "Automated testing",
-                  "detail": "Developed unit, integration and frontend end-to-end tests."
-                },
-                "delivery": {
-                  "label": "Deployment workflows",
-                  "detail": "Migrated Jenkins workflows to GitHub Actions and maintained automated testing, build and deployment pipelines."
+                "persistence": {
+                  "label": "Persistence"
                 }
               }
+            },
+            "persistence": {
+              "title": "Data modeling, versioning and auditing",
+              "content": "Designed and modified PostgreSQL data models, wrote database queries and developed migrations as the application evolved. Clinical-study protocols change during the design process, so maintaining a record of revisions is an important part of the product. Contributed to the existing versioning and auditing functionality, working with the application mechanisms used to record changes to study data."
+            },
+            "contributions": {
+              "title": "Testing and delivery",
+              "nodes": {
+                "testing": {
+                  "label": "Unit and integration tests",
+                  "detail": "Developed automated tests alongside frontend and backend changes, covering individual units of application logic and interactions between application components."
+                },
+                "e2e": {
+                  "label": "Frontend end-to-end testing",
+                  "detail": "Contributed to Cypress tests for browser-based workflows, complementing lower-level tests with coverage of the application from the user interface."
+                },
+                "delivery": {
+                  "label": "CI/CD migration",
+                  "detail": "Migrated existing Jenkins scripts to GitHub Actions and implemented and modified workflows for automated testing, builds and deployments."
+                }
+              }
+            },
+            "engineering": {
+              "title": "Working across application boundaries",
+              "content": "Feature development required coordinating changes to the UI, application services and database rather than implementing each layer independently. Contributed across those boundaries, using the product’s existing architectural conventions while extending the functionality available to clinical-study designers. Automated tests and delivery workflows were part of that development work, alongside the application code itself."
             }
           }
         },
         "2": {
           "kicker": "Modernizing a real-time application",
-          "summary": "Technical leadership and frontend modernization for a high-traffic video streaming and interactive chat platform.",
+          "summary": "Led the frontend migration of a high-traffic live video and chat platform while continuing to develop its real-time product features.",
           "sections": {
             "overview": {
-              "title": "Frontend modernization",
-              "content": "Led the incremental modernization of Cams, migrating legacy JavaScript interfaces to React, TypeScript and Next.js while maintaining compatibility with existing services and product functionality. Established the frontend architecture, shared libraries, component organization and state management patterns."
+              "title": "Modernizing an established streaming platform",
+              "content": "Cams is a mature consumer platform combining live discovery, video playback, chat, public rooms and private interactive sessions. Led the frontend engineering team responsible for replacing legacy JavaScript interfaces backed by Perl services with a modern React and TypeScript application. The migration took place while the existing product remained in use, requiring new interfaces to preserve established product behavior and work with existing backend services throughout the transition."
+            },
+            "frontend": {
+              "title": "Frontend architecture and migration strategy",
+              "content": "Established the frontend architecture using React, TypeScript and Next.js, including the organization of components, shared libraries and application state. The application was migrated incrementally, page by page, rather than replaced in a single release. Developed modular adapters to maintain compatibility with legacy services, allowing modernized pages to be introduced while other areas of the platform continued to operate on the previous implementation. Coordinated frontend changes with the backend engineering team as the migration progressed."
+            },
+            "technicalDecisions": {
+              "title": "Technical decisions",
+              "items": {
+                "incrementalMigration": {
+                  "title": "Incremental frontend migration",
+                  "constraint": "Modernize a mature application while preserving the functionality of the product already in use.",
+                  "approach": "Migrate pages individually to React, TypeScript and Next.js, using modular adapters to maintain compatibility with existing services.",
+                  "tradeoffs": "Legacy and modern frontend implementations needed to coexist during the transition, requiring compatibility work and coordination across teams.",
+                  "outcome": "Completed the migration through incremental production releases."
+                }
+              }
+            },
+            "video": {
+              "title": "Live video and interactive sessions",
+              "content": "Developed frontend video playback and session interfaces using standard streaming and real-time communication technologies. Video playback was part of a wider set of interactive workflows involving live chat, room activity, session management and notifications. Implemented interfaces that reflected asynchronous updates during active sessions."
+            },
+            "state": {
+              "title": "Application state and reactive updates",
+              "content": "Used MobX to manage application state and RxJS to handle reactive data flows. A streaming product receives updates independently of user actions, including chat messages, notifications and changes to session state. Worked on the frontend behavior that brought these events together with user interactions, with particular attention to rendering performance, handling concurrent events, connection recovery and browser compatibility."
+            },
+            "systemDiagram": {
+              "title": "Real-time application concepts",
+              "description": "Conceptual illustration of video and interactive communication.",
+              "nodes": {
+                "streaming": {
+                  "label": "Media streaming",
+                  "detail": "Live video"
+                },
+                "events": {
+                  "label": "Real-time communication",
+                  "detail": "Interactive updates"
+                },
+                "interface": {
+                  "label": "User interface",
+                  "detail": "Video and chat"
+                }
+              }
             },
             "contributions": {
-              "title": "Real-time application development",
+              "title": "Key engineering responsibilities",
               "nodes": {
+                "legacy": {
+                  "label": "Legacy compatibility",
+                  "detail": "Implemented adapters for existing application services so the new frontend could be introduced incrementally."
+                },
                 "video": {
-                  "label": "Video playback",
-                  "detail": "Developed frontend video playback and session interfaces using HLS and Wowza streaming services."
+                  "label": "Streaming interfaces",
+                  "detail": "Developed video playback and interactive session functionality as part of the React application, integrating with the existing streaming backend."
                 },
                 "sessions": {
-                  "label": "Interactive sessions",
-                  "detail": "Developed WebSocket-driven interfaces for chat, private sessions, notifications and other real-time interactions."
-                },
-                "state": {
-                  "label": "State management",
-                  "detail": "Used MobX for application state and RxJS for reactive data synchronization."
+                  "label": "Real-time interactions",
+                  "detail": "Developed chat and session interfaces that responded to incoming WebSocket events as well as direct user input."
                 },
                 "performance": {
-                  "label": "Performance and reliability",
-                  "detail": "Improved rendering performance, event handling, connection recovery and browser compatibility."
-                },
-                "legacy": {
-                  "label": "Legacy integration",
-                  "detail": "Developed modular adapters to maintain compatibility throughout the migration."
+                  "label": "Browser behavior",
+                  "detail": "Worked on rendering efficiency, concurrent event handling, recovery from connection interruptions and consistent behavior across browsers."
                 }
               }
             },
             "leadership": {
-              "title": "Technical leadership",
-              "content": "Led a distributed frontend team of approximately ten engineers. Responsibilities included architectural decisions, technical planning, code reviews, mentoring, task delegation and coordination with backend engineering, product and design teams."
+              "title": "Technical leadership of a distributed team",
+              "content": "Led a distributed frontend team of approximately ten engineers. Established technical conventions, allocated ownership of different pages, delegated implementation work and reviewed code. Coordinated with designers and backend engineers to translate requirements into changes that fit both the existing product and the new frontend architecture. Mentored engineers and managed the technical planning needed to progress the migration while continuing to develop and maintain active product functionality."
             },
             "outcome": {
-              "content": "Completed the incremental frontend migration and deployed the modernized application to production."
+              "content": "Completed the frontend migration during the engagement, releasing the modernized application incrementally to production while maintaining compatibility with the existing product."
             }
           }
         },
         "3": {
           "kicker": "Public information and community participation",
-          "summary": "Custom WordPress development, public surveys and technical leadership for the San Anselmo General Plan Update.",
+          "summary": "Custom WordPress development and technical leadership for the San Anselmo General Plan Update, including resident surveys and two years of production maintenance.",
           "sections": {
             "overview": {
-              "title": "Public-information website",
-              "content": "Developed a responsive website providing residents with information about proposed changes to infrastructure, zoning, transportation and public spaces, along with surveys for community feedback."
+              "title": "A website for the General Plan Update",
+              "content": "The San Anselmo General Plan Update website provided a public resource for residents to learn about proposed changes to local infrastructure, zoning, transportation and public spaces. It brought together planning information, project updates and sustainability initiatives, with opportunities for residents to provide feedback. Led development of the website and its responsive presentation, translating the design into a public-facing WordPress application."
+            },
+            "theme": {
+              "title": "Custom WordPress theme and design system",
+              "content": "Developed a custom WordPress theme with reusable page templates and a shared design system. Worked from Figma designs supplied by a designer, implementing responsive layouts that could accommodate different types of planning information. The templates provided a consistent structure for presenting the project’s content across pages and screen sizes."
             },
             "contributions": {
-              "title": "Technical contributions",
+              "title": "Public-facing functionality",
               "nodes": {
-                "theme": {
-                  "label": "WordPress development",
-                  "detail": "Developed a custom theme, reusable page templates and a shared design system."
-                },
                 "surveys": {
-                  "label": "Public participation",
-                  "detail": "Implemented surveys and resident feedback functionality."
+                  "label": "Resident participation",
+                  "detail": "Implemented public surveys and feedback functionality, giving residents a way to respond to the planning information presented on the website."
                 },
                 "responsive": {
-                  "label": "Responsive design",
-                  "detail": "Translated Figma designs into responsive website layouts."
-                },
-                "leadership": {
-                  "label": "Technical leadership",
-                  "detail": "Recruited and led a team of developers."
-                },
-                "maintenance": {
-                  "label": "Production maintenance",
-                  "detail": "Managed deployment and maintained the website for two years."
+                  "label": "Design implementation",
+                  "detail": "Translated the supplied designs into responsive WordPress layouts, using the shared design system and page templates to maintain consistency."
                 }
               }
+            },
+            "leadership": {
+              "title": "Team leadership and project ownership",
+              "content": "Recruited and led a team of developers responsible for implementing the website. Coordinated the work of the team around the supplied designs, the custom theme and the public participation functionality. Managed deployment and continued to maintain the production website for two years after its launch."
             }
           }
         },
         "4": {
           "kicker": "Agency website development",
-          "summary": "Custom WordPress development, interactive features, frontend tooling and responsive design for a Bay Area design and development agency.",
+          "summary": "End-to-end development of a custom WordPress website, including responsive layouts, animated SVGs and frontend build tooling.",
           "sections": {
             "overview": {
-              "title": "Website development",
-              "content": "Developed a custom WordPress theme with reusable page templates and a shared design system. Collaborated with designers to implement responsive layouts, custom animations and interactive features."
+              "title": "A design and development agency website",
+              "content": "Launch Brigade is a web design and development agency based in the San Francisco Bay Area. Owned the development of the agency website, working directly with designers to translate their designs into responsive web pages. The project combined a custom WordPress theme for content presentation with custom interactive features that formed part of the site’s visual identity."
+            },
+            "theme": {
+              "title": "Theme and reusable design patterns",
+              "content": "Developed reusable WordPress page templates and a shared design system to organize the site’s layouts and styling. Implemented the responsive frontend around those templates, adapting the presentation to different screen sizes while maintaining the design across pages."
             },
             "contributions": {
-              "title": "Technical contributions",
+              "title": "Frontend implementation",
               "nodes": {
-                "theme": {
-                  "label": "Theme development",
-                  "detail": "Developed custom WordPress templates and responsive layouts."
-                },
                 "animations": {
-                  "label": "Interactive features",
-                  "detail": "Implemented custom animations and animated SVGs."
+                  "label": "Animation and SVG",
+                  "detail": "Developed custom animations, including animated SVG graphics, and implemented interactive features in collaboration with the designers."
                 },
                 "tooling": {
-                  "label": "Development tooling",
-                  "detail": "Established Webpack build tooling and SCSS styling architecture."
-                },
-                "ownership": {
-                  "label": "Project ownership",
-                  "detail": "Managed implementation, deployment and ongoing production maintenance."
+                  "label": "Build tooling",
+                  "detail": "Established the frontend build tooling using Webpack and implemented the styling architecture in SCSS. Owned the tooling alongside the theme and frontend implementation."
                 }
               }
+            },
+            "ownership": {
+              "title": "Development through production",
+              "content": "Held responsibility for the complete development project, from implementing the supplied designs and establishing the build tooling to deploying the WordPress site. Continued to handle production maintenance after deployment."
             }
           }
         },
         "5": {
-          "kicker": "Clinical-study analytics",
-          "summary": "A configurable analytics prototype for evaluating clinical-study costs, patient burden and blood collection volumes.",
+          "kicker": "Configurable clinical-study analytics",
+          "summary": "A proof of concept for analyzing clinical-study costs, patient burden and blood collection volumes through configurable reports.",
           "sections": {
             "overview": {
               "title": "Clinical-study analytics",
-              "content": "Designed and developed an analytics microservice using Python, Flask and Pandas. The prototype allowed users to configure reports and evaluate clinical-study metrics through an interactive dashboard."
+              "content": "Clinical-study design involves evaluating both the scientific requirements of a study and the practical implications of its protocol. Relevant metrics include the volume of blood collected from a patient over the course of a study, the estimated cost of study procedures, and the burden placed on participants. Designed and developed an independent analytics microservice to explore how existing Study Designer data could support configurable analysis of these metrics."
+            },
+            "modeling": {
+              "title": "Dimensional data modeling",
+              "content": "Collaborated with another engineer on the design of a star schema for clinical-study data. The dimensional model provided a basis for analyzing metrics across different aspects of a study, rather than relying on a separate predefined report for every combination of data. Developed the analytics proof of concept around that model."
+            },
+            "reporting": {
+              "title": "Configurable reports and data hierarchies",
+              "content": "The reporting interface allowed users to select the metrics and dimensions they wanted to analyze, apply filters, change grouping criteria and adjust the data hierarchy. The analytics service needed to support these different combinations dynamically, allowing users to change the scope and structure of their analysis without requiring a new report implementation for each configuration."
+            },
+            "systemDiagram": {
+              "title": "Analytics data flow",
+              "nodes": {
+                "interface": {
+                  "label": "Reporting interface",
+                  "detail": "Configure reports"
+                },
+                "analytics": {
+                  "label": "Analytics service",
+                  "detail": "Process report requests"
+                },
+                "data": {
+                  "label": "Source data",
+                  "detail": "Dimensional model"
+                }
+              }
             },
             "contributions": {
-              "title": "Technical contributions",
+              "title": "Analytics service implementation",
               "nodes": {
-                "modeling": {
-                  "label": "Data modeling",
-                  "detail": "Collaborated on the design of a star schema for clinical-study analytics."
+                "service": {
+                  "label": "Flask microservice",
+                  "detail": "Built the independent Python service from the ground up, implementing the analytics functionality consumed by the reporting interface."
                 },
                 "processing": {
-                  "label": "Data processing",
-                  "detail": "Used Pandas for statistical analysis, dataset joins, filtering, aggregation and data transformation."
+                  "label": "Pandas data processing",
+                  "detail": "Implemented dataset joins, statistical analysis, filtering and aggregation, transforming study data into results suitable for frontend visualizations."
                 },
-                "service": {
-                  "label": "Analytics service",
-                  "detail": "Developed a Flask microservice supporting configurable metrics, dimensions, filters, grouping and data hierarchies."
-                },
-                "evaluation": {
-                  "label": "Scalability evaluation",
-                  "detail": "Evaluated the suitability of a custom analytics implementation for processing data across clinical studies."
+                "configuration": {
+                  "label": "Dynamic analysis",
+                  "detail": "Implemented support for user-defined metrics, dimensions, filters, grouping and hierarchies within the analytics service."
+                }
+              }
+            },
+            "evaluation": {
+              "title": "Technical evaluation",
+              "content": "The proof of concept also evaluated whether a custom analytics implementation was suitable for the product’s longer-term requirements. Assessed the computational and memory requirements of performing configurable analyses at the intended data scale, balancing the flexibility of the approach against the demands of larger datasets."
+            },
+            "technicalDecisions": {
+              "title": "Technical decisions",
+              "items": {
+                "customAnalytics": {
+                  "title": "Evaluating a custom analytics implementation",
+                  "constraint": "Support configurable clinical-study analysis and assess whether a custom implementation could meet the intended data scale.",
+                  "approach": "Build an independent Flask and Pandas proof of concept using a dimensional data model, then evaluate its analytical capabilities and resource requirements.",
+                  "tradeoffs": "A custom solution offered flexible report configuration but required evaluating development effort, maintainability and scalability.",
+                  "outcome": "Demonstrated the prototype internally and used the scalability evaluation to inform the decision not to pursue a fully custom analytics solution."
                 }
               }
             },
             "outcome": {
-              "content": "Demonstrated the prototype to internal stakeholders. The evaluation informed the decision not to pursue a fully custom analytics implementation."
+              "content": "Demonstrated the working prototype internally. The scalability evaluation informed the decision not to pursue a fully custom analytics solution."
             }
           }
         },
         "6": {
           "kicker": "Organization-specific authentication",
-          "summary": "Single sign-on using Azure AD B2C, OAuth and SAML 2.0 for organizations using external identity providers.",
+          "summary": "Production single sign-on for Study Designer using Azure AD B2C and federation with external identity providers.",
           "sections": {
             "overview": {
+              "title": "Identity federation for Study Designer",
+              "content": "Implemented single sign-on for organizations using external identity providers. The work involved configuring identity federation and integrating authenticated access into the application."
+            },
+            "federation": {
+              "title": "OAuth and SAML integrations",
+              "content": "Implemented integrations using standard OAuth and SAML 2.0 protocols, supporting federated authentication for organizational users."
+            },
+            "policies": {
+              "title": "Custom Azure AD B2C policies",
+              "content": "Developed and maintained custom authentication policies using standard identity configuration tools, adapting the integration to different organizational authentication requirements."
+            },
+            "systemDiagram": {
               "title": "Identity federation",
-              "content": "Implemented single sign-on for Study Designer using Azure AD B2C, supporting Google authentication and integration with corporate identity providers."
+              "description": "Conceptual illustration of federated sign-in and application access.",
+              "nodes": {
+                "external": {
+                  "label": "External identity providers",
+                  "detail": "Federated sign-in"
+                },
+                "organization": {
+                  "label": "Organizational identities",
+                  "detail": "Enterprise sign-in"
+                },
+                "identity": {
+                  "label": "Identity federation",
+                  "detail": "Unified authentication"
+                },
+                "application": {
+                  "label": "Application",
+                  "detail": "Authenticated access"
+                }
+              }
             },
             "contributions": {
-              "title": "Technical contributions",
+              "title": "Application integration",
               "nodes": {
                 "identity": {
-                  "label": "Identity provider integration",
-                  "detail": "Configured OAuth and SAML 2.0 integrations."
-                },
-                "policies": {
-                  "label": "Custom authentication policies",
-                  "detail": "Developed custom XML policies, technical profiles, claims transformations and user journeys."
+                  "label": "Identity provider configuration",
+                  "detail": "Configured external identity provider integrations using standard federation protocols."
                 },
                 "provisioning": {
-                  "label": "Account provisioning",
-                  "detail": "Implemented account provisioning for users authenticating through external identity providers."
+                  "label": "Identity integration",
+                  "detail": "Integrated federated identities with application functionality."
                 },
                 "api": {
-                  "label": "API integration",
-                  "detail": "Integrated token-based authentication with application services."
+                  "label": "Application integration",
+                  "detail": "Implemented authenticated access using standard identity mechanisms."
                 }
               }
             },
             "outcome": {
-              "content": "Deployed the SSO implementation to production, extending the authentication options available to customer organizations."
+              "content": "Deployed the single sign-on implementation to production, enabling customer organizations to authenticate through their existing identity providers."
             }
           }
         },
@@ -598,11 +738,32 @@
         },
         "8": {
           "kicker": "Interactive 3D modeling",
-          "summary": "Frontend architecture and interactive 3D visualization for an additive-manufacturing product prototype.",
+          "summary": "Frontend architecture and browser-based interaction with complex lattice structures for an investor-facing additive-manufacturing MVP.",
           "sections": {
             "overview": {
-              "title": "Browser-based 3D modeling",
-              "content": "Developed the frontend architecture for an investor-facing MVP using React, TypeScript, Three.js and WebGL. Implemented camera controls, object selection, scaling and interactive interfaces for performing operations on complex lattice structures."
+              "title": "A browser-based 3D modeling prototype",
+              "content": "Metafold 3D is a cloud-based product for designing complex geometries for additive manufacturing, including lightweight lattice structures. Developed the frontend architecture for an investor-facing minimum viable product that allowed users to view and interact with these structures directly in the browser. The prototype combined a React and TypeScript interface with Three.js and WebGL for interactive 3D visualization."
+            },
+            "interaction": {
+              "title": "Interactive model exploration",
+              "content": "The frontend needed to support both inspecting a model and making changes to it. Implemented camera controls, object selection and scaling, along with interfaces for performing different operations on lattice structures. The work brought interactive 3D controls and the surrounding application interface together in the prototype."
+            },
+            "contributions": {
+              "title": "Frontend implementation",
+              "nodes": {
+                "architecture": {
+                  "label": "Application architecture",
+                  "detail": "Established the React and TypeScript frontend structure for the MVP."
+                },
+                "visualization": {
+                  "label": "3D visualization",
+                  "detail": "Integrated Three.js and WebGL to display and interact with complex lattice structures in the browser."
+                },
+                "controls": {
+                  "label": "Model interaction",
+                  "detail": "Implemented controls for camera movement, selection, scaling and other model operations."
+                }
+              }
             }
           }
         },
@@ -616,23 +777,45 @@
               "content": "Advertisers needed to search audience and channel records, apply filters, review historical data, and export results. Search behavior had to remain consistent across filtering, pagination, historical reporting, and exports."
             },
             "architecture": {
-              "title": "One search contract across the stack",
+              "title": "Search and reporting capabilities",
               "nodes": {
                 "interface": {
-                  "label": "React + Next.js",
+                  "label": "Search interface",
                   "detail": "Autocomplete, infinite scroll, date filters"
                 },
                 "api": {
-                  "label": "FastAPI",
+                  "label": "API development",
                   "detail": "Pagination and query contracts"
                 },
                 "search": {
-                  "label": "PostgreSQL + OpenSearch",
+                  "label": "Data retrieval",
                   "detail": "Historical data and indexed discovery"
                 },
                 "exports": {
-                  "label": "Caching and exports",
-                  "detail": "Cached reads and filter-aware CSV output"
+                  "label": "Reporting and exports",
+                  "detail": "Filter-aware CSV output"
+                }
+              }
+            },
+            "systemDiagram": {
+              "title": "Search and reporting concepts",
+              "description": "Conceptual illustration of search, exploration and reporting.",
+              "nodes": {
+                "records": {
+                  "label": "Source data",
+                  "detail": "Queryable records"
+                },
+                "search": {
+                  "label": "Search",
+                  "detail": "Find relevant records"
+                },
+                "interface": {
+                  "label": "Research interface",
+                  "detail": "Explore results"
+                },
+                "exports": {
+                  "label": "Reporting",
+                  "detail": "Export results"
                 }
               }
             },
@@ -646,8 +829,8 @@
                 },
                 "connect": {
                   "label": "Connect",
-                  "title": "Join APIs, indexes, and data stores",
-                  "content": "Integrated API, search, storage, and caching functionality to support consistent search behavior."
+                  "title": "Integrate search functionality",
+                  "content": "Developed and integrated search and reporting functionality to support consistent user-facing behavior."
                 },
                 "interact": {
                   "label": "Interact",
@@ -696,22 +879,22 @@
                 "dedupe": {
                   "label": "Dedupe",
                   "title": "Identify duplicates and reduce repeated processing",
-                  "content": "Deduplication and alias reconciliation reduced redundant processing while maintaining associations between alternate URLs and their canonical records."
+                  "content": "Implemented deduplication and data normalization to improve record consistency."
                 },
                 "classify": {
                   "label": "Classify",
                   "title": "Classify normalized content",
-                  "content": "Batch processing passed normalized metadata to downstream classification services."
+                  "content": "Contributed to metadata classification as part of data processing."
                 },
                 "persist": {
                   "label": "Persist",
                   "title": "Persist metadata and processing state",
-                  "content": "Improved metadata storage and reuse across services and improved processing-state tracking."
+                  "content": "Improved metadata storage and data consistency."
                 },
                 "recover": {
                   "label": "Recover",
                   "title": "Make failures diagnosable",
-                  "content": "Improved recovery from failed processing jobs and used CloudWatch logs to investigate failures."
+                  "content": "Improved processing reliability and operational diagnostics."
                 }
               }
             },
@@ -720,19 +903,41 @@
               "nodes": {
                 "urls": {
                   "label": "URL normalization",
-                  "detail": "Normalization, aliases, parsing, fallbacks"
+                  "detail": "Normalization and record matching"
                 },
                 "services": {
-                  "label": "Python services",
+                  "label": "Data processing",
                   "detail": "Batch processing and metadata persistence"
                 },
                 "serverless": {
-                  "label": "AWS serverless",
-                  "detail": "Asynchronous processing and job orchestration"
+                  "label": "Cloud processing",
+                  "detail": "Asynchronous workloads"
                 },
                 "diagnostics": {
-                  "label": "CloudWatch diagnostics",
+                  "label": "Observability",
                   "detail": "Logging, monitoring, and failure investigation"
+                }
+              }
+            },
+            "systemDiagram": {
+              "title": "Data processing pipeline",
+              "description": "Conceptual overview of data retrieval, processing, storage and access.",
+              "nodes": {
+                "retrieval": {
+                  "label": "Data retrieval",
+                  "detail": "Retrieve source records"
+                },
+                "etl": {
+                  "label": "ETL",
+                  "detail": "Transform and normalize data"
+                },
+                "persist": {
+                  "label": "Persistence",
+                  "detail": "Store processed records"
+                },
+                "api": {
+                  "label": "API",
+                  "detail": "Provide data access"
                 }
               }
             },
@@ -743,19 +948,19 @@
         },
         "11": {
           "kicker": "Connecting fragmented advertising data",
-          "summary": "Advertiser search, entity matching, reporting mappings, and exports across FreeWheel and Google Ad Manager.",
+          "summary": "Advertiser search, entity matching, reporting mappings and exports across external advertising platforms.",
           "sections": {
             "challenge": {
               "eyebrow": "The integration gap",
               "title": "Different platforms described the same business differently",
-              "content": "FreeWheel and Google Ad Manager used different identifiers, reporting structures, and naming conventions. Users still needed one predictable way to find advertisers, distinguish duplicates, map placements, and retrieve reporting data."
+              "content": "External advertising platforms use different identifiers, reporting structures and naming conventions. Users needed a consistent way to find advertisers, distinguish duplicate records, map placements and retrieve reporting data."
             },
             "architecture": {
               "title": "Reconcile before presenting",
               "nodes": {
                 "platforms": {
                   "label": "External platforms",
-                  "detail": "FreeWheel and Google Ad Manager"
+                  "detail": "Advertising data sources"
                 },
                 "resolution": {
                   "label": "Entity resolution",
@@ -763,11 +968,29 @@
                 },
                 "pipelines": {
                   "label": "Data pipelines",
-                  "detail": "Snowflake, Dagster, PostgreSQL, and reporting caches"
+                  "detail": "Data transformation and reporting"
                 },
                 "workflows": {
                   "label": "Product workflows",
                   "detail": "Search, galleries, mappings, and CSV exports"
+                }
+              }
+            },
+            "systemDiagram": {
+              "title": "Advertising data integration",
+              "description": "Conceptual illustration of integrating data from external sources.",
+              "nodes": {
+                "sources": {
+                  "label": "Advertising data providers",
+                  "detail": "Source records"
+                },
+                "integration": {
+                  "label": "Data integration",
+                  "detail": "Entity matching"
+                },
+                "workflows": {
+                  "label": "Reporting workflows",
+                  "detail": "Search and exports"
                 }
               }
             },
@@ -777,7 +1000,7 @@
                 "connect": {
                   "label": "Connect",
                   "title": "Integrate external ad systems",
-                  "content": "Built advertiser and reporting-entity search across FreeWheel and Google Ad Manager data."
+                  "content": "Built advertiser and reporting-entity search across external advertising data sources."
                 },
                 "reconcile": {
                   "label": "Reconcile",
@@ -787,12 +1010,12 @@
                 "sync": {
                   "label": "Sync",
                   "title": "Coordinate reporting data",
-                  "content": "Improved reporting caches and Dagster-managed data transformations involving Snowflake and PostgreSQL."
+                  "content": "Improved data transformations and reporting functionality."
                 },
                 "present": {
                   "label": "Present",
                   "title": "Build search, mapping, and export interfaces",
-                  "content": "Search results, galleries, mappings, and exports provided a common interface for data from both platforms."
+                  "content": "Search results, galleries, mappings and exports provided a common interface for data from multiple sources."
                 }
               }
             },
@@ -817,12 +1040,12 @@
                   "detail": "API contracts and service configuration improvements"
                 },
                 "pipelines": {
-                  "label": "ETL + Persona",
-                  "detail": "Reporting-cache synchronization and Python pipelines"
+                  "label": "Data processing",
+                  "detail": "ETL and reporting improvements"
                 },
                 "infrastructure": {
-                  "label": "AWS infrastructure",
-                  "detail": "Scheduled Lambda jobs, ingestion, and CloudWatch diagnostics"
+                  "label": "Cloud infrastructure",
+                  "detail": "Operational tooling and monitoring"
                 }
               }
             },
@@ -832,7 +1055,7 @@
                 "identify": {
                   "label": "Identify",
                   "title": "Trace issues across services",
-                  "content": "Investigated production failures across frontend applications, APIs, ETL, Persona services, and AWS infrastructure."
+                  "content": "Investigated production issues across application and infrastructure layers."
                 },
                 "improve": {
                   "label": "Improve",
@@ -847,12 +1070,12 @@
                 "monitor": {
                   "label": "Monitor",
                   "title": "Monitor production and investigate failures",
-                  "content": "Used CloudWatch logs and post-release checks to monitor scheduled jobs and investigate production failures."
+                  "content": "Used operational monitoring and post-release checks to investigate production issues."
                 }
               }
             },
             "outcome": {
-              "content": "The work included expanded test coverage, serverless processing improvements, framework security updates, service configuration fixes, ETL synchronization, and coordinated releases."
+              "content": "The work included expanded test coverage, infrastructure improvements, framework updates, data-processing improvements and coordinated releases."
             }
           }
         },
@@ -883,6 +1106,28 @@
                 "coverage": {
                   "label": "Regression coverage",
                   "detail": "Jest, Cypress, and Playwright validation"
+                }
+              }
+            },
+            "systemDiagram": {
+              "title": "Shared interface architecture",
+              "description": "The relationship between design tokens, reusable components, application data and product interfaces.",
+              "nodes": {
+                "tokens": {
+                  "label": "Design system",
+                  "detail": "Shared visual rules"
+                },
+                "api": {
+                  "label": "Application data",
+                  "detail": "API responses and frontend state"
+                },
+                "components": {
+                  "label": "Reusable components",
+                  "detail": "Reusable interaction patterns"
+                },
+                "interfaces": {
+                  "label": "Product interfaces",
+                  "detail": "Dashboards, tables, galleries and search"
                 }
               }
             },
@@ -918,14 +1163,14 @@
         }
       },
       "description": {
-        "1": "Full-stack development for clinical-study design, reactive interfaces, service integrations, testing and deployment tooling",
-        "2": "Technical leadership and frontend modernization for real-time video streaming, chat and interactive sessions",
-        "3": "Custom WordPress development, public surveys, technical leadership and production maintenance for a city planning website",
-        "4": "Custom WordPress development, responsive layouts, SVG animations and frontend build tooling for a design agency",
-        "5": "Configurable clinical-study analytics prototype using Python, Flask and Pandas",
-        "6": "Production SSO implementation using Azure AD B2C, OAuth and SAML 2.0",
+        "1": "Full-stack clinical-study design features, reactive interfaces, PostgreSQL data modeling, testing and deployment workflows",
+        "2": "Frontend architecture, technical leadership, incremental React and Next.js migration, live video and real-time session development",
+        "3": "Custom WordPress theme, public surveys, responsive design and technical leadership for a municipal planning website",
+        "4": "Custom WordPress development, SVG animations, responsive layouts and Webpack/SCSS build tooling for a design agency",
+        "5": "Independent Flask and Pandas analytics service for configurable clinical-study reporting and scalability evaluation",
+        "6": "Azure AD B2C identity federation, custom XML authentication policies, SAML and OAuth integrations, account provisioning and API authentication",
         "7": "Marketing-site implementation for an AI automotive inventory product",
-        "8": "Frontend architecture and interactive 3D visualization for an additive-manufacturing MVP",
+        "8": "React and Three.js frontend architecture, WebGL visualization and interactive operations on lattice structures",
         "9": "Search, filtering, analytics, and export improvements that made audience and channel discovery faster and more reliable",
         "10": "URL normalization, metadata processing, duplicate detection, and recovery tooling for asynchronous ingestion jobs",
         "11": "Reporting, entity search, campaign-control, and export workflows that connected advertising operations data",

@@ -6,12 +6,11 @@
   "homepage": "https://bluwaterdogz.github.io",
   "scripts": {
     "dev": "LAUNCH_EDITOR=cursor vite",
-    "build": "tsc -b && vite build && cp docs/index.html docs/404.html",
+    "build": "tsc -b && vite build && cp dist/index.html dist/404.html",
     "lint": "eslint .",
     "preview": "vite preview",
-    "deploy": "npm run build",
-    "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "storybook": "storybook dev --config-dir docs/storybook-config -p 6006",
+    "build-storybook": "storybook build --config-dir docs/storybook-config --output-dir docs/storybook"
   },
   "dependencies": {
     "animate.css": "^4.1.1",
@@ -53,10 +52,5 @@
     "vite": "^6.4.6",
     "vite-plugin-react-click-to-component": "^3.1.1",
     "vitest": "^3.0.8"
-  },
-  "eslintConfig": {
-    "extends": [
-      "plugin:storybook/recommended"
-    ]
   }
 }

@@ -1,0 +1,20 @@
+@use "../../../styles/mixins" as *;
+@use "../../../styles/variables" as *;
+
+.section { min-width: 0; display: flex; flex-direction: column; gap: $space * 3;
+  h2 { @include section-heading; }
+  h3 { @include subheading; }
+  p { @include text; }
+}
+.decision { display: flex; flex-direction: column; gap: $space * 2; min-width: 0; }
+.fields { display: flex; gap: $space * 2; align-items: stretch; }
+.field { flex: 1 1 0; min-width: 0; height: auto; overflow-wrap: anywhere;
+  h4 { @include lead; margin-bottom: $space * 2; }
+}
+@media (max-width: $small-screen) {
+  .fields { flex-wrap: wrap; }
+  .field { flex-basis: calc(50% - #{$space}); box-sizing: border-box; }
+}
+@media (max-width: $mobile-screen) {
+  .field { flex-basis: 100%; }
+}

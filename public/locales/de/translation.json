@@ -50,7 +50,7 @@
       "scope": "Frühere Tätigkeiten umfassten Tools für klinische Studien bei Faro Health und Video-Streaming für Cams bei Various Inc.",
       "copy1": "Ich bin Full-Stack-Softwareentwickler mit einem starken Frontend-Hintergrund und Erfahrung in der Entwicklung von Webanwendungen, APIs, Suchfunktionen und Datenverarbeitungssystemen. Meine Arbeit umfasst Suche, Analytik, Datenverarbeitung, APIs und Benutzeroberflächen in Werbetechnologie, Gesundheitswesen und Verbraucherplattformen. Zudem leitete ich Frontend-Modernisierungen und arbeitete teamübergreifend daran, Architekturen zu verbessern, komplexe technische Probleme zu lösen und zuverlässige, skalierbare und intuitive Software bereitzustellen.",
       "copy2": "Ich entwickelte und verbesserte Suche, Filter, Paginierung, Autovervollständigung, CSV-Exporte, Statistiken, Cache-Verhalten, Ingestion-Tools und Reporting-Abläufe mit Next.js, React, TypeScript, FastAPI, PostgreSQL, OpenSearch, Snowflake, Dagster, Redis und AWS.",
-      "copy3": "Meine Arbeit umfasste Frontend, Backend, ETL, Suche und Infrastruktur. Ich behob Produktionsfehler, erweiterte Testabdeckung, koordinierte Releases und arbeitete an Markenabgleichen und Integrationen zwischen Frontend-, Persona-API-, Content-API-, Video-Brand-Safety-, ETL- und End-to-End-Test-Repositories.",
+      "copy3": "Meine Arbeit umfasste Frontend, Backend, ETL, Suche und Infrastruktur. Ich behob Produktionsprobleme, erweiterte die Testabdeckung, koordinierte Releases und arbeitete repositoryübergreifend an Datenintegration und Entitätsabgleich.",
       "copy4": "Vor Mobian half ich beim Aufbau der Plattform für klinisches Studiendesign von Faro Health und trug Frontend-Funktionen, Service-Integrationen, Tests und Verbesserungen bei der Bereitstellung bei.",
       "copy5": "Zuvor leitete ich bei Various Inc. die Frontend-Modernisierung von Cams und migrierte stark genutzte Echtzeit-Video- und Chat-Anwendungen zu einer skalierbareren Plattform mit React, TypeScript, Next.js, WebSocket und Python.",
       "link": "Meinen Werdegang ansehen",
@@ -305,6 +305,12 @@
     "technologies": "Technologien von {{name}}",
     "viewProject": "{{name}} ansehen",
     "detail": {
+      "decisionFields": {
+        "constraint": "Rahmenbedingung",
+        "approach": "Ansatz",
+        "tradeoffs": "Abwägungen",
+        "outcome": "Ergebnis"
+      },
       "eyebrow": "Projekt",
       "back": "Alle Projekte",
       "additionalTechnologies": "Weitere Technologien"
@@ -508,19 +514,19 @@
               "title": "Ein einheitlicher Suchvertrag im gesamten Stack",
               "nodes": {
                 "interface": {
-                  "label": "React + Next.js",
+                  "label": "Suchoberfläche",
                   "detail": "Autovervollständigung, unendliches Scrollen, Datumsfilter"
                 },
                 "api": {
-                  "label": "FastAPI",
+                  "label": "API-Entwicklung",
                   "detail": "Paginierungs- und Abfrageverträge"
                 },
                 "search": {
-                  "label": "PostgreSQL + OpenSearch",
+                  "label": "Datenabfrage",
                   "detail": "Historische Daten und indizierte Suche"
                 },
                 "exports": {
-                  "label": "Redis + Streaming-Exporte",
+                  "label": "Berichte und Exporte",
                   "detail": "Schnelle Abfragen und CSV-Ausgabe mit aktiven Filtern"
                 }
               }
@@ -535,8 +541,8 @@
                 },
                 "connect": {
                   "label": "Verbinden",
-                  "title": "APIs, Indizes und Datenspeicher integrieren",
-                  "content": "Ich integrierte FastAPI-Services, PostgreSQL-Abfragen, OpenSearch-Indizes und Redis-Caching hinter einer gemeinsamen Suchschnittstelle."
+                  "title": "Suchoberfläche",
+                  "content": "Integrierte Such- und Reporting-Funktionen für konsistentes Anwendungsverhalten."
                 },
                 "interact": {
                   "label": "Interagieren",
@@ -595,12 +601,12 @@
                 "persist": {
                   "label": "Speichern",
                   "title": "Metadaten und Verarbeitungsstatus speichern",
-                  "content": "Ich verbesserte die Speicherung und Wiederverwendung von Metadaten zwischen Diensten und pflegte Kontrollpunkte zur Fortschrittsverfolgung."
+                  "content": "Verbesserte Datenspeicherung und Datenkonsistenz."
                 },
                 "recover": {
                   "label": "Wiederherstellen",
                   "title": "Fehler besser diagnostizieren",
-                  "content": "Wiederholungsversuche und Kontrollpunkte halfen bei der Wiederherstellung fehlgeschlagener Jobs; CloudWatch-Logs erleichterten die Fehleranalyse."
+                  "content": "Verbesserte die Zuverlässigkeit der Verarbeitung und die Fehlerdiagnose."
                 }
               }
             },
@@ -612,15 +618,15 @@
                   "detail": "Normalisierung, Aliase, Parsing, Fallbacks"
                 },
                 "services": {
-                  "label": "Python-Dienste",
+                  "label": "Datenverarbeitung",
                   "detail": "Stapelverarbeitung und Metadatenspeicherung"
                 },
                 "serverless": {
-                  "label": "AWS Serverless",
-                  "detail": "Orchestrierung mit Lambda und SQS"
+                  "label": "Datenverarbeitung",
+                  "detail": "Asynchrone Verarbeitung"
                 },
                 "diagnostics": {
-                  "label": "CloudWatch-Diagnose",
+                  "label": "Betriebliche Überwachung",
                   "detail": "Protokollierung, Überwachung und Fehleranalyse"
                 }
               }
@@ -632,19 +638,19 @@
         },
         "11": {
           "kicker": "Fragmentierte Werbedaten integrieren",
-          "summary": "Werbetreibendensuche, Entitätsabgleich, Reporting-Zuordnungen und Exporte über FreeWheel und Google Ad Manager.",
+          "summary": "Werbetreibendensuche, Entitätsabgleich, Reporting-Zuordnungen und Exporte über externe Werbeplattformen.",
           "sections": {
             "challenge": {
               "eyebrow": "Die Integrationslücke",
               "title": "Verschiedene Plattformen beschrieben dasselbe Unternehmen unterschiedlich",
-              "content": "FreeWheel und Google Ad Manager verwendeten unterschiedliche Kennungen, Berichtsstrukturen und Namenskonventionen. Benutzer benötigten dennoch eine einheitliche Möglichkeit, Werbetreibende zu finden, Duplikate zu unterscheiden, Platzierungen zuzuordnen und Berichte abzurufen."
+              "content": "Externe Werbeplattformen verwenden unterschiedliche Kennungen, Berichtsstrukturen und Namenskonventionen. Benutzer benötigen eine einheitliche Suche und konsistente Berichte."
             },
             "architecture": {
               "title": "Vor der Darstellung abgleichen",
               "nodes": {
                 "platforms": {
                   "label": "Externe Plattformen",
-                  "detail": "FreeWheel und Google Ad Manager"
+                  "detail": "Externe Werbeplattformen"
                 },
                 "resolution": {
                   "label": "Entitätsauflösung",
@@ -652,7 +658,7 @@
                 },
                 "pipelines": {
                   "label": "Datenpipelines",
-                  "detail": "Snowflake, Dagster, PostgreSQL und Reporting-Caches"
+                  "detail": "Datenverarbeitung"
                 },
                 "workflows": {
                   "label": "Produktabläufe",
@@ -666,7 +672,7 @@
                 "connect": {
                   "label": "Verbinden",
                   "title": "Externe Werbesysteme integrieren",
-                  "content": "Ich entwickelte die Suche nach Werbetreibenden und Berichtsentitäten über Daten von FreeWheel und Google Ad Manager."
+                  "content": "Entwickelte die Suche nach Werbetreibenden und Berichtsentitäten über externe Datenquellen."
                 },
                 "reconcile": {
                   "label": "Abgleichen",
@@ -676,7 +682,7 @@
                 "sync": {
                   "label": "Synchronisieren",
                   "title": "Berichtsdaten koordinieren",
-                  "content": "Ich verbesserte Reporting-Caches und mit Dagster verwaltete Datentransformationen mit Snowflake und PostgreSQL."
+                  "content": "Verbesserte Datentransformationen und Reporting-Funktionen."
                 },
                 "present": {
                   "label": "Darstellen",
@@ -699,19 +705,19 @@
               "nodes": {
                 "frontend": {
                   "label": "Frontend",
-                  "detail": "Authentifizierte Cypress-Tests und erste Playwright-Abdeckung"
+                  "detail": "Erweiterte die Testabdeckung und verbesserte die Infrastruktur."
                 },
                 "apis": {
                   "label": "Anwendungs-APIs",
-                  "detail": "Authentifizierung, Verträge und Konfigurationskorrekturen"
+                  "detail": "API-Entwicklung"
                 },
                 "pipelines": {
-                  "label": "ETL + Persona",
-                  "detail": "Reporting-Cache-Synchronisierung und Python-Pipelines"
+                  "label": "Datenverarbeitung",
+                  "detail": "Datenverarbeitung"
                 },
                 "infrastructure": {
                   "label": "AWS-Infrastruktur",
-                  "detail": "Geplante Lambda-Jobs, Ingestion und CloudWatch-Diagnose"
+                  "detail": "Betriebliche Überwachung"
                 }
               }
             },
@@ -721,12 +727,12 @@
                 "identify": {
                   "label": "Identifizieren",
                   "title": "Probleme über Services hinweg verfolgen",
-                  "content": "Ich untersuchte Produktionsfehler im Frontend, in APIs, ETL, Persona-Services und AWS-Infrastruktur."
+                  "content": "Untersuchte Produktionsprobleme in Anwendung und Infrastruktur."
                 },
                 "improve": {
                   "label": "Verbessern",
                   "title": "Tests und Infrastruktur stärken",
-                  "content": "Authentifizierte Cypress-Tests, erste Playwright-Tests, geplante Lambda-Jobs und Konfigurationskorrekturen reduzierten das Release-Risiko."
+                  "content": "Erweiterte die Testabdeckung und verbesserte die Infrastruktur."
                 },
                 "release": {
                   "label": "Veröffentlichen",
@@ -736,7 +742,7 @@
                 "monitor": {
                   "label": "Überwachen",
                   "title": "Produktion überwachen und Fehler untersuchen",
-                  "content": "Mit CloudWatch-Logs und Prüfungen nach Releases überwachte ich geplante Jobs und untersuchte Produktionsfehler."
+                  "content": "Untersuchte Produktionsprobleme in Anwendung und Infrastruktur."
                 }
               }
             },

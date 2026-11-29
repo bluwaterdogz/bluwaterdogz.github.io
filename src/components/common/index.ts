@@ -21,3 +21,5 @@ export { PolyhedraBackground, type PolyhedraBackgroundProps } from "./polyhedron
 export { PositionedPolyhedron } from "./polyhedron/positioned-polyhedron";
 export { MeshBackground, type MeshBackgroundProps } from "./polyhedron/mesh-background";
 export { mutedBackgroundPreset, pageEndingPreset, individualGlowColors } from "./polyhedron/presets";
+
+export { SystemDiagram, type SystemDiagramProps, type DiagramNode, type DiagramEdge, type DiagramGroup } from "./system-diagram";

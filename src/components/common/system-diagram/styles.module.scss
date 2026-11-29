@@ -1,0 +1,43 @@
+@use "../../../styles/mixins" as *;
+@use "../../../styles/variables" as *;
+@use "../../../styles/colors" as *;
+
+.diagram { min-width: 0; display: flex; flex-direction: column; gap: $space * 2; }
+.viewport { max-width: 100%; overflow-x: auto; overscroll-behavior-inline: contain;
+  &:focus-visible { outline: 1px solid $primary-color; outline-offset: $space-sm; }
+}
+.canvas { --diagram-vertical: 1; position: relative; padding: $space * 3; box-sizing: border-box;
+  min-width: calc(var(--diagram-columns) * #{$space * 16} + (var(--diagram-columns) - 1) * #{$space * 3} + #{$space * 6});
+}
+.horizontal { --diagram-vertical: 0; }
+.grid { display: grid; position: relative; grid-template-columns: repeat(var(--diagram-columns), minmax(0, 1fr)); grid-template-rows: repeat(var(--diagram-rows), minmax(#{$space * 4}, auto)); gap: $space * 5 $space * 3; }
+.cell { min-width: 0; display: flex; justify-content: center; align-items: center; box-sizing: border-box; }
+.node { position: relative; z-index: 1; width: fit-content; max-width: min(100%, #{$content-width-mobile}); box-sizing: border-box; padding: $space * 1.5; overflow-wrap: anywhere; text-align: center; }
+.node .nodeTitle { @include small; font-weight: 600; color: $theme-text-color; }
+.node .nodeDetail { @include small; margin-top: $space-sm; max-width: $content-width-compact; }
+.items { gap: $space-sm; padding: 0; justify-content: center;
+  > li { flex: 1 1 $space * 8; min-width: 0; display: flex; }
+  > li > span { flex: 1; justify-content: center; white-space: normal; }
+}
+.node .items { margin-top: $space; }
+.connections { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+.edge { fill: none; stroke-width: 1; opacity: 0.8; stroke-linejoin: round; }
+.arrow { fill: none; stroke: $primary-color; stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
+.tealStop { stop-color: var(--accent); }
+.blueStop { stop-color: var(--accent-mid); }
+.purpleStop { stop-color: var(--highlight); }
+.edgeLabel { @include small; position: absolute; z-index: 2; transform: translate(-50%, -50%); max-width: $space * 14; text-align: center; overflow-wrap: anywhere; background: $theme-surface-color; padding: $space-sm; border-radius: $space-sm; }
+.externalLabel { position: static; display: block; transform: none; max-width: none; margin-top: $space * 2; }
+.group { position: absolute; border: 1px dashed $theme-border-color; border-radius: $space * 2; padding: $space; box-sizing: border-box; }
+.groupHeader { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: $space; min-width: 0;
+  h4 { @include small; font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+  .items { flex: 0 1 auto; }
+}
+.legend { display: flex; flex-wrap: wrap; gap: $space * 2;
+  > div { flex: 1 1 $space * 20; }
+  strong { @include small; font-weight: 600; } p { @include small; margin-top: $space-sm; }
+}
+@media (max-width: $small-screen) {
+  .canvas { --diagram-vertical: 1; }
+  .edgeLabel { position: static; display: block; transform: none; max-width: none; margin-top: $space; }
+}

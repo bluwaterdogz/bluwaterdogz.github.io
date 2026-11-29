@@ -50,7 +50,7 @@
       "scope": "Varasemad rollid hõlmasid kliiniliste uuringute tööriistu ettevõttes Faro Health ja video voogedastust ettevõttes Cams ettevõttes Various Inc.",
       "copy1": "Olen täisfunktsionaalne tarkvaraarendaja, kellel on tugevad teadmised esiotsa arenduses ning kogemusi esiotsa rakenduste, APIs, otsingufunktsioonide ja andmetöötlussüsteemide arendamisel. Minu töö hõlmab otsingut, analüütikat, andmetöötlust APIs ja kasutajaliideseid reklaamitehnoloogia, tervishoiu ja tarbijaplatvormide valdkonnas. Olen juhtinud ka esiotsa moderniseerimise jõupingutusi, töötades meeskondade vahel arhitektuuri täiustamise, keeruliste tehniliste probleemide lahendamise ning usaldusväärse, skaleeritava ja intuitiivselt kasutatava tarkvara loomise nimel.",
       "copy2": "Ma ehitasin ja täiustasin otsingu, filtreerimise, lehekülgimise, automaatse täitmise, CSV-eksportide, statistika, vahemälu käitumise, sisestamise tööriistade ja aruandluse töövooge platvormidel Next.js, React, TypeScript, FastAPI, PostgreSQL, OpenSearch, Snowflake, Dagster, Redis ja AWS.",
-      "copy3": "Töö ületas regulaarselt esiotsa, tagaotsa, ETL, otsingu ja infrastruktuuri piire. Samuti lahendasin tootmisprobleeme, laiendasin testimise ulatust, koordineerisin väljalaseid, brändide vastavusse viimist ja integratsioone esiotsa, Persona API, sisu API, Video Brand Safety, ETL ja otsast lõpuni testimise repositooriumide vahel.",
+      "copy3": "Töö hõlmas esi- ja tagarakendusi, ETL-i, otsingut ning taristut. Lahendasin tootmiskeskkonna probleeme, laiendasin testikatvust, koordineerisin väljalaskeid ning panustasin andmete integreerimisse ja üksuste võrdlemisse eri koodihoidlates.",
       "copy4": "Enne Mobian aitasin luua Faro Health kliiniliste uuringute disainiplatvormi, panustades esiotsa funktsioonidesse, teenuste integratsiooni, testimisse ja edastustööde täiustustesse.",
       "copy5": "Varem ettevõttes Various Inc. juhtisin Cams esiotsa moderniseerimistööd, viies suure liiklusega reaalajas video- ja vestlusrakendusi skaleeritavamale React, TypeScript, Next.js, WebSocket ja Python platvormile.",
       "link": "Vaata minu kogemust",
@@ -305,6 +305,12 @@
     "technologies": "{{name}} tehnoloogiad",
     "viewProject": "Vaade {{name}}",
     "detail": {
+      "decisionFields": {
+        "constraint": "Piirang",
+        "approach": "Lähenemine",
+        "tradeoffs": "Kompromissid",
+        "outcome": "Tulemus"
+      },
       "eyebrow": "Projekt",
       "back": "Kõik projektid",
       "additionalTechnologies": "Lisatehnoloogiad"
@@ -508,19 +514,19 @@
               "title": "Üks otsinguleping kogu pinus",
               "nodes": {
                 "interface": {
-                  "label": "React + Next.js",
+                  "label": "Otsinguliides",
                   "detail": "Automaatne täitmine, lõpmatu kerimine, kuupäevafiltrid"
                 },
                 "api": {
-                  "label": "FastAPI",
+                  "label": "API arendus",
                   "detail": "Lehekülgede ja päringulepingute"
                 },
                 "search": {
-                  "label": "PostgreSQL + OpenSearch",
+                  "label": "Andmete pärimine",
                   "detail": "Ajaloolised andmed ja indekseeritud avastused"
                 },
                 "exports": {
-                  "label": "Redis + voogedastuseksport",
+                  "label": "Aruanded ja eksport",
                   "detail": "Kiire lugemine ja filtriteadlik CSV-väljund"
                 }
               }
@@ -535,8 +541,8 @@
                 },
                 "connect": {
                   "label": "Ühenda",
-                  "title": "Liitu APIs, indeksite ja andmehoidlatega",
-                  "content": "Integreerisin jagatud otsingulepingu taha FastAPI teenused, PostgreSQL päringud, OpenSearch indeksid ja Redis vahemällu salvestamise."
+                  "title": "Otsinguliides",
+                  "content": "Integreeris otsingu- ja aruandlusfunktsioone ühtlase kasutajakogemuse tagamiseks."
                 },
                 "interact": {
                   "label": "Suhtle",
@@ -595,12 +601,12 @@
                 "persist": {
                   "label": "Püsi",
                   "title": "Säilita metaandmed ja töötlemise olek",
-                  "content": "Parandasin metaandmete salvestamist ja taaskasutamist teenuste vahel ning haldasin kontrollpunkte töötlemise edenemise jälgimiseks."
+                  "content": "Parandas andmete salvestamist ja kooskõla."
                 },
                 "recover": {
                   "label": "Taastumine",
                   "title": "Tee vead diagnoositavaks",
-                  "content": "Uuesti proovimised ja kontrollpunktid toetasid ebaõnnestunud töödest taastumist, samas kui CloudWatch logid aitasid uurida tõrkeid."
+                  "content": "Parandas töötluse töökindlust ja tõrgete diagnostikat."
                 }
               }
             },
@@ -612,15 +618,15 @@
                   "detail": "Normaliseerimine, aliased, parsimine, varuvariandid"
                 },
                 "services": {
-                  "label": "Python teenused",
+                  "label": "Andmetöötlus",
                   "detail": "Pakktöötlus ja metaandmete säilitamine"
                 },
                 "serverless": {
-                  "label": "AWS serverita",
-                  "detail": "Lambda ja SQS orkestreerimine"
+                  "label": "Andmetöötlus",
+                  "detail": "Asünkroonne töötlus"
                 },
                 "diagnostics": {
-                  "label": "CloudWatch diagnostika",
+                  "label": "Tööseire",
                   "detail": "Logimine, jälgimine ja rikete uurimine"
                 }
               }
@@ -632,19 +638,19 @@
         },
         "11": {
           "kicker": "Fragmenteeritud reklaamiandmete ühendamine",
-          "summary": "Reklaamija otsing, üksuste sobitamine, aruandluse kaardistused ja eksportimine FreeWheel ja Google Ad Manager vahel.",
+          "summary": "Reklaamijate otsing, üksuste sobitamine, aruandluse kaardistamine ja eksport välistelt reklaamiplatvormidelt.",
           "sections": {
             "challenge": {
               "eyebrow": "Integratsioonilõhe",
               "title": "Erinevad platvormid kirjeldasid sama ettevõtet erinevalt",
-              "content": "FreeWheel ja Google Ad Manager kasutasid erinevaid identifikaatoreid, aruandlusstruktuure ja nimetamiskonventsioone. Kasutajad vajasid endiselt ühte etteaimatavat viisi reklaamijate leidmiseks, duplikaatide eristamiseks, paigutuste kaardistamiseks ja aruandlusandmete hankimiseks."
+              "content": "Välised reklaamiplatvormid kasutavad erinevaid tunnuseid, aruandlusstruktuure ja nimetamisviise. Kasutajad vajavad ühtset otsingut ja aruandlust."
             },
             "architecture": {
               "title": "Enne esitamist leppige kokku",
               "nodes": {
                 "platforms": {
                   "label": "Välised platvormid",
-                  "detail": "FreeWheel ja Google Ad Manager"
+                  "detail": "Välised reklaamiplatvormid"
                 },
                 "resolution": {
                   "label": "Üksuse lahendus",
@@ -652,7 +658,7 @@
                 },
                 "pipelines": {
                   "label": "Andmekanalid",
-                  "detail": "Snowflake, Dagster, PostgreSQL ja aruandlusvahemälud"
+                  "detail": "Andmetöötlus"
                 },
                 "workflows": {
                   "label": "Toote töövood",
@@ -666,7 +672,7 @@
                 "connect": {
                   "label": "Ühenda",
                   "title": "Integreerige väliseid reklaamisüsteeme",
-                  "content": "Ma lõin reklaamija ja aruandlusüksuse otsingu FreeWheel ja Google Ad Manager andmete põhjal."
+                  "content": "Arendas reklaamijate ja aruandlusüksuste otsingut välistest andmeallikatest."
                 },
                 "reconcile": {
                   "label": "Lepita kokku",
@@ -676,7 +682,7 @@
                 "sync": {
                   "label": "Sünkroonimine",
                   "title": "Koordinaatide aruandlusandmed",
-                  "content": "Parandasin aruandluse vahemälusid ja Dagster-hallatud andmetransformatsioone, mis hõlmasid Snowflake ja PostgreSQL."
+                  "content": "Parandas andmete teisendamist ja aruandlusfunktsioone."
                 },
                 "present": {
                   "label": "Olevik",
@@ -699,19 +705,19 @@
               "nodes": {
                 "frontend": {
                   "label": "Esiosa",
-                  "detail": "Autentitud Cypress ja esialgne Playwright katvus"
+                  "detail": "Laiendas testikatvust ja parandas taristut."
                 },
                 "apis": {
                   "label": "Rakendus APIs",
-                  "detail": "Autentimine, lepingud ja konfiguratsiooniparandused"
+                  "detail": "API arendus"
                 },
                 "pipelines": {
-                  "label": "ETL + Persona",
-                  "detail": "Aruandluse vahemälu sünkroniseerimine ja Python torujuhtmed"
+                  "label": "Andmetöötlus",
+                  "detail": "Andmetöötlus"
                 },
                 "infrastructure": {
                   "label": "AWS infrastruktuur",
-                  "detail": "Ajastatud Lambda tööd, sisestamine ja CloudWatch diagnostika"
+                  "detail": "Tööseire"
                 }
               }
             },
@@ -721,12 +727,12 @@
                 "identify": {
                   "label": "Tuvastage",
                   "title": "Jälgimisprobleemid teenustes",
-                  "content": "Uurisin tootmistõrkeid esiotsa rakendustes, APIs, ETL, Persona teenustes ja AWS infrastruktuuris."
+                  "content": "Uuris tootmiskeskkonna probleeme rakenduste ja taristu kihtides."
                 },
                 "improve": {
                   "label": "Parandada",
                   "title": "Tugevdada teste ja infrastruktuuri",
-                  "content": "Autentitud Cypress katvus, esialgsed Playwright testid, ajastatud Lambda tööd ja konfiguratsiooniparandused vähendasid väljalaskeriski."
+                  "content": "Laiendas testikatvust ja parandas taristut."
                 },
                 "release": {
                   "label": "Väljalase",
@@ -736,7 +742,7 @@
                 "monitor": {
                   "label": "Monitor",
                   "title": "Jälgige tootmist ja uurige rikkeid",
-                  "content": "Kasutasin ajastatud tööde jälgimiseks ja tootmistõrgete uurimiseks CloudWatch logisid ja väljalaskejärgseid kontrolle."
+                  "content": "Uuris tootmiskeskkonna probleeme rakenduste ja taristu kihtides."
                 }
               }
             },

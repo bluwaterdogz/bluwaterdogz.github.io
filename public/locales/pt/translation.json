@@ -50,7 +50,7 @@
       "scope": "As funções anteriores incluíam ferramentas de estudo clínico em Faro Health e transmissão de vídeo para Cams em Various Inc.",
       "copy1": "Sou engenheiro de software full-stack com sólida experiência em frontend e no desenvolvimento de aplicações, APIs, busca e sistemas de processamento de dados. Meu trabalho abrange busca, análise, processamento de dados, APIs e interfaces para plataformas de publicidade, saúde e consumo. Também liderei iniciativas de modernização do frontend, trabalhando com diferentes equipes para aprimorar a arquitetura, resolver problemas técnicos complexos e entregar software confiável, escalável e fácil de usar.",
       "copy2": "Eu desenvolvi e aprimorei fluxos de trabalho de pesquisa, filtragem, paginação, preenchimento automático, exportação de CSV, estatísticas, comportamento de cache, ferramentas de ingestão e geração de relatórios em Next.js, React, TypeScript, FastAPI, PostgreSQL, OpenSearch, Snowflake, Dagster, Redis e AWS.",
-      "copy3": "O trabalho frequentemente abrangia as áreas de frontend, backend, ETL, busca e infraestrutura. Também corrigi problemas em produção, expandi a cobertura de testes, coordenei lançamentos, reconciliação de marca e integrações entre o frontend, Persona API, Conteúdo API, Video Brand Safety, ETL e repositórios de testes de ponta a ponta.",
+      "copy3": "Meu trabalho abrangeu frontend, backend, ETL, busca e infraestrutura. Também resolvi problemas em produção, ampliei a cobertura de testes, coordenei lançamentos e contribuí para a integração de dados e a conciliação de entidades entre repositórios.",
       "copy4": "Antes da Mobian, ajudei a construir a plataforma de design de estudos clínicos da Faro Health, contribuindo com funcionalidades de front-end, integrações de serviços, testes e melhorias de entrega.",
       "copy5": "Anteriormente na Various Inc., liderei o trabalho de modernização do frontend para Cams, migrando aplicativos de vídeo e bate-papo em tempo real de alto tráfego para uma plataforma mais escalável React, TypeScript, Next.js, WebSocket e Python.",
       "link": "Veja minha experiência",
@@ -305,6 +305,12 @@
     "technologies": "{{name}} tecnologias",
     "viewProject": "Visualizar {{name}}",
     "detail": {
+      "decisionFields": {
+        "constraint": "Restrição",
+        "approach": "Abordagem",
+        "tradeoffs": "Compromissos",
+        "outcome": "Resultado"
+      },
       "eyebrow": "Projeto",
       "back": "Todos os projetos",
       "additionalTechnologies": "Tecnologias adicionais"
@@ -508,19 +514,19 @@
               "title": "Um contrato de busca em toda a pilha",
               "nodes": {
                 "interface": {
-                  "label": "React + Next.js",
+                  "label": "Interface de pesquisa",
                   "detail": "Autocompletar, rolagem infinita, filtros de data"
                 },
                 "api": {
-                  "label": "FastAPI",
+                  "label": "Desenvolvimento de APIs",
                   "detail": "Contratos de paginação e consulta"
                 },
                 "search": {
-                  "label": "PostgreSQL + OpenSearch",
+                  "label": "Consulta de dados",
                   "detail": "Dados históricos e descoberta indexada"
                 },
                 "exports": {
-                  "label": "Redis + exportações de streaming",
+                  "label": "Relatórios e exportações",
                   "detail": "Leituras rápidas e saída CSV com reconhecimento de filtros."
                 }
               }
@@ -535,8 +541,8 @@
                 },
                 "connect": {
                   "label": "Conectar",
-                  "title": "Junte APIs, índices e armazenamentos de dados",
-                  "content": "Integrei serviços FastAPI, consultas PostgreSQL, índices OpenSearch e cache Redis por trás de um contrato de pesquisa compartilhado."
+                  "title": "Interface de pesquisa",
+                  "content": "Integrou recursos de pesquisa e relatórios para oferecer um comportamento consistente."
                 },
                 "interact": {
                   "label": "Interagir",
@@ -595,12 +601,12 @@
                 "persist": {
                   "label": "Persistir",
                   "title": "Persistir metadados e estado de processamento",
-                  "content": "Aprimorei o armazenamento e a reutilização de metadados em todos os serviços e mantive pontos de verificação para acompanhar o progresso do processamento."
+                  "content": "Aprimorou o armazenamento e a consistência dos dados."
                 },
                 "recover": {
                   "label": "Recuperar",
                   "title": "Tornar as falhas diagnosticáveis",
-                  "content": "As tentativas e os pontos de verificação permitiram a recuperação de trabalhos com falha, enquanto os registros CloudWatch ajudaram a investigar as falhas."
+                  "content": "Aprimorou a confiabilidade do processamento e o diagnóstico de falhas."
                 }
               }
             },
@@ -612,15 +618,15 @@
                   "detail": "Normalização, aliases, análise sintática, alternativas"
                 },
                 "services": {
-                  "label": "Python serviços",
+                  "label": "Processamento de dados",
                   "detail": "Processamento em lote e persistência de metadados"
                 },
                 "serverless": {
-                  "label": "AWS sem servidor",
-                  "detail": "Orquestração Lambda e SQS"
+                  "label": "Processamento de dados",
+                  "detail": "Processamento assíncrono"
                 },
                 "diagnostics": {
-                  "label": "CloudWatch diagnósticos",
+                  "label": "Monitoramento operacional",
                   "detail": "Registro, monitoramento e investigação de falhas"
                 }
               }
@@ -632,19 +638,19 @@
         },
         "11": {
           "kicker": "Conectando dados de publicidade fragmentados",
-          "summary": "Pesquisa de anunciantes, correspondência de entidades, mapeamentos de relatórios e exportações entre FreeWheel e Google Ad Manager.",
+          "summary": "Pesquisa de anunciantes, correspondência de entidades, mapeamento de relatórios e exportações de plataformas de publicidade externas.",
           "sections": {
             "challenge": {
               "eyebrow": "A lacuna de integração",
               "title": "Diferentes plataformas descreveram o mesmo negócio de maneiras distintas.",
-              "content": "FreeWheel e Google Ad Manager utilizavam identificadores, estruturas de relatório e convenções de nomenclatura diferentes. Os usuários ainda precisavam de uma maneira previsível de encontrar anunciantes, distinguir duplicados, mapear posicionamentos e recuperar dados de relatórios."
+              "content": "As plataformas de publicidade externas utilizam diferentes identificadores, estruturas de relatórios e convenções de nomenclatura. Os usuários precisam de pesquisas e relatórios consistentes."
             },
             "architecture": {
               "title": "Reconciliar antes de apresentar",
               "nodes": {
                 "platforms": {
                   "label": "Plataformas externas",
-                  "detail": "FreeWheel e Google Ad Manager"
+                  "detail": "Plataformas de publicidade externas"
                 },
                 "resolution": {
                   "label": "Resolução de entidade",
@@ -652,7 +658,7 @@
                 },
                 "pipelines": {
                   "label": "Fluxos de dados",
-                  "detail": "Snowflake, Dagster, PostgreSQL e caches de relatório"
+                  "detail": "Processamento de dados"
                 },
                 "workflows": {
                   "label": "Fluxos de trabalho do produto",
@@ -666,7 +672,7 @@
                 "connect": {
                   "label": "Conectar",
                   "title": "Integrar sistemas de publicidade externos",
-                  "content": "Eu criei uma busca por anunciantes e entidades de relatório nos dados de FreeWheel e Google Ad Manager."
+                  "content": "Desenvolveu a pesquisa de anunciantes e entidades de relatório em fontes de dados externas."
                 },
                 "reconcile": {
                   "label": "Conciliar",
@@ -676,7 +682,7 @@
                 "sync": {
                   "label": "Sincronizar",
                   "title": "Dados de relatórios coordenados",
-                  "content": "Aprimorei os caches de relatórios e as transformações de dados gerenciadas por Dagster envolvendo Snowflake e PostgreSQL."
+                  "content": "Aprimorou as transformações de dados e os recursos de relatórios."
                 },
                 "present": {
                   "label": "Presente",
@@ -699,19 +705,19 @@
               "nodes": {
                 "frontend": {
                   "label": "Front-end",
-                  "detail": "Autenticado Cypress e cobertura inicial Playwright"
+                  "detail": "Ampliou a cobertura de testes e aprimorou a infraestrutura."
                 },
                 "apis": {
                   "label": "Aplicação APIs",
-                  "detail": "Correções de autenticação, contratos e configuração."
+                  "detail": "Desenvolvimento de APIs"
                 },
                 "pipelines": {
-                  "label": "ETL + Persona",
-                  "detail": "Sincronização do cache de relatórios e pipelines Python"
+                  "label": "Processamento de dados",
+                  "detail": "Processamento de dados"
                 },
                 "infrastructure": {
                   "label": "AWS infraestrutura",
-                  "detail": "Tarefas Lambda agendadas, ingestão e diagnósticos CloudWatch"
+                  "detail": "Monitoramento operacional"
                 }
               }
             },
@@ -721,12 +727,12 @@
                 "identify": {
                   "label": "Identificar",
                   "title": "Rastrear problemas em todos os serviços",
-                  "content": "Investiguei falhas de produção em aplicações front-end, serviços APIs, ETL, Persona e infraestrutura AWS."
+                  "content": "Investigou problemas de produção nas camadas de aplicação e infraestrutura."
                 },
                 "improve": {
                   "label": "Melhorar",
                   "title": "Reforçar os testes e a infraestrutura.",
-                  "content": "A cobertura autenticada de Cypress, os testes iniciais de Playwright, os trabalhos Lambda agendados e as correções de configuração reduziram o risco de lançamento."
+                  "content": "Ampliou a cobertura de testes e aprimorou a infraestrutura."
                 },
                 "release": {
                   "label": "Liberar",
@@ -736,7 +742,7 @@
                 "monitor": {
                   "label": "Monitor",
                   "title": "Monitorar a produção e investigar falhas.",
-                  "content": "Utilizei os logs do CloudWatch e verificações pós-lançamento para monitorar tarefas agendadas e investigar falhas em produção."
+                  "content": "Investigou problemas de produção nas camadas de aplicação e infraestrutura."
                 }
               }
             },

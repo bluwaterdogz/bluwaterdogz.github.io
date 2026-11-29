@@ -10,7 +10,7 @@
       background: $theme-surface-color;
 
       &::before {
-        background: gradient(
+        @include linear-gradient(
           to top,
           $theme-surface-color,
           color-mix(in srgb, #{$theme-surface-color} 90%, transparent) 10%,

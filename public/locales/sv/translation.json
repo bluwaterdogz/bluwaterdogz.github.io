@@ -50,7 +50,7 @@
       "scope": "Tidigare roller inkluderade kliniska studieverktyg på Faro Health och videostreaming för Cams på Various Inc.",
       "copy1": "Jag är en fullstack-programvaruingenjör med en stark grund inom frontend-utveckling och erfarenhet av att utveckla frontend-applikationer, APIs, sökfunktioner och databehandlingssystem. Mitt arbete omfattar sökning, analys, databehandling, APIs och användargränssnitt inom reklamteknik, hälso- och sjukvård och konsumentplattformar. Jag har också lett moderniseringsarbete inom frontend och arbetat i team för att förbättra arkitekturen, lösa utmanande tekniska problem och leverera programvara som är tillförlitlig, skalbar och intuitiv att använda.",
       "copy2": "Jag byggde och förfinade sök, filtrering, paginering, autokomplettering, CSV-export, statistik, cachebeteende, inmatningsverktyg och rapporteringsarbetsflöden över Next.js, React, TypeScript, FastAPI, PostgreSQL, OpenSearch, Snowflake, Dagster, Redis och AWS.",
-      "copy3": "Arbetet överskred regelbundet gränser mellan frontend, backend, ETL, sök och infrastruktur. Jag åtgärdade även produktionsproblem, utökade testtäckningen, koordinerade releaser, varumärkesavstämning och integrationer över frontend, Persona API, innehåll API, Video Brand Safety, ETL och heltäckande testdatabaser.",
+      "copy3": "Arbetet omfattade frontend, backend, ETL, sökning och infrastruktur. Jag åtgärdade produktionsproblem, utökade testtäckningen, samordnade releaser och bidrog till dataintegration och entitetsavstämning mellan kodbaser.",
       "copy4": "Innan Mobian hjälpte jag till att bygga Faro Healths plattform för kliniska studier, och bidrog med frontend-funktioner, tjänsteintegrationer, testning och leveransförbättringar.",
       "copy5": "Tidigare på Various Inc. ledde jag moderniseringsarbetet för frontend för Cams, där jag flyttade applikationer för video och chatt i realtid med hög trafik mot en mer skalbar plattform för React, TypeScript, Next.js, WebSocket och Python.",
       "link": "Se min upplevelse",
@@ -305,6 +305,12 @@
     "technologies": "{{name}} teknologier",
     "viewProject": "Visa {{name}}",
     "detail": {
+      "decisionFields": {
+        "constraint": "Begränsning",
+        "approach": "Tillvägagångssätt",
+        "tradeoffs": "Avvägningar",
+        "outcome": "Resultat"
+      },
       "eyebrow": "Projekt",
       "back": "Alla projekt",
       "additionalTechnologies": "Ytterligare tekniker"
@@ -508,19 +514,19 @@
               "title": "Ett sökkontrakt över hela stacken",
               "nodes": {
                 "interface": {
-                  "label": "React + Next.js",
+                  "label": "Sökgränssnitt",
                   "detail": "Autofullständig, oändlig scrollning, datumfilter"
                 },
                 "api": {
-                  "label": "FastAPI",
+                  "label": "API-utveckling",
                   "detail": "Paginering och frågekontrakt"
                 },
                 "search": {
-                  "label": "PostgreSQL + OpenSearch",
+                  "label": "Datahämtning",
                   "detail": "Historiska data och indexerad upptäckt"
                 },
                 "exports": {
-                  "label": "Redis + strömmande export",
+                  "label": "Rapporter och export",
                   "detail": "Snabb läsning och filtermedveten CSV-utdata"
                 }
               }
@@ -535,8 +541,8 @@
                 },
                 "connect": {
                   "label": "Ansluta",
-                  "title": "Koppla APIs, index och datalager",
-                  "content": "Jag integrerade FastAPI-tjänster, PostgreSQL-frågor, OpenSearch-index och Redis-cachning bakom ett delat sökkontrakt."
+                  "title": "Sökgränssnitt",
+                  "content": "Integrerade sök- och rapporteringsfunktioner för konsekvent användarbeteende."
                 },
                 "interact": {
                   "label": "Påverka varandra",
@@ -595,12 +601,12 @@
                 "persist": {
                   "label": "Envisas",
                   "title": "Bevara metadata och bearbetningsstatus",
-                  "content": "Jag förbättrade lagring och återanvändning av metadata mellan tjänster och underhållde kontrollpunkter för att spåra bearbetningsförloppet."
+                  "content": "Förbättrade datalagring och datakonsistens."
                 },
                 "recover": {
                   "label": "Återvinna",
                   "title": "Gör fel diagnostiserbara",
-                  "content": "Återförsök och kontrollpunkter stödde återställning från misslyckade jobb, medan CloudWatch-loggar hjälpte till att undersöka fel."
+                  "content": "Förbättrade bearbetningens tillförlitlighet och feldiagnostik."
                 }
               }
             },
@@ -612,15 +618,15 @@
                   "detail": "Normalisering, alias, parsning, reservfunktioner"
                 },
                 "services": {
-                  "label": "Python tjänster",
+                  "label": "Databearbetning",
                   "detail": "Batchbearbetning och metadatapersistens"
                 },
                 "serverless": {
-                  "label": "AWS serverlös",
-                  "detail": "Lambda- och SQS-orkestrering"
+                  "label": "Databearbetning",
+                  "detail": "Asynkron bearbetning"
                 },
                 "diagnostics": {
-                  "label": "CloudWatch diagnostik",
+                  "label": "Driftövervakning",
                   "detail": "Loggning, övervakning och felutredning"
                 }
               }
@@ -632,19 +638,19 @@
         },
         "11": {
           "kicker": "Koppla samman fragmenterad annonsdata",
-          "summary": "Annonsörsökning, entitetsmatchning, rapporteringsmappningar och export över FreeWheel och Google Ad Manager.",
+          "summary": "Annonsörssökning, entitetsmatchning, rapporteringsmappning och export från externa annonsplattformar.",
           "sections": {
             "challenge": {
               "eyebrow": "Integrationsgapet",
               "title": "Olika plattformar beskrev samma verksamhet på olika sätt",
-              "content": "FreeWheel och Google Ad Manager använde olika identifierare, rapporteringsstrukturer och namngivningskonventioner. Användare behövde fortfarande ett förutsägbart sätt att hitta annonsörer, urskilja dubbletter, kartlägga placeringar och hämta rapporteringsdata."
+              "content": "Externa annonsplattformar använder olika identifierare, rapportstrukturer och namnkonventioner. Användare behöver konsekventa sökningar och rapporter."
             },
             "architecture": {
               "title": "Avstämma innan presentation",
               "nodes": {
                 "platforms": {
                   "label": "Externa plattformar",
-                  "detail": "FreeWheel och Google Ad Manager"
+                  "detail": "Externa annonsplattformar"
                 },
                 "resolution": {
                   "label": "Enhetsupplösning",
@@ -652,7 +658,7 @@
                 },
                 "pipelines": {
                   "label": "Datapipelines",
-                  "detail": "Snowflake, Dagster, PostgreSQL och rapporteringscacher"
+                  "detail": "Databearbetning"
                 },
                 "workflows": {
                   "label": "Produktarbetsflöden",
@@ -666,7 +672,7 @@
                 "connect": {
                   "label": "Ansluta",
                   "title": "Integrera externa annonssystem",
-                  "content": "Jag byggde sökningar efter annonsörer och rapporteringsenheter över FreeWheel och Google Ad Manager data."
+                  "content": "Utvecklade sökning efter annonsörer och rapporteringsentiteter från externa datakällor."
                 },
                 "reconcile": {
                   "label": "Förena",
@@ -676,7 +682,7 @@
                 "sync": {
                   "label": "Synkronisera",
                   "title": "Samordna rapporteringsdata",
-                  "content": "Jag förbättrade rapporteringscacher och Dagster-hanterade datatransformationer som involverade Snowflake och PostgreSQL."
+                  "content": "Förbättrade datatransformationer och rapporteringsfunktioner."
                 },
                 "present": {
                   "label": "Presentera",
@@ -699,19 +705,19 @@
               "nodes": {
                 "frontend": {
                   "label": "Gränssnitt",
-                  "detail": "Autentiserad Cypress och initial Playwright-täckning"
+                  "detail": "Utökade testtäckningen och förbättrade infrastrukturen."
                 },
                 "apis": {
                   "label": "Applikation APIs",
-                  "detail": "Autentisering, kontrakt och konfigurationsfixar"
+                  "detail": "API-utveckling"
                 },
                 "pipelines": {
-                  "label": "ETL + Persona",
-                  "detail": "Synkronisering av rapporteringscache och Python pipelines"
+                  "label": "Databearbetning",
+                  "detail": "Databearbetning"
                 },
                 "infrastructure": {
                   "label": "AWS infrastruktur",
-                  "detail": "Schemalagda Lambda-jobb, inmatning och CloudWatch-diagnostik"
+                  "detail": "Driftövervakning"
                 }
               }
             },
@@ -721,12 +727,12 @@
                 "identify": {
                   "label": "Identifiera",
                   "title": "Spåra problem över olika tjänster",
-                  "content": "Jag undersökte produktionsfel i frontend-applikationer, APIs, ETL, Persona tjänster och AWS infrastruktur."
+                  "content": "Undersökte produktionsproblem i applikations- och infrastrukturlager."
                 },
                 "improve": {
                   "label": "Förbättra",
                   "title": "Stärka tester och infrastruktur",
-                  "content": "Autentiserad Cypress-täckning, initiala Playwright-tester, schemalagda Lambda-jobb och konfigurationsfixar minskade risken för utgivning."
+                  "content": "Utökade testtäckningen och förbättrade infrastrukturen."
                 },
                 "release": {
                   "label": "Släppa",
@@ -736,7 +742,7 @@
                 "monitor": {
                   "label": "Övervaka",
                   "title": "Övervaka produktionen och utreda fel",
-                  "content": "Jag använde CloudWatch-loggar och kontroller efter lansering för att övervaka schemalagda jobb och undersöka produktionsfel."
+                  "content": "Undersökte produktionsproblem i applikations- och infrastrukturlager."
                 }
               }
             },

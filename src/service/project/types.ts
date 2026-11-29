@@ -13,7 +13,45 @@ export interface ProjectStory {
   sections: ProjectStorySection[];
 }
 
+export type DiagramColor = "teal" | "blue" | "purple";
+
+export interface DiagramSection {
+  id: string;
+  type: "diagram";
+  direction?: "horizontal" | "vertical";
+  nodes: {
+    id: string;
+    icon?: string;
+    color?: DiagramColor;
+    items?: string[];
+    level?: number;
+    column?: number;
+  }[];
+  edges: {
+    id?: string;
+    from: string;
+    to: string;
+    variant?: "solid" | "dashed";
+    direction?: "forward" | "bidirectional" | "none";
+  }[];
+  groups?: { id: string; nodes: string[]; items?: string[] }[];
+  showLegend?: boolean;
+}
+
+export type DecisionField = "constraint" | "approach" | "tradeoffs" | "outcome";
+
+export interface DecisionsSection {
+  id: string;
+  type: "decisions";
+  decisions: {
+    id: string;
+    fields: DecisionField[];
+  }[];
+}
+
 export type ProjectStorySection =
+  | DiagramSection
+  | DecisionsSection
   | {
       id: string;
       type: "challenge";
@@ -25,6 +63,7 @@ export type ProjectStorySection =
   | {
       id: string;
       type: "text";
+      subsections?: string[];
     }
   | {
       id: string;

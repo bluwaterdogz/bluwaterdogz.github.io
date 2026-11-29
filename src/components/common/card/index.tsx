@@ -4,7 +4,8 @@ import styles from "./styles.module.scss";
 interface CardAppearance {
   className?: string;
   style?: import("react").CSSProperties;
-  variant?: "project" | "feature";
+  variant?: "project" | "feature" | "colored";
+  tone?: "teal" | "blue" | "purple";
   artwork?: ReactNode;
   children?: ReactNode;
   artworkClassName?: string;
@@ -14,12 +15,12 @@ export type CardProps<E extends ElementType = "article"> = CardAppearance & { as
   Omit<ComponentPropsWithoutRef<E>, keyof CardAppearance | "as">;
 
 export const Card = <E extends ElementType = "article">({
-  as, variant = "feature", artwork, children, className = "",
+  as, variant = "feature", tone = "teal", artwork, children, className = "",
   artworkClassName = "", contentClassName = "", ...props
 }: CardProps<E>) => {
   const Component = as ?? "article";
   return (
-    <Component {...props} className={`${styles.card} ${styles[variant]} ${className}`}>
+    <Component {...props} className={`${styles.card} ${styles[variant]} ${variant === "colored" ? styles[tone] : ""} ${className}`}>
       {artwork != null && <div className={`${styles.artwork} ${artworkClassName}`}>{artwork}</div>}
       <div className={`${styles.content} ${contentClassName}`}>{children}</div>
     </Component>

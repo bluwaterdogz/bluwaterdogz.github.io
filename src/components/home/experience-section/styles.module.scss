@@ -17,7 +17,7 @@
   }
 
   @media (max-width: $mobile-screen) {
-    padding: $space * 5 $space * 3;
+    padding: $space * 4 $space * 3;
   }
 }
 
@@ -90,3 +90,9 @@
 }
 
 .eyebrow { @include eyebrow; margin-bottom: $space * 3; }
+
+@media (max-width: $mobile-screen) {
+  .content { gap: $space * 3; }
+  .eyebrow { margin-bottom: $space * 2; }
+  .lead { margin-block: $space * 1.5; }
+}

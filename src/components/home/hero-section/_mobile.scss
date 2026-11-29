@@ -66,7 +66,7 @@ $image-offset: clamp($space * 3, 6vw, $space * 9);
     .content h1 {
       @include title(clamp($title-size-small, 13vw, $title-size));
       align-self: end;
-      background: gradient(
+      @include linear-gradient(
         to right,
         $theme-text-color calc(20vw - #{$space * 2}),
         $paper calc(20vw - #{$space * 2})
@@ -135,4 +135,8 @@ $image-offset: clamp($space * 3, 6vw, $space * 9);
       display: none;
     }
   }
+  @media (max-width: $mobile-screen) {
+    .hero { padding-bottom: $space * 4; }
+  }
+
 }

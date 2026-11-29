@@ -50,7 +50,7 @@
       "scope": "以前の職務には、Faro Healthでの臨床研究ツールの開発や、Various Inc.でのCams向けビデオストリーミングの開発などがありました。",
       "copy1": "私はフロントエンド開発を強みとするフルスタックソフトウェアエンジニアで、フロントエンドアプリケーション、API、検索機能、データ処理システムの開発経験があります。広告技術、医療、コンシューマー向けプラットフォームで検索、分析、データ処理、API、ユーザーインターフェースを担当してきました。また、フロントエンドの刷新を主導し、チーム横断でアーキテクチャの改善、技術課題の解決、信頼性と拡張性を備えたソフトウェアの提供に取り組みました。",
       "copy2": "Next.js、React、TypeScript、FastAPI、PostgreSQL、OpenSearch、Snowflake、Dagster、Redis、およびAWSにわたる検索、フィルタリング、ページネーション、オートコンプリート、CSVエクスポート、統計、キャッシュ動作、取り込みツール、およびレポートワークフローを構築および改良しました。",
-      "copy3": "業務はフロントエンド、バックエンド、ETL、検索、インフラストラクチャの各分野に及びました。本番環境の問題修正、テストカバレッジの拡充、リリース調整、ブランド情報の照合に加え、フロントエンド、Persona API、Content API、Video Brand Safety、ETL、エンドツーエンドテストの各リポジトリ間で統合作業を行いました。",
+      "copy3": "業務はフロントエンド、バックエンド、ETL、検索、インフラストラクチャに及びました。本番環境の問題解決、テスト範囲の拡充、リリース調整、複数のリポジトリにわたるデータ統合とエンティティ照合にも携わりました。",
       "copy4": "Mobian以前は、Faro Healthの臨床試験設計プラットフォームの構築に携わり、フロントエンド機能、サービス統合、テスト、配信改善などに貢献しました。",
       "copy5": "以前、Various Inc.では、Camsのフロントエンド近代化作業を主導し、トラフィック量の多いリアルタイムのビデオおよびチャットアプリケーションを、より拡張性の高いReact、TypeScript、Next.js、WebSocket、およびPythonプラットフォームに移行させました。",
       "link": "私の経験を見る",
@@ -305,6 +305,12 @@
     "technologies": "{{name}}テクノロジー",
     "viewProject": "表示 {{name}}",
     "detail": {
+      "decisionFields": {
+        "constraint": "制約",
+        "approach": "アプローチ",
+        "tradeoffs": "トレードオフ",
+        "outcome": "成果"
+      },
       "eyebrow": "プロジェクト",
       "back": "すべてのプロジェクト",
       "additionalTechnologies": "追加技術"
@@ -508,19 +514,19 @@
               "title": "スタック全体にわたる検索契約が1つ",
               "nodes": {
                 "interface": {
-                  "label": "React + Next.js",
+                  "label": "検索インターフェース",
                   "detail": "オートコンプリート、無限スクロール、日付フィルター"
                 },
                 "api": {
-                  "label": "FastAPI",
+                  "label": "API 開発",
                   "detail": "ページネーションとクエリ契約"
                 },
                 "search": {
-                  "label": "PostgreSQL + OpenSearch",
+                  "label": "データ取得",
                   "detail": "履歴データとインデックス付き発見"
                 },
                 "exports": {
-                  "label": "Redis + ストリーミングエクスポート",
+                  "label": "レポートとエクスポート",
                   "detail": "高速読み取りとフィルター対応CSV出力"
                 }
               }
@@ -535,8 +541,8 @@
                 },
                 "connect": {
                   "label": "接続する",
-                  "title": "APIs、インデックス、およびデータストアを結合します。",
-                  "content": "私は共有検索契約の背後で、FastAPIサービス、PostgreSQLクエリ、OpenSearchインデックス、およびRedisキャッシングを統合しました。"
+                  "title": "検索インターフェース",
+                  "content": "一貫したユーザー体験を実現する検索・レポート機能を統合。"
                 },
                 "interact": {
                   "label": "交流する",
@@ -595,12 +601,12 @@
                 "persist": {
                   "label": "粘り強く",
                   "title": "メタデータと処理状態を永続化する",
-                  "content": "サービス間でのメタデータの保存と再利用を改善し、処理の進捗状況を追跡するためのチェックポイントを維持しました。"
+                  "content": "データ保存と整合性を改善。"
                 },
                 "recover": {
                   "label": "回復する",
                   "title": "故障の原因を特定できるようにする",
-                  "content": "再試行とチェックポイントは失敗したジョブからの復旧をサポートし、CloudWatch ログは障害の調査に役立った。"
+                  "content": "処理の信頼性と障害診断を改善。"
                 }
               }
             },
@@ -612,15 +618,15 @@
                   "detail": "正規化、エイリアス、構文解析、フォールバック"
                 },
                 "services": {
-                  "label": "Python サービス",
+                  "label": "データ処理",
                   "detail": "バッチ処理とメタデータの永続化"
                 },
                 "serverless": {
-                  "label": "AWS サーバーレス",
-                  "detail": "LambdaとSQSのオーケストレーション"
+                  "label": "データ処理",
+                  "detail": "非同期処理"
                 },
                 "diagnostics": {
-                  "label": "CloudWatch診断",
+                  "label": "運用監視",
                   "detail": "ログ記録、監視、および障害調査"
                 }
               }
@@ -632,19 +638,19 @@
         },
         "11": {
           "kicker": "断片化された広告データを接続",
-          "summary": "FreeWheelとGoogle Ad Manager間の広告主検索、エンティティマッチング、レポートマッピング、およびエクスポート。",
+          "summary": "外部広告プラットフォームの広告主検索、エンティティ照合、レポートのマッピングとエクスポート。",
           "sections": {
             "challenge": {
               "eyebrow": "統合ギャップ",
               "title": "異なるプラットフォームが同じビジネスを異なる形で説明していた",
-              "content": "FreeWheelとGoogle Ad Managerは、異なる識別子、レポート構造、および命名規則を使用していた。ユーザーは、広告主を見つけ、重複を区別し、掲載場所をマッピングし、レポートデータを取得するために、依然として予測可能な単一の方法を必要としていた。"
+              "content": "外部広告プラットフォームは異なる識別子、レポート構造、命名規則を使用します。ユーザーには一貫した検索とレポート機能が必要でした。"
             },
             "architecture": {
               "title": "提示する前に調整する",
               "nodes": {
                 "platforms": {
                   "label": "外部プラットフォーム",
-                  "detail": "FreeWheelとGoogle Ad Manager"
+                  "detail": "外部広告プラットフォーム"
                 },
                 "resolution": {
                   "label": "エンティティ解決",
@@ -652,7 +658,7 @@
                 },
                 "pipelines": {
                   "label": "データパイプライン",
-                  "detail": "Snowflake、Dagster、PostgreSQL、およびレポートキャッシュ"
+                  "detail": "データ処理"
                 },
                 "workflows": {
                   "label": "製品ワークフロー",
@@ -666,7 +672,7 @@
                 "connect": {
                   "label": "接続する",
                   "title": "外部広告システムを統合する",
-                  "content": "FreeWheelとGoogle Ad Managerのデータ全体にわたって、広告主と報告主体を検索する機能を構築しました。"
+                  "content": "外部データソースを対象とした広告主およびレポート対象の検索機能を開発。"
                 },
                 "reconcile": {
                   "label": "和解する",
@@ -676,7 +682,7 @@
                 "sync": {
                   "label": "同期",
                   "title": "報告データの調整",
-                  "content": "私はレポートキャッシュと、SnowflakeおよびPostgreSQLを含むDagster管理のデータ変換を改善しました。"
+                  "content": "データ変換とレポート機能を改善。"
                 },
                 "present": {
                   "label": "現在",
@@ -699,19 +705,19 @@
               "nodes": {
                 "frontend": {
                   "label": "フロントエンド",
-                  "detail": "認証済み Cypress および初期 Playwright カバレッジ"
+                  "detail": "テスト範囲を拡充し、インフラストラクチャを改善。"
                 },
                 "apis": {
                   "label": "アプリケーション APIs",
-                  "detail": "認証、契約、および設定の修正"
+                  "detail": "API 開発"
                 },
                 "pipelines": {
-                  "label": "ETL + Persona",
-                  "detail": "レポートキャッシュの同期とPythonパイプライン"
+                  "label": "データ処理",
+                  "detail": "データ処理"
                 },
                 "infrastructure": {
                   "label": "AWSインフラストラクチャ",
-                  "detail": "スケジュールされたLambdaジョブ、データ取り込み、およびCloudWatch診断"
+                  "detail": "運用監視"
                 }
               }
             },
@@ -721,12 +727,12 @@
                 "identify": {
                   "label": "識別する",
                   "title": "サービス全体にわたる問題の追跡",
-                  "content": "私は、フロントエンドアプリケーション、APIs、ETL、Personaサービス、およびAWSインフラストラクチャ全体にわたる本番環境の障害を調査しました。"
+                  "content": "アプリケーションとインフラストラクチャの本番環境における問題を調査。"
                 },
                 "improve": {
                   "label": "改善する",
                   "title": "検査とインフラを強化する",
-                  "content": "認証済みのCypressカバレッジ、初期のPlaywrightテスト、スケジュールされたLambdaジョブ、および構成の修正により、リリースリスクが軽減されました。"
+                  "content": "テスト範囲を拡充し、インフラストラクチャを改善。"
                 },
                 "release": {
                   "label": "リリース",
@@ -736,7 +742,7 @@
                 "monitor": {
                   "label": "モニター",
                   "title": "生産状況を監視し、不具合の原因を調査する",
-                  "content": "私はCloudWatchログとリリース後のチェックを使用して、スケジュールされたジョブを監視し、本番環境での障害を調査しました。"
+                  "content": "アプリケーションとインフラストラクチャの本番環境における問題を調査。"
                 }
               }
             },

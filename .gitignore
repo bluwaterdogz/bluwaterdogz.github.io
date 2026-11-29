@@ -27,3 +27,6 @@ dist-ssr
 
 # Generated bundle analysis
 bundle-stats.html
+
+# Generated local component documentation
+/docs/storybook/

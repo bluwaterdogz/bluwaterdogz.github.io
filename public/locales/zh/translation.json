@@ -50,7 +50,7 @@
       "scope": "早期的工作经历包括：在Faro Health公司负责临床研究工具，以及在Various Inc.公司负责Cams的视频流媒体服务。",
       "copy1": "我是一名全栈软件工程师，拥有扎实的前端开发基础，并具备开发前端应用、API、搜索功能和数据处理系统的经验。我的工作涵盖广告技术、医疗保健和消费者平台中的搜索、分析、数据处理、API 和用户界面。我也领导过前端现代化工作，与不同团队合作改进架构、解决技术难题，交付可靠、可扩展且易于使用的软件。",
       "copy2": "我构建并改进了 Next.js、React、TypeScript、FastAPI、PostgreSQL、OpenSearch、Snowflake、Dagster、Redis 和 AWS 的搜索、筛选、分页、自动完成、CSV 导出、统计、缓存行为、导入工具和报告工作流程。",
-      "copy3": "这项工作经常跨越前端、后端、ETL、搜索和基础设施等多个领域。我还负责修复生产问题、扩展测试覆盖范围、协调版本发布、品牌协调以及前端、Persona、API、内容API、Video Brand Safety、ETL和端到端测试库之间的集成。",
+      "copy3": "工作涵盖前端、后端、ETL、搜索和基础设施。我还解决了生产环境问题、扩大了测试覆盖范围、协调了版本发布，并参与跨代码库的数据集成和实体匹配。",
       "copy4": "在加入 Mobian 之前，我曾帮助构建 Faro Health 的临床研究设计平台，贡献了前端功能、服务集成、测试和交付改进。",
       "copy5": "之前在 Various Inc.，我领导了 Cams 的前端现代化工作，将高流量的实时视频和聊天应用程序迁移到更具可扩展性的 React、TypeScript、Next.js、WebSocket 和 Python 平台。",
       "link": "查看我的体验",
@@ -305,6 +305,12 @@
     "technologies": "{{name}} 技术",
     "viewProject": "查看 {{name}}",
     "detail": {
+      "decisionFields": {
+        "constraint": "约束",
+        "approach": "方案",
+        "tradeoffs": "权衡",
+        "outcome": "成果"
+      },
       "eyebrow": "项目",
       "back": "所有项目",
       "additionalTechnologies": "其他技术"
@@ -508,19 +514,19 @@
               "title": "整个堆栈的单一搜索合约",
               "nodes": {
                 "interface": {
-                  "label": "React + Next.js",
+                  "label": "搜索界面",
                   "detail": "自动完成、无限滚动、日期筛选"
                 },
                 "api": {
-                  "label": "FastAPI",
+                  "label": "API 开发",
                   "detail": "分页和查询合同"
                 },
                 "search": {
-                  "label": "PostgreSQL + OpenSearch",
+                  "label": "数据查询",
                   "detail": "历史数据和索引发现"
                 },
                 "exports": {
-                  "label": "Redis + 流式导出",
+                  "label": "报表和导出",
                   "detail": "快速读取和支持过滤器的 CSV 输出"
                 }
               }
@@ -535,8 +541,8 @@
                 },
                 "connect": {
                   "label": "连接",
-                  "title": "连接 APIs、索引和数据存储",
-                  "content": "我将 FastAPI 服务、PostgreSQL 查询、OpenSearch 索引和 Redis 缓存集成到共享搜索契约之后。"
+                  "title": "搜索界面",
+                  "content": "集成搜索与报表功能，确保面向用户的行为一致。"
                 },
                 "interact": {
                   "label": "相互影响",
@@ -595,12 +601,12 @@
                 "persist": {
                   "label": "坚持",
                   "title": "持久化元数据和处理状态",
-                  "content": "我改进了跨服务的元数据存储和重用，并维护了检查点以跟踪处理进度。"
+                  "content": "改进数据存储与一致性。"
                 },
                 "recover": {
                   "label": "恢复",
                   "title": "使故障可诊断",
-                  "content": "重试和检查点支持从失败的作业中恢复，而 CloudWatch 日志有助于调查故障。"
+                  "content": "提高处理可靠性并改进故障诊断。"
                 }
               }
             },
@@ -612,15 +618,15 @@
                   "detail": "规范化、别名、解析、回退"
                 },
                 "services": {
-                  "label": "Python 服务",
+                  "label": "数据处理",
                   "detail": "批量处理和元数​​据持久化"
                 },
                 "serverless": {
-                  "label": "AWS 无服务器",
-                  "detail": "Lambda 和 SQS 编排"
+                  "label": "数据处理",
+                  "detail": "异步处理"
                 },
                 "diagnostics": {
-                  "label": "CloudWatch 诊断",
+                  "label": "运行监控",
                   "detail": "日志记录、监控和故障调查"
                 }
               }
@@ -632,19 +638,19 @@
         },
         "11": {
           "kicker": "连接分散的广告数据",
-          "summary": "广告商搜索、实体匹配、报告映射以及跨 FreeWheel 和 Google Ad Manager 的导出。",
+          "summary": "跨外部广告平台的广告主搜索、实体匹配、报表映射和导出。",
           "sections": {
             "challenge": {
               "eyebrow": "整合差距",
               "title": "不同的平台对同一业务的描述各不相同。",
-              "content": "FreeWheel 和 Google Ad Manager 使用了不同的标识符、报告结构和命名规则。用户仍然需要一种可预测的方法来查找广告商、区分重复项、绘制广告位分布图以及检索报告数据。"
+              "content": "外部广告平台采用不同的标识符、报表结构和命名规则。用户需要一致的搜索和报表功能。"
             },
             "architecture": {
               "title": "提交前请核对清楚",
               "nodes": {
                 "platforms": {
                   "label": "外部平台",
-                  "detail": "FreeWheel 和 Google Ad Manager"
+                  "detail": "外部广告平台"
                 },
                 "resolution": {
                   "label": "实体解析",
@@ -652,7 +658,7 @@
                 },
                 "pipelines": {
                   "label": "数据管道",
-                  "detail": "Snowflake、Dagster、PostgreSQL 和报告缓存"
+                  "detail": "数据处理"
                 },
                 "workflows": {
                   "label": "产品工作流程",
@@ -666,7 +672,7 @@
                 "connect": {
                   "label": "连接",
                   "title": "整合外部广告系统",
-                  "content": "我构建了跨 FreeWheel 和 Google Ad Manager 数据的广告商和报告实体搜索。"
+                  "content": "开发了跨外部数据源的广告主及报表实体搜索功能。"
                 },
                 "reconcile": {
                   "label": "调和",
@@ -676,7 +682,7 @@
                 "sync": {
                   "label": "同步",
                   "title": "协调报告数据",
-                  "content": "我改进了报表缓存和 Dagster 管理的数据转换，涉及 Snowflake 和 PostgreSQL。"
+                  "content": "改进了数据转换和报表功能。"
                 },
                 "present": {
                   "label": "展示",
@@ -699,19 +705,19 @@
               "nodes": {
                 "frontend": {
                   "label": "前端",
-                  "detail": "已验证的 Cypress 和初始 Playwright 覆盖范围"
+                  "detail": "扩大测试覆盖范围并改进基础设施。"
                 },
                 "apis": {
                   "label": "应用程序 APIs",
-                  "detail": "身份验证、合约和配置修复"
+                  "detail": "API 开发"
                 },
                 "pipelines": {
-                  "label": "ETL + Persona",
-                  "detail": "报告缓存同步和 Python 管道"
+                  "label": "数据处理",
+                  "detail": "数据处理"
                 },
                 "infrastructure": {
                   "label": "AWS 基础设施",
-                  "detail": "计划的 Lambda 作业、数据摄取和 CloudWatch 诊断"
+                  "detail": "运行监控"
                 }
               }
             },
@@ -721,12 +727,12 @@
                 "identify": {
                   "label": "确认",
                   "title": "跨服务追踪问题",
-                  "content": "我调查了前端应用程序、APIs、ETL、Persona 服务和 AWS 基础设施的生产故障。"
+                  "content": "调查应用与基础设施各层的生产环境问题。"
                 },
                 "improve": {
                   "label": "提升",
                   "title": "加强检测和基础设施建设",
-                  "content": "经过身份验证的 Cypress 覆盖率、初始 Playwright 测试、计划的 Lambda 作业和配置修复降低了发布风险。"
+                  "content": "扩大测试覆盖范围并改进基础设施。"
                 },
                 "release": {
                   "label": "发布",
@@ -736,7 +742,7 @@
                 "monitor": {
                   "label": "监视器",
                   "title": "监控生产过程并调查故障",
-                  "content": "我使用 CloudWatch 日志和发布后检查来监控计划作业并调查生产故障。"
+                  "content": "调查应用与基础设施各层的生产环境问题。"
                 }
               }
             },

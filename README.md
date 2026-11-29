@@ -47,32 +47,26 @@ Then open the local URL shown in terminal (typically `http://localhost:5173`).
 ## Available Scripts
 
 - `npm run dev` - Start Vite dev server
-- `npm run build` - TypeScript compile + production build
+- `npm run build` - TypeScript compile + production build into `dist/`
 - `npm run preview` - Preview the production build locally
 - `npm run lint` - Run ESLint
-- `npm run storybook` - Start Storybook on port 6006
-- `npm run build-storybook` - Build static Storybook output
-- `npm run deploy` - Build production files into `docs/` for GitHub Pages on `main`
+- `npm run storybook` - Start the local catalogue using `docs/storybook-config` on port 6006
+- `npm run build-storybook` - Build the local catalogue into ignored `docs/storybook/`
 
 ## Build and Deploy
 
-GitHub Pages is set up to publish from the `main` branch using the `/docs` folder.
+Production builds go to the ignored `dist/` directory. The `docs/` directory is reserved for [project documentation](docs/README.md).
 
-Build and commit the site output:
+[GitHub Actions](.github/workflows/pages.yml) builds and deploys the site when source changes are pushed to `main`. You can also run the workflow manually from the Actions tab on `main`. Repository **Settings → Pages → Source** should be **GitHub Actions**.
+
+To validate locally:
 
 ```bash
-npm run deploy
-git add docs
-git commit -m "Deploy site"
-git push origin main
+npm run build
+npm run preview
 ```
 
-GitHub repository settings should be:
-
-- **Settings -> Pages -> Build and deployment**
-- **Source:** `Deploy from a branch`
-- **Branch:** `main`
-- **Folder:** `/docs`
+Do not commit generated output. See [Build and deployment](docs/deployment.md) for the workflow and hosting details.
 
 ## Project Structure (High-Level)
 

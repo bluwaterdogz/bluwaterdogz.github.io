@@ -37,3 +37,17 @@
 @media (max-width: $small-screen) {
   :where(.list, .list.compact) > * { flex-basis: 100%; }
 }
+
+:where(.teal) { --card-color: var(--accent); }
+:where(.blue) { --card-color: var(--accent-mid); }
+:where(.purple) { --card-color: var(--highlight); }
+:where(.colored) {
+  @include transparent-surface;
+  padding: $space * 2;
+  border: 1px solid var(--card-color);
+  border-radius: $space * 2;
+  @include linear-gradient(150deg, color-mix(in srgb, var(--card-color) 10%, transparent), color-mix(in srgb, var(--highlight) 3%, transparent));
+  gap: $space * 1.5;
+  align-items: flex-start;
+}
+:where(.colored) > .artwork { color: var(--card-color); flex: 0 0 auto; }

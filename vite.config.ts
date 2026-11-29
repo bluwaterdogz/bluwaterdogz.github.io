@@ -1,5 +1,5 @@
 import { defineConfig } from "vite";
-import tsconfig from "./tsconfig.app.json";
+import tsconfig from "./tsconfig.json";
 import react from "@vitejs/plugin-react";
 import { reactClickToComponent } from "vite-plugin-react-click-to-component";
 
@@ -36,7 +36,7 @@ export default defineConfig(({ command }) => ({
     reactClickToComponent(),
   ],
   build: {
-    outDir: "docs",
+    outDir: "dist",
     emptyOutDir: true,
   },
 }));

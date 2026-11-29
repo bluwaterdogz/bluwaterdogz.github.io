@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
-import { ContentSection } from "../../content-section";
-import { JobTimeline, JobTimelineItem } from "../job-timeline";
-import { linkedinProfileUrl } from "../../../service/consts";
+import { ContentSection } from "@components/content-section";
+import { JobTimeline, JobTimelineItem } from "@components/home/job-timeline";
+import { linkedinProfileUrl } from "@service/consts";
 import styles from "./styles.module.scss";
 
 export const ExperienceSection = () => {
@@ -46,6 +46,7 @@ export const ExperienceSection = () => {
       contentClassName={styles.content}
     >
       <div className={styles.introduction}>
+        <p className={styles.eyebrow}>{t("home.experience.eyebrow")}</p>
 
         <h2>{t("home.experience.title")}</h2>
         <p className={styles.lead}>{t("home.experience.lead")}</p>

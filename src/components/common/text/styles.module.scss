@@ -1,0 +1,10 @@
+@use "../../../styles/mixins" as *;
+:where(.display) { @include display; }
+:where(.title) { @include title; }
+:where(.heading) { @include heading; }
+:where(.sectionHeading) { @include section-heading; }
+:where(.subheading) { @include subheading; }
+:where(.lead) { @include lead; }
+:where(.body) { @include text; }
+:where(.small) { @include small; }
+:where(.label) { @include label; }

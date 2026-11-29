@@ -1,4 +1,4 @@
-import { canvasColors } from "../../../styles/canvas-colors";
+import { canvasColors } from "@styles/canvas-colors";
 import { useEffect, useRef } from "react";
 import { clamp, createConvexGeometry, createMeshStrip, mixColor, projectPoint, rotatePoint, type RGBColor } from "./geometry";
 import { contrastDepth, DepthBlurRenderer, VertexGlowRenderer } from "./rendering";
@@ -11,7 +11,7 @@ const COLORS: readonly RGBColor[] = [
 const CLUSTERS = [{ x: 0.15, y: 0.16 }, { x: 0.79, y: 0.23 }];
 const WHITE = canvasColors.white;
 
-interface MeshBackgroundProps {
+export interface MeshBackgroundProps {
   className?: string;
   speed?: number;
   showLattice?: boolean;

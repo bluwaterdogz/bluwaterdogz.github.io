@@ -123,8 +123,8 @@
     "section2": "Nas horas vagas, adoro escalar, jogar xadrez, explorar de moto e praticar Muay Thai.",
     "location": "Atualmente localizado em Chiang Mai, Thailand",
     "cta": "Entre em contato",
-    "outsideCode": "Fora do código",
-    "buildWith": "Eu construo com",
+    "outsideCode": "Passatempos",
+    "buildWith": "Ferramentas",
     "interests": {
       "climbing": {
         "title": "Escalando",
@@ -145,7 +145,7 @@
     },
     "quote": "Acredito em escrever código limpo, escalável e feito para durar. Preocupo-me com experiências de usuário bem pensadas e produtos que gerem impacto real.",
     "process": {
-      "eyebrow": "Meu processo",
+      "eyebrow": "Processo",
       "title": "Do problema à produção",
       "description": "Uma abordagem colaborativa e iterativa que mantém os objetivos, as decisões técnicas e os requisitos claros desde a fase de descoberta até o lançamento.",
       "generativeTitle": "Engenharia de software assistida por IA, com supervisão humana experiente.",
@@ -185,6 +185,22 @@
     "projectsLink": "Ver projetos",
     "projectsMenu": "Projetos",
     "names": {
+      "42": "Codex",
+      "43": "Cursor",
+      "44": "Higgsfield",
+      "45": "Azure AD B2C",
+      "46": "SAML 2.0",
+      "47": "OAuth",
+      "48": "XML",
+      "49": "Pandas",
+      "50": "MobX",
+      "51": "WebSockets",
+      "52": "HLS",
+      "53": "Wowza",
+      "54": "Three.js",
+      "55": "WebGL",
+      "56": "WordPress",
+      "57": "SVG",
       "1": "Python",
       "2": "JavaScript",
       "3": "TypeScript",
@@ -222,10 +238,9 @@
       "35": "Terraform",
       "36": "Cypress",
       "37": "CloudWatch",
-      "38": "Desenvolvimento assistido por IA",
       "39": "GitHub Copilot",
       "40": "ChatGPT",
-      "41": "Claude Code"
+      "41": "Claude"
     },
     "groups": {
       "Languages": "Línguas",
@@ -235,7 +250,8 @@
       "Frameworks": "Estruturas",
       "DevTools": "Ferramentas de desenvolvimento",
       "IT": "ISTO",
-      "Design": "Projeto"
+      "Design": "Projeto",
+      "AiAssistedDesign": "Design assistido por IA"
     },
     "views": {
       "development": {

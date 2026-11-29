@@ -123,8 +123,8 @@
     "section2": "På fritiden elsker jeg å klatre, spille sjakk, utforske med motorsykkel og trene Muay Thai.",
     "location": "For tiden basert i Chiang Mai, Thailand",
     "cta": "Ta kontakt",
-    "outsideCode": "Utenfor koden",
-    "buildWith": "Jeg bygger med",
+    "outsideCode": "Hobbyer",
+    "buildWith": "Verktøy",
     "interests": {
       "climbing": {
         "title": "Klatring",
@@ -145,7 +145,7 @@
     },
     "quote": "Jeg tror på å skrive kode som er ren, skalerbar og bygget for å vare. Jeg bryr meg om gjennomtenkte brukeropplevelser og produkter som gjør en reell forskjell.",
     "process": {
-      "eyebrow": "Min prosess",
+      "eyebrow": "Prosess",
       "title": "Fra problem til produksjon",
       "description": "En samarbeidende, iterativ tilnærming som holder mål, tekniske beslutninger og krav klare fra oppdagelse til lansering.",
       "generativeTitle": "AI-assistert programvareutvikling, med erfaren menneskelig tilsyn",
@@ -185,6 +185,22 @@
     "projectsLink": "Se prosjekter",
     "projectsMenu": "Prosjekter",
     "names": {
+      "42": "Codex",
+      "43": "Cursor",
+      "44": "Higgsfield",
+      "45": "Azure AD B2C",
+      "46": "SAML 2.0",
+      "47": "OAuth",
+      "48": "XML",
+      "49": "Pandas",
+      "50": "MobX",
+      "51": "WebSockets",
+      "52": "HLS",
+      "53": "Wowza",
+      "54": "Three.js",
+      "55": "WebGL",
+      "56": "WordPress",
+      "57": "SVG",
       "1": "Python",
       "2": "JavaScript",
       "3": "TypeScript",
@@ -222,10 +238,9 @@
       "35": "Terraform",
       "36": "Cypress",
       "37": "CloudWatch",
-      "38": "AI-assistert utvikling",
       "39": "GitHub Copilot",
       "40": "ChatGPT",
-      "41": "Claude Code"
+      "41": "Claude"
     },
     "groups": {
       "Languages": "Språk",
@@ -235,7 +250,8 @@
       "Frameworks": "Rammeverk",
       "DevTools": "Utviklerverktøy",
       "IT": "DEN",
-      "Design": "Design"
+      "Design": "Design",
+      "AiAssistedDesign": "KI-assistert design"
     },
     "views": {
       "development": {

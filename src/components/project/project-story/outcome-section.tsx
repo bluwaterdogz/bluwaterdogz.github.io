@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { Statement } from "../../common/statement";
+import { Statement } from "@components/common/statement";
 import { getSectionKey } from "./section-key";
 import styles from "./styles.module.scss";
 
@@ -13,7 +13,7 @@ export const OutcomeSection = ({ projectId, sectionId }: OutcomeSectionProps) =>
   const sectionKey = getSectionKey(projectId, sectionId);
 
   return (
-    <Statement as="blockquote" className={styles.outcome}>
+    <Statement as="blockquote" variant="section" className={styles.outcome}>
       {t(`${sectionKey}.content`)}
     </Statement>
   );

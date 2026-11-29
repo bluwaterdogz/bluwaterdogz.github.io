@@ -1,8 +1,7 @@
+@use "../../../styles/mixins" as *;
 @use "sass:math";
 @use "../../../styles/colors" as *;
 @use "../../../styles/variables" as *;
-@use "../../../styles/timeline" as *;
-@use "../../../styles/typography" as *;
 
 $timeline-label-width: $space * 12;
 $timeline-rail-offset: $space * 3;

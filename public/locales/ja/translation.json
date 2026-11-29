@@ -123,8 +123,8 @@
     "section2": "暇な時は、登山、チェス、バイクでの探検、ムエタイの練習が好きです。",
     "location": "現在拠点はChiang Mai、Thailand",
     "cta": "お問い合わせください",
-    "outsideCode": "コード以外では",
-    "buildWith": "私は",
+    "outsideCode": "趣味",
+    "buildWith": "ツール",
     "interests": {
       "climbing": {
         "title": "クライミング",
@@ -145,7 +145,7 @@
     },
     "quote": "私は、クリーンで拡張性があり、長く使えるコードを書くことを信条としています。ユーザーエクスペリエンスを重視し、真に影響力のある製品づくりに情熱を注いでいます。",
     "process": {
-      "eyebrow": "私のプロセス",
+      "eyebrow": "プロセス",
       "title": "問題から生産まで",
       "description": "目標、技術的な決定事項、要件を、発見段階からリリース段階まで明確に保つ、協調的かつ反復的なアプローチ。",
       "generativeTitle": "経験豊富な人間の監督下で行われる、AI支援型ソフトウェアエンジニアリング",
@@ -185,6 +185,22 @@
     "projectsLink": "プロジェクトを見る",
     "projectsMenu": "プロジェクト",
     "names": {
+      "42": "Codex",
+      "43": "Cursor",
+      "44": "Higgsfield",
+      "45": "Azure AD B2C",
+      "46": "SAML 2.0",
+      "47": "OAuth",
+      "48": "XML",
+      "49": "Pandas",
+      "50": "MobX",
+      "51": "WebSockets",
+      "52": "HLS",
+      "53": "Wowza",
+      "54": "Three.js",
+      "55": "WebGL",
+      "56": "WordPress",
+      "57": "SVG",
       "1": "Python",
       "2": "JavaScript",
       "3": "TypeScript",
@@ -222,10 +238,9 @@
       "35": "Terraform",
       "36": "Cypress",
       "37": "CloudWatch",
-      "38": "AI支援開発",
       "39": "GitHub Copilot",
       "40": "ChatGPT",
-      "41": "Claude Code"
+      "41": "Claude"
     },
     "groups": {
       "Languages": "言語",
@@ -235,7 +250,8 @@
       "Frameworks": "フレームワーク",
       "DevTools": "開発ツール",
       "IT": "それ",
-      "Design": "デザイン"
+      "Design": "デザイン",
+      "AiAssistedDesign": "AIを活用したデザイン"
     },
     "views": {
       "development": {

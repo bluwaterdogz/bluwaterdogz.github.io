@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import styles from "./styles.module.scss";
 import { useRef, useState } from "react";
-import { useOutsideClick } from "../../hooks/useOutsideClick";
+import { useOutsideClick } from "@hooks/useOutsideClick";
 import { langMap } from "./consts";
 import { LanguageOptions } from "./language-options";
 

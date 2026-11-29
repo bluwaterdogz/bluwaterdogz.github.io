@@ -1,8 +1,6 @@
+@use "../../../styles/mixins" as *;
 @use "../../../styles/colors" as *;
 @use "../../../styles/variables" as *;
-@use "../../../styles/typography" as *;
-@use "../../../styles/timeline" as *;
-@use "../../../styles/interactions" as *;
 
 $timeline-rail-left: -$space * 3;
 

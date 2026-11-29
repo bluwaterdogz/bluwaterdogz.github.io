@@ -1,6 +1,7 @@
 @use "../../styles/variables" as *;
 
 .projectPage {
+  padding-bottom: $space * 4;
   color: $theme-text-color;
 }
 

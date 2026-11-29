@@ -1,0 +1,91 @@
+@use "../colors" as *;
+@use "../variables" as *;
+@use "../gradients" as *;
+@use "tokens" as *;
+@use "surfaces" as *;
+@use "borders" as *;
+
+@mixin control-trigger {
+  align-items: center;
+  background: transparent;
+  color: $theme-text-color;
+  cursor: pointer;
+  padding: $space * 1.5 $space * 2;
+  text-align: left;
+  width: 100%;
+  @include gradient-outline;
+}
+
+@mixin floating-panel {
+  background: $theme-surface-color;
+  border: 1px solid $theme-border-color;
+  box-shadow: $box-shadow;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: calc(100% + #{$space-sm});
+  z-index: 20;
+}
+
+@mixin button-base {
+  border: 0;
+  border-radius: $space;
+  cursor: pointer;
+  position: relative;
+  text-decoration: none;
+  transition: background $transition ease, color $transition ease, transform $transition ease;
+}
+
+@mixin gradient-button($background: $action-gradient) {
+  @include button-base;
+  backdrop-filter: none;
+  background: $background;
+  color: var(--button-text, #{$white});
+  -webkit-backdrop-filter: none;
+
+  i {
+    color: inherit;
+  }
+
+  &::before {
+    display: none;
+  }
+
+  &:focus-visible { box-shadow: 0 0 0 3px $theme-surface-color, 0 0 0 5px $theme-text-color; }
+
+  &:hover:not(:disabled),
+  &:focus-visible {
+    background: $action-gradient;
+    outline: none;
+    color: var(--button-text, #{$white});
+  }
+}
+
+@mixin blur-button($text-color: $theme-text-color) {
+  @include button-base;
+  @include frosted-surface;
+  color: $text-color;
+
+  &:hover:not(:disabled),
+  &:focus-visible {
+    background: $action-gradient;
+    color: var(--button-text, #{$white});
+
+    i {
+      color: inherit;
+    }
+
+    border-color: transparent;
+    outline: none;
+    &::before { display: none; }
+  }
+}
+
+@mixin gradient-outline {
+  @include gradient-border(var(--action-outline));
+}
+
+@mixin frosted-surface {
+  @include transparent-surface;
+  border: 1px solid $theme-border-color;
+}

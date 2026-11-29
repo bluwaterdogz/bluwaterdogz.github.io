@@ -1,5 +1,5 @@
-import { skills } from "../skill/data";
-import { Skill } from "../skill/types";
+import { skills } from "@service/skill/data";
+import { Skill } from "@service/skill/types";
 import { Project, ProjectEmployer } from "./types";
 
 export type ProjectCategory = "all" | "backend" | "data" | "mobile" | "web";

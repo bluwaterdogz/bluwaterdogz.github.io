@@ -1,4 +1,4 @@
-import { BackgroundAnimation } from "../../components/common/background-animation";
+import { BackgroundAnimation } from "@components/common/background-animation";
 import { useTranslation } from "react-i18next";
 import styles from "./styles.module.scss";
 

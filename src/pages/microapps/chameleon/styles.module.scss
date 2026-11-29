@@ -1,5 +1,5 @@
+@use "../../../styles/mixins" as *;
 @use "../../../styles/colors" as *;
-@use "../../../styles/interactions" as interaction;
 @use "../../../styles/variables" as *;
 
 .chameleon {
@@ -714,9 +714,9 @@
 
 .chameleon button:not(.primary),
 .chameleon .vote-grid button.none {
-  @include interaction.blur-button(inherit);
+  @include blur-button(inherit);
 }
 
 .chameleon button.primary {
-  @include interaction.gradient-button;
+  @include gradient-button;
 }

@@ -8,10 +8,7 @@ export const projects: Project[] = [
     img: "/images/projects/09-persona-channel-intelligence.png",
     nameKey: "data.projects.name.9",
     story: projectStories["9"],
-    skills: [
-      "1", "2", "3", "5", "9", "17", "24", "25", "26", "27", "28",
-      "29", "33", "38", "39", "40", "41",
-    ],
+    skills: ["1", "2", "3", "5", "9", "17", "24", "25", "26", "27", "28", "29", "33", "41", "42", "39", "40"],
   },
   {
     employer: "mobian",
@@ -19,10 +16,7 @@ export const projects: Project[] = [
     img: "/images/projects/10-context-ingestion-brand-safety.png",
     nameKey: "data.projects.name.10",
     story: projectStories["10"],
-    skills: [
-      "1", "5", "17", "26", "28", "29", "32", "35", "37", "38", "39",
-      "40", "41",
-    ],
+    skills: ["1", "5", "17", "26", "28", "29", "32", "35", "37", "41", "42", "39", "40"],
   },
   {
     employer: "mobian",
@@ -30,10 +24,7 @@ export const projects: Project[] = [
     img: "/images/projects/11-advertising-operations-reporting.png",
     nameKey: "data.projects.name.11",
     story: projectStories["11"],
-    skills: [
-      "1", "2", "3", "5", "9", "17", "24", "25", "26", "28", "30",
-      "31", "38", "39", "40", "41",
-    ],
+    skills: ["1", "2", "3", "5", "9", "17", "24", "25", "26", "28", "30", "31", "41", "42", "39", "40"],
   },
   {
     employer: "mobian",
@@ -41,11 +32,7 @@ export const projects: Project[] = [
     img: "/images/projects/12-platform-engineering-infrastructure.png",
     nameKey: "data.projects.name.12",
     story: projectStories["12"],
-    skills: [
-      "1", "2", "3", "9", "15", "17", "20", "24", "25", "26", "27",
-      "28", "29", "32", "33", "34", "35", "36", "37", "38", "39", "40",
-      "41",
-    ],
+    skills: ["1", "2", "3", "9", "15", "17", "20", "24", "25", "26", "27", "28", "29", "32", "33", "34", "35", "36", "37", "41", "42", "39", "40"],
   },
   {
     employer: "mobian",
@@ -53,10 +40,7 @@ export const projects: Project[] = [
     img: "/images/projects/13-ui-components-design-system.png",
     nameKey: "data.projects.name.13",
     story: projectStories["13"],
-    skills: [
-      "2", "3", "7", "8", "9", "15", "17", "20", "23", "24", "25",
-      "33", "34", "36", "38", "39", "40", "41",
-    ],
+    skills: ["2", "3", "7", "8", "9", "15", "17", "20", "23", "24", "25", "33", "34", "36", "41", "42", "39", "40"],
   },
   {
     employer: "faro",
@@ -64,26 +48,7 @@ export const projects: Project[] = [
     id: "1",
     img: "/images/projects/01-faro-study-designer.png",
     story: projectStories["1"],
-    skills: [
-      "2",
-      "3",
-      "4",
-      "5",
-      "7",
-      "8",
-      "9",
-      "11",
-      "13",
-      "15",
-      "16",
-      "17",
-      "20",
-      "23",
-      "38",
-      "39",
-      "40",
-      "41",
-    ],
+    skills: ["2", "3", "4", "5", "7", "8", "9", "11", "13", "15", "16", "17", "20", "23", "41", "42", "39", "40", "36"],
   },
   {
     employer: "various",
@@ -91,7 +56,7 @@ export const projects: Project[] = [
     id: "2",
     img: "/images/projects/02-various-inc-viewer.png",
     story: projectStories["2"],
-    skills: ["2", "3", "7", "8", "9", "10", "13", "17", "18", "21"],
+    skills: ["2", "3", "7", "8", "9", "10", "13", "17", "18", "21", "24", "50", "51", "52", "53"],
   },
   {
     employer: "faro",
@@ -99,7 +64,7 @@ export const projects: Project[] = [
     id: "5",
     img: "/images/projects/05-faro-data-analytics.png",
     story: projectStories["5"],
-    skills: ["1", "12", "17", "38", "39", "40", "41"],
+    skills: ["1", "12", "17", "41", "42", "39", "40", "49"],
   },
   {
     employer: "faro",
@@ -107,7 +72,7 @@ export const projects: Project[] = [
     id: "6",
     img: "/images/projects/06-faro-b2c-sso.png",
     story: projectStories["6"],
-    skills: ["19", "20", "38", "39", "40", "41"],
+    skills: ["19", "20", "41", "42", "39", "40", "45", "46", "47", "48"],
   },
   {
     employer: "independent",
@@ -116,7 +81,7 @@ export const projects: Project[] = [
     id: "3",
     img: "/images/projects/03-san-anselmo-city-plan.png",
     story: projectStories["3"],
-    skills: ["6", "7", "8", "17", "18", "23"],
+    skills: ["6", "7", "8", "17", "18", "23", "56"],
   },
   {
     employer: "launchBrigade",
@@ -124,7 +89,7 @@ export const projects: Project[] = [
     id: "4",
     img: "/images/projects/04-launch-brigade.png",
     story: projectStories["4"],
-    skills: ["6", "7", "8", "17", "18", "21", "22", "23"],
+    skills: ["6", "7", "8", "17", "18", "21", "22", "23", "56", "57"],
   },
   {
     employer: "independent",
@@ -144,6 +109,6 @@ export const projects: Project[] = [
     id: "8",
     img: "/images/projects/08-metafold-3d.png",
     story: projectStories["8"],
-    skills: ["3", "7", "8", "9"],
+    skills: ["3", "7", "8", "9", "54", "55"],
   },
 ];

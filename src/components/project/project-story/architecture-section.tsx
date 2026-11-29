@@ -1,6 +1,6 @@
-import { PolyhedronCardList } from "../../common/polyhedron-card-list";
+import { PolyhedronCardList } from "@components/common/polyhedron-card-list";
 import { useTranslation } from "react-i18next";
-import { ProjectStorySection } from "../../../service/project/types";
+import { ProjectStorySection } from "@service/project/types";
 import { getSectionKey } from "./section-key";
 import styles from "./styles.module.scss";
 

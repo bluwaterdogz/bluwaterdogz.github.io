@@ -1,6 +1,6 @@
 import { useLayoutEffect } from "react";
-import { useNavStore } from "../../../stores/NavStore";
-import { MenuIcon } from "../menu-icon";
+import { useNavStore } from "@stores/NavStore";
+import { MenuIcon } from "@components/nav/menu-icon";
 import styles from "./styles.module.scss";
 import { useLocation } from "react-router-dom";
 
@@ -24,7 +24,7 @@ export const NavMenuIcon = (props: NavMenuIconProps) => {
           navOpen ? styles.open : ""
         }`}
         open={navOpen}
-        setOpen={setNavOpen}
+        onOpenChange={setNavOpen}
       />
     </div>
   );

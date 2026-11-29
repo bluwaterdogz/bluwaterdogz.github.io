@@ -1,9 +1,9 @@
 import { useSearchParams } from "react-router-dom";
-import { skills } from "../../../service/skill/data";
+import { skills } from "@service/skill/data";
 import {
   ProjectFilters,
-} from "../../../service/project/selectors";
-import { ProjectEmployer } from "../../../service/project/types";
+} from "@service/project/selectors";
+import { ProjectEmployer } from "@service/project/types";
 
 const employers: Array<ProjectEmployer | "all"> = [
   "all",
@@ -35,27 +35,20 @@ export const useProjectFilters = () => {
     setSearchParams(nextParams, { replace: true });
   };
 
-  const toggleSkill = (skillId: string) => {
+  const setSkills = (skillIds: string[]) => {
     const nextParams = new URLSearchParams(searchParams);
-    const nextSkills = filters.skillIds.includes(skillId)
-      ? filters.skillIds.filter((id) => id !== skillId)
-      : [...filters.skillIds, skillId];
     nextParams.delete("skill");
-    nextSkills.forEach((id) => nextParams.append("skill", id));
+    [...new Set(skillIds)].filter(id => skills.some(skill => skill.id === id))
+      .forEach(id => nextParams.append("skill", id));
     setSearchParams(nextParams, { replace: true });
   };
 
   return {
-    clearSkills: () => {
-      const nextParams = new URLSearchParams(searchParams);
-      nextParams.delete("skill");
-      setSearchParams(nextParams, { replace: true });
-    },
     filters,
     setEmployer: (employer: ProjectEmployer | "all") =>
       updateParam("job", employer, "all"),
     setSearchTerm: (searchTerm: string) =>
       updateParam("search", searchTerm),
-    toggleSkill,
+    setSkills,
   };
 };

@@ -1,5 +1,5 @@
 import { Navigate, useParams } from "react-router-dom";
-import { Project } from "../../components/project";
+import { Project } from "@components/project";
 
 export const ProjectPage = () => {
   const { id } = useParams();

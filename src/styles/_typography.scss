@@ -1,4 +1,3 @@
-@forward "mixins";
 @use "mixins" as *;
 h1 {
   @include title;

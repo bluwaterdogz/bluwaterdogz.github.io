@@ -1,4 +1,4 @@
-import { ProjectStorySection } from "../../../service/project/types";
+import { ProjectStorySection } from "@service/project/types";
 import { ArchitectureSection } from "./architecture-section";
 import { CopySection } from "./copy-section";
 import { InteractiveTimeline } from "./interactive-timeline";

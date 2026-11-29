@@ -1,5 +1,5 @@
+@use "../../../styles/mixins" as *;
 @use "../../../styles/gradients" as *;
-@use "../../../styles/interactions" as interaction;
 @use "../../../styles/colors" as *;
 @use "../../../styles/variables" as *;
 
@@ -399,12 +399,12 @@
 .requeueButton,
 .memorizeButton,
 .customSpeakButton {
-  @include interaction.blur-button(inherit);
+  @include blur-button(inherit);
 }
 
 .tabButtonActive,
 .groupButtonActive,
 .controlButtonActive,
 .memorizeButton {
-  @include interaction.gradient-button;
+  @include gradient-button;
 }

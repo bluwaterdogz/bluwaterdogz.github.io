@@ -123,8 +123,8 @@
     "section2": "여가 시간에는 클라이밍, 체스, 오토바이 여행, 무에타이를 즐깁니다.",
     "location": "현재 태국 치앙마이에 거주 중",
     "cta": "문의하기",
-    "outsideCode": "코딩 외의 활동",
-    "buildWith": "사용하는 기술",
+    "outsideCode": "취미",
+    "buildWith": "도구",
     "interests": {
       "climbing": {
         "title": "클라이밍",
@@ -145,7 +145,7 @@
     },
     "quote": "깨끗하고 확장 가능하며 오래 사용할 수 있는 코드를 작성해야 한다고 믿습니다. 세심하게 설계된 사용자 경험과 실질적인 가치를 주는 제품을 중요하게 생각합니다.",
     "process": {
-      "eyebrow": "개발 과정",
+      "eyebrow": "프로세스",
       "title": "문제 정의부터 운영까지",
       "description": "초기 조사부터 출시까지 목표, 기술적 결정 및 요구사항을 명확히 유지하는 협업 중심의 반복적인 접근 방식입니다.",
       "generativeTitle": "경험 있는 사람의 검토를 바탕으로 한 AI 지원 소프트웨어 엔지니어링",
@@ -185,6 +185,22 @@
     "projectsLink": "프로젝트 보기",
     "projectsMenu": "프로젝트",
     "names": {
+      "42": "Codex",
+      "43": "Cursor",
+      "44": "Higgsfield",
+      "45": "Azure AD B2C",
+      "46": "SAML 2.0",
+      "47": "OAuth",
+      "48": "XML",
+      "49": "Pandas",
+      "50": "MobX",
+      "51": "WebSockets",
+      "52": "HLS",
+      "53": "Wowza",
+      "54": "Three.js",
+      "55": "WebGL",
+      "56": "WordPress",
+      "57": "SVG",
       "1": "Python",
       "2": "JavaScript",
       "3": "TypeScript",
@@ -222,10 +238,9 @@
       "35": "Terraform",
       "36": "Cypress",
       "37": "CloudWatch",
-      "38": "AI 지원 개발",
       "39": "GitHub Copilot",
       "40": "ChatGPT",
-      "41": "Claude Code"
+      "41": "Claude"
     },
     "groups": {
       "Languages": "언어",
@@ -235,7 +250,8 @@
       "Frameworks": "프레임워크",
       "DevTools": "개발 도구",
       "IT": "IT",
-      "Design": "디자인"
+      "Design": "디자인",
+      "AiAssistedDesign": "AI 지원 디자인"
     },
     "views": {
       "development": {

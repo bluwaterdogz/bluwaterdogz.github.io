@@ -118,8 +118,8 @@ export const projectPoint = (
   };
 };
 
-const makeRandomPoints = (): Point3D[] => {
-  const count = randomInt(8, 13);
+const makeRandomPoints = (vertexCount?: number): Point3D[] => {
+  const count = vertexCount == null ? randomInt(8, 13) : clamp(Math.round(vertexCount), 8, 24);
   const points: Point3D[] = [];
 
   const scaleX = random(0.78, 1.3);
@@ -221,8 +221,8 @@ const computeConvexHullEdges = (
   });
 };
 
-export const createConvexGeometry = (): Geometry => {
-  const vertices = makeRandomPoints();
+export const createConvexGeometry = (vertexCount?: number): Geometry => {
+  const vertices = makeRandomPoints(vertexCount);
 
   return {
     vertices,

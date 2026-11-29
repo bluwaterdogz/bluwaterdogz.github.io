@@ -1,17 +1,17 @@
 import { useState } from "react";
-type UseControllableStateArgs<T> = {
-  state?: T;
-  setState?: (v: T) => void;
-  initial: T;
-};
 
-export function useControllableState<T>(
-  args: UseControllableStateArgs<T>
-): [state: T, setState: (v: T) => void] {
-  const { state, setState, initial } = args;
-  const isControlled = setState != null;
-  const [controlledState, setControlledState] = useState<T>(initial);
-  return isControlled
-    ? [state!, setState]
-    : [controlledState, setControlledState];
+interface UseControllableStateArgs<T> {
+  value?: T;
+  defaultValue: T;
+  onValueChange?: (value: T) => void;
+}
+
+export function useControllableState<T>({
+  value, defaultValue, onValueChange,
+}: UseControllableStateArgs<T>): [T, (next: T) => void] {
+  const [internalValue, setInternalValue] = useState(defaultValue);
+  return [value === undefined ? internalValue : value, next => {
+    if (value === undefined) setInternalValue(next);
+    onValueChange?.(next);
+  }];
 }

@@ -1,6 +1,6 @@
 import styles from "./styles.module.scss";
-import { navItems } from "../consts";
-import { NavList } from "../nav-list";
+import { navItems } from "@components/nav/consts";
+import { NavList } from "@components/nav/nav-list";
 import { HTMLProps } from "react";
 type HomeNavProps = HTMLProps<HTMLDivElement>;
 

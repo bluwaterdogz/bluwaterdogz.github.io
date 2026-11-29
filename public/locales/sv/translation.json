@@ -123,8 +123,8 @@
     "section2": "På min fritid älskar jag att klättra, spela schack, utforska med motorcykel och utöva Muay Thai.",
     "location": "För närvarande baserad i Chiang Mai, Thailand",
     "cta": "Kontakta oss",
-    "outsideCode": "Utanför koden",
-    "buildWith": "Jag bygger med",
+    "outsideCode": "Hobbyer",
+    "buildWith": "Verktyg",
     "interests": {
       "climbing": {
         "title": "Klättrande",
@@ -145,7 +145,7 @@
     },
     "quote": "Jag tror på att skriva kod som är ren, skalbar och byggd för att hålla. Jag bryr mig om genomtänkta användarupplevelser och produkter som gör en verklig skillnad.",
     "process": {
-      "eyebrow": "Min process",
+      "eyebrow": "Process",
       "title": "Från problem till produktion",
       "description": "En samarbetsinriktad, iterativ metod som håller mål, tekniska beslut och krav tydliga från upptäckt till lansering.",
       "generativeTitle": "AI-assisterad mjukvaruutveckling, med erfaren mänsklig övervakning",
@@ -185,6 +185,22 @@
     "projectsLink": "Visa projekt",
     "projectsMenu": "Projekt",
     "names": {
+      "42": "Codex",
+      "43": "Cursor",
+      "44": "Higgsfield",
+      "45": "Azure AD B2C",
+      "46": "SAML 2.0",
+      "47": "OAuth",
+      "48": "XML",
+      "49": "Pandas",
+      "50": "MobX",
+      "51": "WebSockets",
+      "52": "HLS",
+      "53": "Wowza",
+      "54": "Three.js",
+      "55": "WebGL",
+      "56": "WordPress",
+      "57": "SVG",
       "1": "Python",
       "2": "JavaScript",
       "3": "TypeScript",
@@ -222,10 +238,9 @@
       "35": "Terraform",
       "36": "Cypress",
       "37": "CloudWatch",
-      "38": "AI-assisterad utveckling",
       "39": "GitHub Copilot",
       "40": "ChatGPT",
-      "41": "Claude Code"
+      "41": "Claude"
     },
     "groups": {
       "Languages": "Språk",
@@ -235,7 +250,8 @@
       "Frameworks": "Ramverk",
       "DevTools": "Utvecklarverktyg",
       "IT": "DET",
-      "Design": "Design"
+      "Design": "Design",
+      "AiAssistedDesign": "AI-assisterad design"
     },
     "views": {
       "development": {

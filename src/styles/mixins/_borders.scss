@@ -1,0 +1,28 @@
+@use "../colors" as *;
+@use "../variables" as *;
+@use "../gradients" as *;
+@use "tokens" as *;
+
+@mixin linear-gradient($stops...) {
+  background: gradient($stops...);
+}
+
+@mixin gradient-border($color) {
+  border: 0;
+  position: relative;
+
+  &::before {
+    background: $color;
+    content: "";
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    pointer-events: none;
+    position: absolute;
+    z-index: 1;
+    -webkit-mask: gradient(white 0 0) content-box, gradient(white 0 0);
+    -webkit-mask-composite: xor;
+    mask: gradient(white 0 0) content-box, gradient(white 0 0);
+    mask-composite: exclude;
+  }
+}

@@ -1,11 +1,11 @@
 import { Outlet, useLocation } from "react-router";
 import styles from "./styles.module.scss";
 import { useLayoutEffect } from "react";
-import { MobileNav } from "../../components/nav/mobile-nav";
-import { useNavStore } from "../../stores/NavStore";
-import { NavMenuIcon } from "../../components/nav/nav-menu-icon";
-import { Footer } from "../../components/footer";
-import HomeNav from "../../components/nav/home-nav";
+import { MobileNav } from "@components/nav/mobile-nav";
+import { useNavStore } from "@stores/NavStore";
+import { NavMenuIcon } from "@components/nav/nav-menu-icon";
+import { Footer } from "@components/footer";
+import HomeNav from "@components/nav/home-nav";
 
 export const DefaultLayout = () => {
   const location = useLocation();

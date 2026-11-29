@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
-import { getSkillsForGrouping } from "../../../service/skill/data";
-import { SkillGrouping } from "../../../service/skill/types";
-import { SkillPills } from "../../common/skill-pills";
+import { getSkillsForGrouping } from "@service/skill/data";
+import { SkillGrouping } from "@service/skill/types";
+import { SkillPills } from "@components/common/skill-pills";
 import styles from "./skill-timeline-group.module.scss";
 
 interface SkillTimelineGroupProps {

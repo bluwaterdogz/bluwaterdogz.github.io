@@ -35,6 +35,8 @@ This project is a React 19 + TypeScript portfolio site built with Vite. It uses 
 - Keep effects focused. Fetch list/detail data in `useEffect`; reset layout state and scroll position in layout/page-level effects.
 - Avoid adding new `any` usage unless matching an existing generic boundary or interop limitation.
 
+Use the directory aliases defined in tsconfig.app.json for imports across directories (for example, @components, @hooks, @service, and @styles). Use @common for shared component exports. Keep colocated imports relative. Vite derives its aliases from the TypeScript paths.
+
 ## Styling
 
 - Use SCSS Modules for component styles: `import styles from "./styles.module.scss"`.
@@ -43,6 +45,7 @@ This project is a React 19 + TypeScript portfolio site built with Vite. It uses 
 - Reuse existing spacing, transition, breakpoint, color, and layout variables instead of hard-coding repeated values.
 - Keep responsive behavior in the component's module file with media queries based on shared breakpoints.
 - Global resets, fonts, typography, animations, and theme rules belong in `src/styles`, not in component modules.
+- Follow [DESIGN_SYSTEM.md](./DESIGN_SYSTEM.md) for shared UI, semantic themes, mixins, and composition. The public component entry is src/components/common/index.ts.
 - Use directional caret icons only for the Skills previous/next view buttons. Omit decorative arrows elsewhere.
 
 ## Data And State

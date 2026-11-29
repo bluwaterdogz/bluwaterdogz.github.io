@@ -1,4 +1,4 @@
-import { canvasColors } from "../../../styles/canvas-colors";
+import { canvasColors } from "@styles/canvas-colors";
 import { clamp, mix, mixColor, blendRGB, type Point2D, type RGBColor } from "./geometry";
 
 const WHITE = canvasColors.white;

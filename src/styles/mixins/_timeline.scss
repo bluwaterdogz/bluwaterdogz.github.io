@@ -1,0 +1,52 @@
+@use "../colors" as *;
+@use "../variables" as *;
+@use "../gradients" as *;
+@use "tokens" as *;
+
+@mixin dot($rail-left, $top: $dot-top) {
+  background: var(--timeline-color, #{$cyan});
+  border: 2px solid $theme-surface-color;
+  border-radius: 50%;
+  box-sizing: border-box;
+  height: $dot-size;
+  left: calc(#{$rail-left} - (#{$dot-size} - #{$rail-width}) / 2);
+  position: absolute;
+  top: $top;
+  width: $dot-size;
+  z-index: 1;
+}
+
+@mixin vertical-segment($rail-left, $top: $dot-top) {
+  background: gradient(to bottom, var(--timeline-color, #{$cyan}), var(--timeline-next, #{$primary-color}));
+  content: "";
+  height: calc(100% - #{$top + $dot-size + $segment-gap});
+  left: $rail-left;
+  position: absolute;
+  top: $top + $dot-size + $segment-gap;
+  width: $rail-width;
+}
+
+@mixin vertical-connector($rail-left, $top: $dot-top) {
+  @include vertical-segment($rail-left, $top);
+  bottom: -($top - $segment-gap);
+  height: auto;
+}
+
+@mixin horizontal-segment($dot-center) {
+  background: gradient(to right, $cyan, $primary-color);
+  content: "";
+  height: $rail-width;
+  left: calc(#{$dot-center} + #{$dot-size} / 2 + #{$segment-gap});
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+@mixin progression {
+  @for $i from 1 through 30 {
+    > :nth-child(#{$i}) {
+      --timeline-color: color-mix(in srgb, #{$cyan} clamp(0%, calc((#{$i} - 1) / max(1, var(--timeline-count) - 1) * 66.6667%), 66.6667%), #{$primary-color});
+      --timeline-next: color-mix(in srgb, #{$cyan} clamp(0%, calc(#{$i} / max(1, var(--timeline-count) - 1) * 66.6667%), 66.6667%), #{$primary-color});
+    }
+  }
+}

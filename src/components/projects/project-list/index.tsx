@@ -1,18 +1,18 @@
-import { PositionedPolyhedron } from "../../common/polyhedron/positioned-polyhedron";
+import { PositionedPolyhedron } from "@components/common/polyhedron/positioned-polyhedron";
 import Fuse from "fuse.js";
 import { useMemo } from "react";
 import { useTranslation } from "react-i18next";
-import { projects } from "../../../service/project/data";
-import { getSkillsForProject, filterProjects } from "../../../service/project/selectors";
-import { TopBar } from "../top-bar";
+import { projects } from "@service/project/data";
+import { getSkillsForProject, filterProjects } from "@service/project/selectors";
+import { TopBar } from "@components/projects/top-bar";
 import styles from "./styles.module.scss";
-import { PageHeading } from "../../common/page-heading";
-import { githubProfileUrl } from "../../../service/consts";
+import { PageHeading } from "@components/common/page-heading";
+import { githubProfileUrl } from "@service/consts";
 import { ProjectCollection } from "./project-collection";
 import { useProjectFilters } from "./use-project-filters";
 
 export const ProjectList = () => {
-  const { filters, setEmployer, setSearchTerm, toggleSkill, clearSkills } =
+  const { filters, setEmployer, setSearchTerm, setSkills } =
     useProjectFilters();
   const { t } = useTranslation();
 
@@ -47,8 +47,9 @@ export const ProjectList = () => {
       <div className={styles.header}>
         <PositionedPolyhedron
           className={styles.headerPolyhedron}
-          placement={{ top: 0, right: 0, width: "38%", height: "240px" }}
+          placement={{ top: 0, right: 0, width: "38%", height: "300px" }}
           style={{ transform: "scaleX(1.5)" }}
+          vertexCount={18}
           initialSpinSpeed={0.06}
           objectOpacity={0.585}
           glowIntensity={0.39}
@@ -78,13 +79,12 @@ export const ProjectList = () => {
         </PageHeading>
         <div className={styles.controls}>
           <TopBar
-            onClearSkills={clearSkills}
             activeEmployer={filters.employer}
             onEmployerChange={setEmployer}
             onSearchChange={setSearchTerm}
             searchTerm={filters.searchTerm}
             activeSkills={filters.skillIds}
-            handleSkillChange={toggleSkill}
+            onSkillsChange={setSkills}
           />
         </div>
       </div>

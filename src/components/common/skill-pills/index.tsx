@@ -1,74 +1,44 @@
 import { type CSSProperties } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { Skill } from "../../../service/skill/types";
-import styles from "./styles.module.scss";
+import { Skill } from "@service/skill/types";
+import { Pill, PillList } from "@components/common/pill";
 
 interface SkillPillsProps {
-  activeSkillIds?: string[];
+  values?: string[];
   ariaLabel: string;
   className?: string;
   linkTo?: "projects" | "skills" | null;
-  onToggle?: (skillId: string) => void;
+  onValuesChange?: (ids: string[]) => void;
   skills: Skill[];
   variant?: "default" | "rainbow";
   color?: CSSProperties["color"];
 }
 
-interface SkillPillLabelProps {
-  skill: Skill;
-}
-
-const SkillPillLabel = ({ skill }: SkillPillLabelProps) => {
-  const { t } = useTranslation();
-
-  return (
-    <>
-      <i className={skill.icon} aria-hidden="true" />
-      <span>{t(`skills.names.${skill.id}`)}</span>
-    </>
-  );
-};
-
 export const SkillPills = ({
-  activeSkillIds = [],
-  ariaLabel,
-  className = "",
-  linkTo = "projects",
-  onToggle,
-  skills,
-  variant = "default",
-  color,
+  values = [], ariaLabel, className = "", linkTo = "projects",
+  onValuesChange, skills, variant = "default", color,
 }: SkillPillsProps) => {
+  const { t } = useTranslation();
   return (
-    <ul style={color ? { "--pill-color": color } as CSSProperties : undefined} aria-label={ariaLabel} className={`${styles.pills} ${variant === "rainbow" ? styles.rainbow : ""} ${className}`}>
-      {skills.map((skill) => (
-        <li key={skill.id}>
-          {onToggle != null ? (
-            <button
-              aria-pressed={activeSkillIds.includes(skill.id)}
-              onClick={() => onToggle(skill.id)}
-              type="button"
-            >
-              <SkillPillLabel skill={skill} />
-            </button>
-          ) : linkTo != null ? (
-            <Link
-              to={
-                linkTo === "projects"
-                  ? `/projects?skill=${skill.id}`
-                  : `/skills?skill=${skill.id}`
-              }
-            >
-              <SkillPillLabel skill={skill} />
-            </Link>
-          ) : (
-            <span>
-              <SkillPillLabel skill={skill} />
-            </span>
-          )}
-        </li>
-      ))}
-    </ul>
+    <PillList aria-label={ariaLabel} className={className}>
+      {skills.map(skill => {
+        const label = <><i className={skill.icon} aria-hidden="true" /><span>{t(`skills.names.${skill.id}`)}</span></>;
+        return (
+          <li key={skill.id}>
+            {onValuesChange ? (
+              <Pill as="button" variant={variant} color={color}
+                selected={values.includes(skill.id)} onClick={() => onValuesChange(values.includes(skill.id) ? values.filter(id => id !== skill.id) : [...values, skill.id])}>
+                {label}
+              </Pill>
+            ) : linkTo ? (
+              <Pill as={Link} to={`/${linkTo}?skill=${skill.id}`} variant={variant} color={color}>
+                {label}
+              </Pill>
+            ) : <Pill variant={variant} color={color}>{label}</Pill>}
+          </li>
+        );
+      })}
+    </PillList>
   );
 };

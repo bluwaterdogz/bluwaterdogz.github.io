@@ -2,7 +2,7 @@ import { type CSSProperties } from "react";
 import {
   InteractivePolyhedron,
   type InteractivePolyhedronProps,
-} from "../../home/about-section/polyhedron";
+} from "./interactive-polyhedron";
 
 interface PositionedPolyhedronProps extends InteractivePolyhedronProps {
   /** Position and dimensions relative to the nearest positioned container. */
@@ -21,6 +21,6 @@ export const PositionedPolyhedron = ({
     className={className}
     style={{ position: "absolute", pointerEvents: "none", ...placement }}
   >
-    <InteractivePolyhedron {...props} style={{ width: "100%", height: "100%", ...style }} />
+    <InteractivePolyhedron {...props} decorative style={{ width: "100%", height: "100%", ...style }} />
   </div>
 );

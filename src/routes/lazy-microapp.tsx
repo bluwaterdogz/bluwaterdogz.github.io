@@ -1,5 +1,5 @@
 import { ComponentType, Suspense } from "react";
-import { Loader } from "../components/common/loader";
+import { Loader } from "@components/common/loader";
 
 interface LazyMicroappProps {
   component: ComponentType;

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ProjectEmployer } from "../../../service/project/types";
+import { ProjectEmployer } from "@service/project/types";
 import styles from "./styles.module.scss";
 
 export interface JobTimelineItem {

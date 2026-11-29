@@ -1,19 +1,9 @@
+@use "../../../styles/mixins" as *;
 @use "../../../styles/gradients" as *;
 @use "../../../styles/variables" as *;
 @use "../../../styles/colors" as *;
-@use "../../../styles/typography" as *;
-@use "../../../styles/interactions" as *;
 
 
-
-@keyframes backgroundParallax {
-  from {
-    transform: translateY(-12%);
-  }
-  to {
-    transform: translateY(12%);
-  }
-}
 
 .leadershipSection {
   background: transparent;
@@ -22,7 +12,7 @@
   isolation: isolate;
   overflow: clip;
 
-  view-timeline-name: --leadership;
+  view-timeline-name: --page-end;
   view-timeline-axis: block;
 
   @media (max-width: $medium-screen) {
@@ -49,7 +39,7 @@
 }
 
 .introduction {
-  flex: 0.9;
+  flex: 1.2;
   min-width: 0;
   max-width: none;
   width: 100%;
@@ -57,6 +47,7 @@
 
 
 .introduction h2 {
+  text-wrap: balance;
   @include heading;
 
   &::after {
@@ -67,7 +58,7 @@
 
 .lead {
   @include lead;
-  margin: $space * 2 0;
+  margin: $space * 1.75 0;
   max-width: $content-width-lead;
 }
 
@@ -86,38 +77,14 @@
 }
 
 .approach {
-  flex: 1.1;
+  padding-top: $eyebrow-size + $space * 3;
+  flex: 1;
   min-width: 0;
 }
 
 .statement {
+  padding-top: 0;
   margin: 0 0 $space * 4;
-}
-
-.meshLayer {
-  inset: 0;
-  mask-image: gradient(to bottom, transparent 20%, black 60%, black 100%);
-  overflow: hidden;
-  pointer-events: none;
-  position: absolute;
-  z-index: -1;
-}
-
-.mesh {
-  height: 140%;
-  inset: -20% 0;
-  pointer-events: none;
-  position: absolute;
-  width: 100%;
-  z-index: -1;
-
-  @supports (animation-timeline: view()) {
-    animation: backgroundParallax linear both;
-    animation-timeline: --leadership;
-    animation-range: entry 0% contain 100%;
-    will-change: transform;
-  }
-  @media (prefers-reduced-motion: reduce) { animation: none; }
 }
 
 @media (max-width: $small-screen) {
@@ -129,4 +96,10 @@
     flex: none;
     width: 100%;
   }
+}
+
+.eyebrow { @include eyebrow; margin-bottom: $space * 3; }
+
+@media (max-width: $small-screen) {
+  .approach { padding-top: 0; }
 }

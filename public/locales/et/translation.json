@@ -123,8 +123,8 @@
     "section2": "Vabal ajal meeldib mulle ronida, malet mängida, mootorrattaga ringi vaadata ja Muay Thaid harrastada.",
     "location": "Praegu asub Chiang Mai, Thailand",
     "cta": "Võtke ühendust",
-    "outsideCode": "Väljaspool koodi",
-    "buildWith": "Ma ehitan koos",
+    "outsideCode": "Hobid",
+    "buildWith": "Tööriistad",
     "interests": {
       "climbing": {
         "title": "Ronimine",
@@ -145,7 +145,7 @@
     },
     "quote": "Usun puhta, skaleeritava ja kestva koodi kirjutamisse. Mind huvitavad läbimõeldud kasutajakogemused ja tooted, millel on reaalne mõju.",
     "process": {
-      "eyebrow": "Minu protsess",
+      "eyebrow": "Tööprotsess",
       "title": "Probleemist tootmiseni",
       "description": "Koostööl põhinev iteratiivne lähenemine, mis hoiab eesmärgid, tehnilised otsused ja nõuded selged alates avastamisest kuni avaldamiseni.",
       "generativeTitle": "Tehisintellekti abil teostatav tarkvaratehnika kogenud inimese järelevalve all",
@@ -185,6 +185,22 @@
     "projectsLink": "Vaata projekte",
     "projectsMenu": "Projektid",
     "names": {
+      "42": "Codex",
+      "43": "Cursor",
+      "44": "Higgsfield",
+      "45": "Azure AD B2C",
+      "46": "SAML 2.0",
+      "47": "OAuth",
+      "48": "XML",
+      "49": "Pandas",
+      "50": "MobX",
+      "51": "WebSockets",
+      "52": "HLS",
+      "53": "Wowza",
+      "54": "Three.js",
+      "55": "WebGL",
+      "56": "WordPress",
+      "57": "SVG",
       "1": "Python",
       "2": "JavaScript",
       "3": "TypeScript",
@@ -222,10 +238,9 @@
       "35": "Terraform",
       "36": "Cypress",
       "37": "CloudWatch",
-      "38": "Tehisintellekti abil arendamine",
       "39": "GitHub Copilot",
       "40": "ChatGPT",
-      "41": "Claude Code"
+      "41": "Claude"
     },
     "groups": {
       "Languages": "Keeled",
@@ -235,7 +250,8 @@
       "Frameworks": "Raamistikud",
       "DevTools": "Arendustööriistad",
       "IT": "IT",
-      "Design": "Disain"
+      "Design": "Disain",
+      "AiAssistedDesign": "Tehisintellekti abil disain"
     },
     "views": {
       "development": {

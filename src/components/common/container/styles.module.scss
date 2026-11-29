@@ -1,0 +1,6 @@
+@use "../../../styles/variables" as *;
+
+:where(.container) { margin-inline: auto; min-width: 0; }
+:where(.wide) { max-width: $content-width-wide; }
+:where(.standard) { max-width: $content-width-standard; }
+:where(.prose) { max-width: $readable-width; }

@@ -1,8 +1,6 @@
-@use "../../../styles/surfaces" as surface;
+@use "../../../styles/mixins" as *;
 @use "../../../styles/colors" as *;
 @use "../../../styles/variables" as *;
-@use "../../../styles/typography" as *;
-@use "../../../styles/interactions" as interaction;
 
 .topBar {
   display: flex;
@@ -10,39 +8,7 @@
   gap: $space * 3;
 }
 
-.search {
-  align-items: center;
-  display: flex;
-  gap: $space;
-  padding: 0 $space * 2;
-  flex: 1;
-  min-width: 0;
-  backdrop-filter: blur(2px);
-  height: $control-height - $space-sm;
-  border-radius: $space * 2;
-  @include interaction.gradient-outline;
-  &::before { background: $highlight-gradient; }
-
-  i {
-    color: $theme-subtext-color;
-  }
-
-  input {
-    @include text;
-    background: transparent;
-    border: 0;
-    color: $theme-subtext-color;
-    outline: 0;
-    padding: 0;
-    height: 100%;
-    width: 100%;
-
-    &::placeholder {
-      color: $theme-subtext-color;
-    }
-  }
-
-}
+.search { flex: 1; }
 
 .filters {
   display: flex;
@@ -52,27 +18,12 @@
   > :last-child { flex: 0 0 36%; }
 }
 
-.srOnly {
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  padding: 0;
-  position: absolute;
-  width: 1px;
-}
-
 .categories {
   flex-wrap: wrap;
   display: flex;
   gap: $space * 0.8;
 
-  button {
-    @include pill;
-    @include surface.rainbow-pill;
 
-
-
-  }
 }
 
 @media (max-width: $small-screen) {

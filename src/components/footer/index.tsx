@@ -1,7 +1,8 @@
+import { Button } from "@components/common/button";
 import { useMemo } from "react";
 import { useTranslation } from "react-i18next";
-import { useThemeStore } from "../../stores/ThemeStore";
-import { githubProfileUrl, linkedinProfileUrl } from "../../service/consts";
+import { useThemeStore } from "@stores/ThemeStore";
+import { githubProfileUrl, linkedinProfileUrl } from "@service/consts";
 import styles from "./styles.module.scss";
 
 export const Footer = () => {
@@ -34,13 +35,13 @@ export const Footer = () => {
             </a>
           </div>
         </div>
-        <button className={styles.themeToggle} onClick={toggleTheme} type="button">
+        <Button className={styles.themeToggle} onClick={toggleTheme} type="button">
           <i
             className={`fa ${theme === "light" ? "fa-moon-o" : "fa-sun-o"}`}
             aria-hidden="true"
           />
           {t(`theme.${theme === "light" ? "dark" : "light"}`)}
-        </button>
+        </Button>
         <div className={styles.trademark}>© {year}</div>
       </div>
     </footer>

@@ -1,9 +1,9 @@
-@use "../../../styles/mixins";
+@use "../../../styles/mixins" as *;
+@use "mobile";
+@use "immersive";
 
 @use "../../../styles/variables" as *;
 @use "../../../styles/colors" as *;
-@use "../../../styles/typography" as *;
-@use "../../../styles/interactions" as interaction;
 
 .hero {
   background: $subtle-gradient, $theme-surface-color;
@@ -107,7 +107,6 @@
   margin-top: $space * 3;
 
   a {
-    @include button;
     align-items: center;
     border: 0;
     display: inline-flex;
@@ -122,15 +121,11 @@
   }
 }
 
-.primaryAction {
-  @include interaction.gradient-button;
-}
+.primaryAction { flex-shrink: 0; }
 
-.secondaryAction {
-  @include interaction.blur-button;
-}
+.secondaryAction { flex-shrink: 0; }
 
-.skills { margin: $space * 3 0 0; max-width: $content-width-large; }
+.skills { margin: $space * 3 0 0; max-width: $content-width-small; }
 
 .languageDropdown > button {
   border-bottom: 2px solid $primary-color;
@@ -152,6 +147,6 @@
   .skills { margin-top: $space * 2; }
 }
 
-@include mixins.hero-mobile;
+@include mobile.responsive;
 
-@include mixins.hero-immersive;
+@include immersive.responsive;

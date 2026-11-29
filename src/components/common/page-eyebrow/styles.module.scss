@@ -1,4 +1,4 @@
-@use "../../../styles/typography" as *;
+@use "../../../styles/mixins" as *;
 
 .pageEyebrow {
   @include muted-eyebrow;

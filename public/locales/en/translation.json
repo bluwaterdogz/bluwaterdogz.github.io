@@ -28,7 +28,7 @@
     "aboutHeader": "Who am I?",
     "aboutLead": "I'm a full-stack software engineer with a strong foundation in frontend development and experience building the systems behind complex products.",
     "about": "My work spans search, analytics, data processing, APIs, and user interfaces across advertising technology, healthcare, and consumer platforms. I've also led frontend modernization efforts, working across teams to improve architecture, solve challenging technical problems, and deliver software that's reliable, scalable, and intuitive to use.",
-    "aboutEyebrow": "About me",
+    "aboutEyebrow": "About",
     "aboutTitle": "Software Engineering and Technical Leadership",
     "aboutLink": "More about me",
     "features": {
@@ -43,8 +43,8 @@
     "section1Content1": "In my role as a Senior Software Engineer at pharmaceutical tech startup Faro Health, I built and optimized REST and CQRS-based microservices and UI modules using TypeScript, Node.js, PostgreSQL, Jest, and React. I designed and developed feature slices and POCs, wrote unit and integration tests, optimized application performance, and built deployment pipelines with GitHub Actions.",
     "section1Content2": "Previously, I led an international remote front-end team at Various Inc., collaborating closely with designers to modernize legacy JavaScript and Perl-based video streaming apps. We migrated them to a scalable, high-performance React and TypeScript stack with Next.js, MOBX, WebSockets, and Python, backed by REST APIs and a CI/CD pipeline for seamless deployment.",
     "experience": {
-      "eyebrow": "Experienced",
-      "title": "Experienced",
+      "eyebrow": "Experience",
+      "title": "A decade + of Technical Work",
       "lead": "I build and improve production software across product interfaces, APIs, data systems, search, and cloud infrastructure.",
       "summary": "My recent work has connected those layers across audience-intelligence and advertising workflows.",
       "scope": "Earlier roles included clinical-study tools at Faro Health and video streaming for Cams at Various Inc. ",
@@ -73,8 +73,8 @@
       }
     },
     "leadership": {
-      "eyebrow": "Technical Leader",
-      "title": "Technical Leader",
+      "eyebrow": "Leadership",
+      "title": "Fostering positive effective teamwork",
       "copy1": "I've led and collaborated with distributed teams across the US, Europe, Taiwan, and China, working across product, design, engineering, data, and infrastructure.",
       "copy2": "My approach is straightforward: establish clear technical direction, plan and anticipate risks early, coordinate appropriately and maintain focus on shipping reliable work. In prior positions that has meant coordinating changes across several services and repositories while maintaining API stability and improving user experience.",
       "copy3": "I'm comfortable moving between architecture and implementation, designing systems, reviewing and evaluating tradeoffs, improving development workflows, and helping teams turn broad requirements into concrete, scalable solutions.",
@@ -123,8 +123,8 @@
     "section2": "In my spare time I love to climb, play chess, explore by motorcycle, and practice Muay Thai.",
     "location": "Currently based in Chiang Mai, Thailand",
     "cta": "Get in touch",
-    "outsideCode": "Outside of code",
-    "buildWith": "I build with",
+    "outsideCode": "Hobbies",
+    "buildWith": "Tools",
     "interests": {
       "climbing": {
         "title": "Climbing",
@@ -145,7 +145,7 @@
     },
     "quote": "I believe in writing code that's clean, scalable, and built to last. I care about thoughtful user experiences and products that make a real impact.",
     "process": {
-      "eyebrow": "My process",
+      "eyebrow": "Process",
       "title": "From problem to production",
       "description": "A collaborative, iterative approach that keeps goals, technical decisions, and requirements clear from discovery through release.",
       "generativeTitle": "AI-assisted software engineering, with experienced human oversight",
@@ -185,6 +185,22 @@
     "projectsLink": "View projects",
     "projectsMenu": "Projects",
     "names": {
+      "42": "Codex",
+      "43": "Cursor",
+      "44": "Higgsfield",
+      "45": "Azure AD B2C",
+      "46": "SAML 2.0",
+      "47": "OAuth",
+      "48": "XML",
+      "49": "Pandas",
+      "50": "MobX",
+      "51": "WebSockets",
+      "52": "HLS",
+      "53": "Wowza",
+      "54": "Three.js",
+      "55": "WebGL",
+      "56": "WordPress",
+      "57": "SVG",
       "1": "Python",
       "2": "JavaScript",
       "3": "TypeScript",
@@ -222,10 +238,9 @@
       "35": "Terraform",
       "36": "Cypress",
       "37": "CloudWatch",
-      "38": "AI-Assisted Development",
       "39": "GitHub Copilot",
       "40": "ChatGPT",
-      "41": "Claude Code"
+      "41": "Claude"
     },
     "groups": {
       "Languages": "Languages",
@@ -235,7 +250,8 @@
       "Frameworks": "Frameworks",
       "DevTools": "Dev Tools",
       "IT": "IT",
-      "Design": "Design"
+      "Design": "Design",
+      "AiAssistedDesign": "AI-assisted design"
     },
     "views": {
       "development": {
@@ -353,85 +369,220 @@
       "stories": {
         "1": {
           "kicker": "Clinical-study product engineering",
-          "summary": "Clinical-study design features, backend integrations, automated testing, and deployment pipelines.",
+          "summary": "Full-stack feature development, reactive data synchronization, event sourcing, automated testing and deployment tooling for a clinical-study design platform.",
           "sections": {
             "overview": {
               "title": "Clinical-study design platform",
-              "content": "I contributed to Faro Study Designer, a healthcare product used to plan, document, and evaluate clinical protocols. I developed clinical-study features using React and TypeScript, integrated backend services, and contributed automated tests and deployment pipelines."
+              "content": "Contributed to the development of Faro Study Designer, a healthcare product used to plan, document and evaluate clinical protocols. Developed features across React interfaces, TypeScript services and PostgreSQL data models using CQRS and event sourcing."
             },
             "contributions": {
-              "title": "Contribution and outcomes",
+              "title": "Technical contributions",
               "nodes": {
-                "features": { "label": "Product features", "detail": "Built frontend and backend feature slices for study-design workflows" },
-                "integrations": { "label": "Service integration", "detail": "Integrated UI modules with REST and CQRS-style service boundaries" },
-                "testing": { "label": "Reliability", "detail": "Improved reliability with unit and integration tests" },
-                "delivery": { "label": "Delivery", "detail": "Used GitHub Actions to support automated testing, builds, and deployments" }
+                "features": {
+                  "label": "Interactive interfaces",
+                  "detail": "Developed drag-and-drop functionality, complex forms and interactive visualization modules."
+                },
+                "reactive": {
+                  "label": "Reactive data synchronization",
+                  "detail": "Used RxJS to synchronize application state with asynchronous data updates."
+                },
+                "cqrs": {
+                  "label": "CQRS and event sourcing",
+                  "detail": "Developed commands, queries, handlers, domain models and service integrations as part of vertical feature slices."
+                },
+                "database": {
+                  "label": "Database development",
+                  "detail": "Designed and modified PostgreSQL data models, queries and migrations."
+                },
+                "versioning": {
+                  "label": "Versioning and auditing",
+                  "detail": "Contributed to study versioning, auditing and change-tracking functionality."
+                },
+                "testing": {
+                  "label": "Automated testing",
+                  "detail": "Developed unit, integration and frontend end-to-end tests."
+                },
+                "delivery": {
+                  "label": "Deployment workflows",
+                  "detail": "Migrated Jenkins workflows to GitHub Actions and maintained automated testing, build and deployment pipelines."
+                }
               }
-            },
-            "outcome": {
-              "content": "The work expanded clinical-study functionality, automated test coverage, and support for ongoing development."
             }
           }
         },
         "2": {
-          "kicker": "Modernizing a real-time product",
-          "summary": "Frontend modernization for live discovery, video, chat, and interactive session workflows.",
+          "kicker": "Modernizing a real-time application",
+          "summary": "Technical leadership and frontend modernization for a high-traffic video streaming and interactive chat platform.",
           "sections": {
             "overview": {
-              "title": "Cams real-time product modernization",
-              "content": "I led frontend modernization work for Cams, a mature high-traffic platform with live discovery, video, chat, public rooms, and private interactive sessions. The work required preserving active product behavior while migrating legacy JavaScript and Perl-backed application functionality to React, TypeScript, and Next.js, integrated with WebSocket and Python services"
+              "title": "Frontend modernization",
+              "content": "Led the incremental modernization of Cams, migrating legacy JavaScript interfaces to React, TypeScript and Next.js while maintaining compatibility with existing services and product functionality. Established the frontend architecture, shared libraries, component organization and state management patterns."
             },
             "contributions": {
-              "title": "Contribution and outcomes",
+              "title": "Real-time application development",
               "nodes": {
-                "leadership": { "label": "Team leadership", "detail": "Coordinated an international frontend team across product, design, and engineering priorities" },
-                "discovery": { "label": "Product workflows", "detail": "Improved discovery, presence, chat, and session-state interfaces" },
-                "realtime": { "label": "Real-time behavior", "detail": "Supported real-time UI updates without disrupting active video streams and chat sessions" },
-                "modernization": { "label": "Modernization", "detail": "Migrated legacy interfaces and functionality to React and TypeScript" }
+                "video": {
+                  "label": "Video playback",
+                  "detail": "Developed frontend video playback and session interfaces using HLS and Wowza streaming services."
+                },
+                "sessions": {
+                  "label": "Interactive sessions",
+                  "detail": "Developed WebSocket-driven interfaces for chat, private sessions, notifications and other real-time interactions."
+                },
+                "state": {
+                  "label": "State management",
+                  "detail": "Used MobX for application state and RxJS for reactive data synchronization."
+                },
+                "performance": {
+                  "label": "Performance and reliability",
+                  "detail": "Improved rendering performance, event handling, connection recovery and browser compatibility."
+                },
+                "legacy": {
+                  "label": "Legacy integration",
+                  "detail": "Developed modular adapters to maintain compatibility throughout the migration."
+                }
               }
             },
+            "leadership": {
+              "title": "Technical leadership",
+              "content": "Led a distributed frontend team of approximately ten engineers. Responsibilities included architectural decisions, technical planning, code reviews, mentoring, task delegation and coordination with backend engineering, product and design teams."
+            },
             "outcome": {
-              "content": "The modernization updated the frontend architecture for live discovery, video, chat, and private sessions while preserving existing functionality."
+              "content": "Completed the incremental frontend migration and deployed the modernized application to production."
             }
           }
         },
         "3": {
-          "kicker": "Public-information and surveys",
-          "summary": "A civic website helping residents understand proposed planning changes and participate in the process.",
+          "kicker": "Public information and community participation",
+          "summary": "Custom WordPress development, public surveys and technical leadership for the San Anselmo General Plan Update.",
           "sections": {
             "overview": {
-              "title": "San Anselmo city planning website",
-              "content": "A WordPress website for the 2025 San Anselmo General Plan Update that provides residents with information on proposed changes to the town's infrastructure, zoning, and public spaces. It includes project updates, sustainability initiatives, transportation improvements, and public surveys for community feedback."
+              "title": "Public-information website",
+              "content": "Developed a responsive website providing residents with information about proposed changes to infrastructure, zoning, transportation and public spaces, along with surveys for community feedback."
+            },
+            "contributions": {
+              "title": "Technical contributions",
+              "nodes": {
+                "theme": {
+                  "label": "WordPress development",
+                  "detail": "Developed a custom theme, reusable page templates and a shared design system."
+                },
+                "surveys": {
+                  "label": "Public participation",
+                  "detail": "Implemented surveys and resident feedback functionality."
+                },
+                "responsive": {
+                  "label": "Responsive design",
+                  "detail": "Translated Figma designs into responsive website layouts."
+                },
+                "leadership": {
+                  "label": "Technical leadership",
+                  "detail": "Recruited and led a team of developers."
+                },
+                "maintenance": {
+                  "label": "Production maintenance",
+                  "detail": "Managed deployment and maintained the website for two years."
+                }
+              }
             }
           }
         },
         "4": {
           "kicker": "Agency website development",
-          "summary": "A maintainable marketing site for a San Francisco Bay Area design and development agency.",
+          "summary": "Custom WordPress development, interactive features, frontend tooling and responsive design for a Bay Area design and development agency.",
           "sections": {
             "overview": {
-              "title": "Launch Brigade website",
-              "content": "Launch Brigade is a web design and development agency based in the San Francisco Bay Area. I contributed to the development of the agency's responsive website, including page layouts, content presentation, and frontend implementation."
+              "title": "Website development",
+              "content": "Developed a custom WordPress theme with reusable page templates and a shared design system. Collaborated with designers to implement responsive layouts, custom animations and interactive features."
+            },
+            "contributions": {
+              "title": "Technical contributions",
+              "nodes": {
+                "theme": {
+                  "label": "Theme development",
+                  "detail": "Developed custom WordPress templates and responsive layouts."
+                },
+                "animations": {
+                  "label": "Interactive features",
+                  "detail": "Implemented custom animations and animated SVGs."
+                },
+                "tooling": {
+                  "label": "Development tooling",
+                  "detail": "Established Webpack build tooling and SCSS styling architecture."
+                },
+                "ownership": {
+                  "label": "Project ownership",
+                  "detail": "Managed implementation, deployment and ongoing production maintenance."
+                }
+              }
             }
           }
         },
         "5": {
-          "kicker": "Exploring clinical-study analytics",
-          "summary": "A Pandas-based analytics prototype for querying and visualizing clinical-study data.",
+          "kicker": "Clinical-study analytics",
+          "summary": "A configurable analytics prototype for evaluating clinical-study costs, patient burden and blood collection volumes.",
           "sections": {
             "overview": {
-              "title": "Data analytics dashboard proof of concept",
-              "content": "The Data Analytics Dashboard was a Pandas-based proof of concept that used Study Designer data stored in a star schema to create an analytics microservice and frontend. It allowed users to filter and analyze Study Designer data through a frontend connected to the analytics service."
+              "title": "Clinical-study analytics",
+              "content": "Designed and developed an analytics microservice using Python, Flask and Pandas. The prototype allowed users to configure reports and evaluate clinical-study metrics through an interactive dashboard."
+            },
+            "contributions": {
+              "title": "Technical contributions",
+              "nodes": {
+                "modeling": {
+                  "label": "Data modeling",
+                  "detail": "Collaborated on the design of a star schema for clinical-study analytics."
+                },
+                "processing": {
+                  "label": "Data processing",
+                  "detail": "Used Pandas for statistical analysis, dataset joins, filtering, aggregation and data transformation."
+                },
+                "service": {
+                  "label": "Analytics service",
+                  "detail": "Developed a Flask microservice supporting configurable metrics, dimensions, filters, grouping and data hierarchies."
+                },
+                "evaluation": {
+                  "label": "Scalability evaluation",
+                  "detail": "Evaluated the suitability of a custom analytics implementation for processing data across clinical studies."
+                }
+              }
+            },
+            "outcome": {
+              "content": "Demonstrated the prototype to internal stakeholders. The evaluation informed the decision not to pursue a fully custom analytics implementation."
             }
           }
         },
         "6": {
           "kicker": "Organization-specific authentication",
-          "summary": "Identity-provider-agnostic SSO for organizations using their own authentication services.",
+          "summary": "Single sign-on using Azure AD B2C, OAuth and SAML 2.0 for organizations using external identity providers.",
           "sections": {
             "overview": {
-              "title": "Faro B2C SSO implementation",
-              "content": "An identity-provider-agnostic single sign-on implementation for Study Designer. It allowed organizations to authenticate users through their existing identity providers using SAML or OAuth-based integrations, with authenticated access to the application API."
+              "title": "Identity federation",
+              "content": "Implemented single sign-on for Study Designer using Azure AD B2C, supporting Google authentication and integration with corporate identity providers."
+            },
+            "contributions": {
+              "title": "Technical contributions",
+              "nodes": {
+                "identity": {
+                  "label": "Identity provider integration",
+                  "detail": "Configured OAuth and SAML 2.0 integrations."
+                },
+                "policies": {
+                  "label": "Custom authentication policies",
+                  "detail": "Developed custom XML policies, technical profiles, claims transformations and user journeys."
+                },
+                "provisioning": {
+                  "label": "Account provisioning",
+                  "detail": "Implemented account provisioning for users authenticating through external identity providers."
+                },
+                "api": {
+                  "label": "API integration",
+                  "detail": "Integrated token-based authentication with application services."
+                }
+              }
+            },
+            "outcome": {
+              "content": "Deployed the SSO implementation to production, extending the authentication options available to customer organizations."
             }
           }
         },
@@ -446,12 +597,12 @@
           }
         },
         "8": {
-          "kicker": "Complex geometry in the browser",
-          "summary": "Frontend prototype work for a cloud platform focused on intricate additive-manufacturing models.",
+          "kicker": "Interactive 3D modeling",
+          "summary": "Frontend architecture and interactive 3D visualization for an additive-manufacturing product prototype.",
           "sections": {
             "overview": {
-              "title": "Metafold 3D MVP",
-              "content": "Metafold 3D is a cloud platform for designing complex 3D models optimized for additive manufacturing. I contributed frontend prototype work for visualizing and working with intricate geometries such as lightweight lattice structures."
+              "title": "Browser-based 3D modeling",
+              "content": "Developed the frontend architecture for an investor-facing MVP using React, TypeScript, Three.js and WebGL. Implemented camera controls, object selection, scaling and interactive interfaces for performing operations on complex lattice structures."
             }
           }
         },
@@ -467,20 +618,52 @@
             "architecture": {
               "title": "One search contract across the stack",
               "nodes": {
-                "interface": { "label": "React + Next.js", "detail": "Autocomplete, infinite scroll, date filters" },
-                "api": { "label": "FastAPI", "detail": "Pagination and query contracts" },
-                "search": { "label": "PostgreSQL + OpenSearch", "detail": "Historical data and indexed discovery" },
-                "exports": { "label": "Redis + streaming exports", "detail": "Fast reads and filter-aware CSV output" }
+                "interface": {
+                  "label": "React + Next.js",
+                  "detail": "Autocomplete, infinite scroll, date filters"
+                },
+                "api": {
+                  "label": "FastAPI",
+                  "detail": "Pagination and query contracts"
+                },
+                "search": {
+                  "label": "PostgreSQL + OpenSearch",
+                  "detail": "Historical data and indexed discovery"
+                },
+                "exports": {
+                  "label": "Caching and exports",
+                  "detail": "Cached reads and filter-aware CSV output"
+                }
               }
             },
             "progression": {
               "title": "Engineering progression",
               "steps": {
-                "discover": { "label": "Discover", "title": "Define the audience workflow", "content": "I defined search, filtering, pagination, historical reporting, and export requirements for advertiser research." },
-                "connect": { "label": "Connect", "title": "Join APIs, indexes, and data stores", "content": "I integrated FastAPI services, PostgreSQL queries, OpenSearch indexes, and Redis caching behind a shared search contract." },
-                "interact": { "label": "Interact", "title": "Implement interactive search", "content": "I built server-side autocomplete, infinite scrolling, date filtering, and channel statistics in React and Next.js." },
-                "export": { "label": "Export", "title": "Preserve search filters in file exports", "content": "Streaming CSV exports used the active search and filter parameters from the interface." },
-                "validate": { "label": "Validate", "title": "Test search, filtering, and exports", "content": "I verified behavior across the interface, API boundaries, search infrastructure, and data services so each path produced consistent results." }
+                "discover": {
+                  "label": "Discover",
+                  "title": "Define the audience workflow",
+                  "content": "Defined search, filtering, pagination, historical reporting, and export requirements for advertiser research."
+                },
+                "connect": {
+                  "label": "Connect",
+                  "title": "Join APIs, indexes, and data stores",
+                  "content": "Integrated API, search, storage, and caching functionality to support consistent search behavior."
+                },
+                "interact": {
+                  "label": "Interact",
+                  "title": "Implement interactive search",
+                  "content": "Built server-side autocomplete, infinite scrolling, date filtering, and channel statistics in React and Next.js."
+                },
+                "export": {
+                  "label": "Export",
+                  "title": "Preserve search filters in file exports",
+                  "content": "Streaming CSV exports used the active search and filter parameters from the interface."
+                },
+                "validate": {
+                  "label": "Validate",
+                  "title": "Test search, filtering, and exports",
+                  "content": "Verified behavior across the interface, API boundaries, search infrastructure, and data services so each path produced consistent results."
+                }
               }
             },
             "outcome": {
@@ -500,21 +683,57 @@
             "pipeline": {
               "title": "The context pipeline",
               "steps": {
-                "ingest": { "label": "Ingest", "title": "Ingest webpage, video, and channel data", "content": "I helped develop tooling to ingest webpage, video, and channel data for asynchronous processing." },
-                "normalize": { "label": "Normalize", "title": "Normalize URLs for consistent matching", "content": "Standardized URL formats and aliases so records referring to the same resource could be matched." },
-                "dedupe": { "label": "Dedupe", "title": "Identify duplicates and reduce repeated processing", "content": "Deduplication and alias reconciliation reduced redundant processing while maintaining associations between alternate URLs and their canonical records." },
-                "classify": { "label": "Classify", "title": "Classify normalized content", "content": "Batch processing passed normalized metadata to downstream classification services." },
-                "persist": { "label": "Persist", "title": "Persist metadata and processing state", "content": "I improved metadata storage and reuse across services and maintained checkpoints to track processing progress." },
-                "recover": { "label": "Recover", "title": "Make failures diagnosable", "content": "Retries and checkpoints supported recovery from failed jobs, while CloudWatch logs helped investigate failures." }
+                "ingest": {
+                  "label": "Ingest",
+                  "title": "Ingest webpage, video, and channel data",
+                  "content": "Contributed to tooling to ingest webpage, video, and channel data for asynchronous processing."
+                },
+                "normalize": {
+                  "label": "Normalize",
+                  "title": "Normalize URLs for consistent matching",
+                  "content": "Standardized URL formats and aliases so records referring to the same resource could be matched."
+                },
+                "dedupe": {
+                  "label": "Dedupe",
+                  "title": "Identify duplicates and reduce repeated processing",
+                  "content": "Deduplication and alias reconciliation reduced redundant processing while maintaining associations between alternate URLs and their canonical records."
+                },
+                "classify": {
+                  "label": "Classify",
+                  "title": "Classify normalized content",
+                  "content": "Batch processing passed normalized metadata to downstream classification services."
+                },
+                "persist": {
+                  "label": "Persist",
+                  "title": "Persist metadata and processing state",
+                  "content": "Improved metadata storage and reuse across services and improved processing-state tracking."
+                },
+                "recover": {
+                  "label": "Recover",
+                  "title": "Make failures diagnosable",
+                  "content": "Improved recovery from failed processing jobs and used CloudWatch logs to investigate failures."
+                }
               }
             },
             "architecture": {
               "title": "Processing, persistence, and recovery components",
               "nodes": {
-                "urls": { "label": "URL normalization", "detail": "Normalization, aliases, parsing, fallbacks" },
-                "services": { "label": "Python services", "detail": "Batch processing and metadata persistence" },
-                "serverless": { "label": "AWS serverless", "detail": "Lambda and SQS orchestration" },
-                "diagnostics": { "label": "CloudWatch diagnostics", "detail": "Logging, monitoring, and failure investigation" }
+                "urls": {
+                  "label": "URL normalization",
+                  "detail": "Normalization, aliases, parsing, fallbacks"
+                },
+                "services": {
+                  "label": "Python services",
+                  "detail": "Batch processing and metadata persistence"
+                },
+                "serverless": {
+                  "label": "AWS serverless",
+                  "detail": "Asynchronous processing and job orchestration"
+                },
+                "diagnostics": {
+                  "label": "CloudWatch diagnostics",
+                  "detail": "Logging, monitoring, and failure investigation"
+                }
               }
             },
             "outcome": {
@@ -534,19 +753,47 @@
             "architecture": {
               "title": "Reconcile before presenting",
               "nodes": {
-                "platforms": { "label": "External platforms", "detail": "FreeWheel and Google Ad Manager" },
-                "resolution": { "label": "Entity resolution", "detail": "Source-qualified selections and duplicate disambiguation" },
-                "pipelines": { "label": "Data pipelines", "detail": "Snowflake, Dagster, PostgreSQL, and reporting caches" },
-                "workflows": { "label": "Product workflows", "detail": "Search, galleries, mappings, and CSV exports" }
+                "platforms": {
+                  "label": "External platforms",
+                  "detail": "FreeWheel and Google Ad Manager"
+                },
+                "resolution": {
+                  "label": "Entity resolution",
+                  "detail": "Source-qualified selections and duplicate disambiguation"
+                },
+                "pipelines": {
+                  "label": "Data pipelines",
+                  "detail": "Snowflake, Dagster, PostgreSQL, and reporting caches"
+                },
+                "workflows": {
+                  "label": "Product workflows",
+                  "detail": "Search, galleries, mappings, and CSV exports"
+                }
               }
             },
             "progression": {
               "title": "Integration",
               "steps": {
-                "connect": { "label": "Connect", "title": "Integrate external ad systems", "content": "I built advertiser and reporting-entity search across FreeWheel and Google Ad Manager data." },
-                "reconcile": { "label": "Reconcile", "title": "Resolve entity differences", "content": "Kept advertiser identifiers associated with their source platforms while distinguishing records with identical names." },
-                "sync": { "label": "Sync", "title": "Coordinate reporting data", "content": "I improved reporting caches and Dagster-managed data transformations involving Snowflake and PostgreSQL." },
-                "present": { "label": "Present", "title": "Build search, mapping, and export interfaces", "content": "Search results, galleries, mappings, and exports provided a common interface for data from both platforms." }
+                "connect": {
+                  "label": "Connect",
+                  "title": "Integrate external ad systems",
+                  "content": "Built advertiser and reporting-entity search across FreeWheel and Google Ad Manager data."
+                },
+                "reconcile": {
+                  "label": "Reconcile",
+                  "title": "Resolve entity differences",
+                  "content": "Kept advertiser identifiers associated with their source platforms while distinguishing records with identical names."
+                },
+                "sync": {
+                  "label": "Sync",
+                  "title": "Coordinate reporting data",
+                  "content": "Improved reporting caches and Dagster-managed data transformations involving Snowflake and PostgreSQL."
+                },
+                "present": {
+                  "label": "Present",
+                  "title": "Build search, mapping, and export interfaces",
+                  "content": "Search results, galleries, mappings, and exports provided a common interface for data from both platforms."
+                }
               }
             },
             "outcome": {
@@ -561,19 +808,47 @@
             "architecture": {
               "title": "Reliability across service boundaries",
               "nodes": {
-                "frontend": { "label": "Frontend", "detail": "Authenticated Cypress and initial Playwright coverage" },
-                "apis": { "label": "Application APIs", "detail": "Authentication, contracts, and configuration fixes" },
-                "pipelines": { "label": "ETL + Persona", "detail": "Reporting-cache synchronization and Python pipelines" },
-                "infrastructure": { "label": "AWS infrastructure", "detail": "Scheduled Lambda jobs, ingestion, and CloudWatch diagnostics" }
+                "frontend": {
+                  "label": "Frontend",
+                  "detail": "Cypress and initial Playwright coverage"
+                },
+                "apis": {
+                  "label": "Application APIs",
+                  "detail": "API contracts and service configuration improvements"
+                },
+                "pipelines": {
+                  "label": "ETL + Persona",
+                  "detail": "Reporting-cache synchronization and Python pipelines"
+                },
+                "infrastructure": {
+                  "label": "AWS infrastructure",
+                  "detail": "Scheduled Lambda jobs, ingestion, and CloudWatch diagnostics"
+                }
               }
             },
             "progression": {
               "title": "Operational Contributions",
               "steps": {
-                "identify": { "label": "Identify", "title": "Trace issues across services", "content": "I investigated production failures across frontend applications, APIs, ETL, Persona services, and AWS infrastructure." },
-                "improve": { "label": "Improve", "title": "Strengthen tests and infrastructure", "content": "Authenticated Cypress coverage, initial Playwright tests, scheduled Lambda jobs, and configuration fixes reduced release risk." },
-                "release": { "label": "Release", "title": "Coordinate cross-repository delivery", "content": "I coordinated related code changes, framework security updates, and releases across multiple repositories." },
-                "monitor": { "label": "Monitor", "title": "Monitor production and investigate failures", "content": "I used CloudWatch logs and post-release checks to monitor scheduled jobs and investigate production failures." }
+                "identify": {
+                  "label": "Identify",
+                  "title": "Trace issues across services",
+                  "content": "Investigated production failures across frontend applications, APIs, ETL, Persona services, and AWS infrastructure."
+                },
+                "improve": {
+                  "label": "Improve",
+                  "title": "Strengthen tests and infrastructure",
+                  "content": "Expanded Cypress coverage, introduced Playwright tests, and contributed infrastructure and configuration improvements."
+                },
+                "release": {
+                  "label": "Release",
+                  "title": "Coordinate cross-repository delivery",
+                  "content": "Coordinated related code changes, framework security updates, and releases across multiple repositories."
+                },
+                "monitor": {
+                  "label": "Monitor",
+                  "title": "Monitor production and investigate failures",
+                  "content": "Used CloudWatch logs and post-release checks to monitor scheduled jobs and investigate production failures."
+                }
               }
             },
             "outcome": {
@@ -593,19 +868,47 @@
             "architecture": {
               "title": "Shared components and design tokens",
               "nodes": {
-                "tokens": { "label": "Semantic tokens", "detail": "Shared visual language and Material UI variants" },
-                "patterns": { "label": "Interaction patterns", "detail": "Autocomplete, filters, pagination, and loading states" },
-                "integration": { "label": "Data integration", "detail": "API responses, pagination, and frontend state management" },
-                "coverage": { "label": "Regression coverage", "detail": "Jest, Cypress, and Playwright validation" }
+                "tokens": {
+                  "label": "Semantic tokens",
+                  "detail": "Shared visual language and Material UI variants"
+                },
+                "patterns": {
+                  "label": "Interaction patterns",
+                  "detail": "Autocomplete, filters, pagination, and loading states"
+                },
+                "integration": {
+                  "label": "Data integration",
+                  "detail": "API responses, pagination, and frontend state management"
+                },
+                "coverage": {
+                  "label": "Regression coverage",
+                  "detail": "Jest, Cypress, and Playwright validation"
+                }
               }
             },
             "progression": {
               "title": "Design-system progression",
               "steps": {
-                "audit": { "label": "Audit", "title": "Find repeated UX problems", "content": "I identified inconsistencies across dashboards, tables, galleries, search, filters, and loading states." },
-                "systemize": { "label": "Systemize", "title": "Build reusable interface patterns", "content": "Semantic tokens, Material UI variants, and shared React components replaced inconsistent implementations." },
-                "integrate": { "label": "Integrate", "title": "Integrate consumers with application APIs", "content": "I implemented component state handling for API responses, pagination, autocomplete, and export functionality." },
-                "validate": { "label": "Validate", "title": "Test UI Functionality", "content": "Jest, Cypress, and Playwright coverage verified authenticated paths and reduced regressions." }
+                "audit": {
+                  "label": "Audit",
+                  "title": "Find repeated UX problems",
+                  "content": "Identified inconsistencies across dashboards, tables, galleries, search, filters, and loading states."
+                },
+                "systemize": {
+                  "label": "Systemize",
+                  "title": "Build reusable interface patterns",
+                  "content": "Semantic tokens, Material UI variants, and shared React components replaced inconsistent implementations."
+                },
+                "integrate": {
+                  "label": "Integrate",
+                  "title": "Integrate consumers with application APIs",
+                  "content": "Implemented component state handling for API responses, pagination, autocomplete, and export functionality."
+                },
+                "validate": {
+                  "label": "Validate",
+                  "title": "Test UI Functionality",
+                  "content": "Developed Jest, Cypress, and Playwright tests to verify application behavior."
+                }
               }
             },
             "outcome": {
@@ -615,14 +918,14 @@
         }
       },
       "description": {
-        "1": "Clinical-study design features, collaboration workflows, service integrations, and delivery improvements for a healthcare product",
-        "2": "Frontend modernization and real-time product work for Cams video, chat, discovery, and session workflows",
-        "3": "Development of a city planning website with public information and resident surveys",
-        "4": "Responsive website development, layout design, and content organization for a Bay Area design agency",
-        "5": "Analytics proof of concept that created filterable reports using study-design data",
-        "6": "Identity-provider-agnostic SSO work that supported organization-specific authentication requirements",
+        "1": "Full-stack development for clinical-study design, reactive interfaces, service integrations, testing and deployment tooling",
+        "2": "Technical leadership and frontend modernization for real-time video streaming, chat and interactive sessions",
+        "3": "Custom WordPress development, public surveys, technical leadership and production maintenance for a city planning website",
+        "4": "Custom WordPress development, responsive layouts, SVG animations and frontend build tooling for a design agency",
+        "5": "Configurable clinical-study analytics prototype using Python, Flask and Pandas",
+        "6": "Production SSO implementation using Azure AD B2C, OAuth and SAML 2.0",
         "7": "Marketing-site implementation for an AI automotive inventory product",
-        "8": "Frontend prototype work for a geometric modeling product focused on complex lattice-structure visualization",
+        "8": "Frontend architecture and interactive 3D visualization for an additive-manufacturing MVP",
         "9": "Search, filtering, analytics, and export improvements that made audience and channel discovery faster and more reliable",
         "10": "URL normalization, metadata processing, duplicate detection, and recovery tooling for asynchronous ingestion jobs",
         "11": "Reporting, entity search, campaign-control, and export workflows that connected advertising operations data",

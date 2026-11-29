@@ -1,14 +1,15 @@
+@use "../../../styles/mixins" as *;
 @use "../../../styles/colors" as *;
 @use "../../../styles/variables" as *;
-@use "../../../styles/typography" as *;
-@use "../../../styles/layout" as layout;
 
 .hero {
+  position: relative;
+  isolation: isolate;
   padding-bottom: $space * 8;
 }
 
 .container {
-  @include layout.two-column(
+  @include two-column(
     minmax(0, 1.7fr) minmax(0, 0.8fr),
     clamp($space * 3, 5vw, $space * 6)
   );
@@ -35,17 +36,20 @@
 }
 
 
-.image {
-  aspect-ratio: 1;
-  max-height: 300px;
-  display: block;
-  height: 100%;
-  object-fit: contain;
+.polyhedron {
   width: 100%;
+  height: $space * 32;
+  align-self: center;
 }
 
 @media (max-width: $mobile-screen) {
   .hero {
     padding-bottom: $space * 6;
   }
+}
+
+.backgroundPolyhedron { z-index: -1; opacity: 0.7; }
+
+@media (max-width: $small-screen) {
+  .polyhedron, .backgroundPolyhedron { display: none; }
 }

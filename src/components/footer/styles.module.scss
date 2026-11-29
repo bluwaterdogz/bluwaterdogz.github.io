@@ -1,7 +1,6 @@
+@use "../../styles/mixins" as *;
 @use "../../styles/variables" as *;
 @use "../../styles/colors" as *;
-@use "../../styles/typography" as *;
-@use "../../styles/interactions" as interaction;
 
 .footer {
   background: $theme-surface-color;
@@ -36,12 +35,16 @@
 }
 
 .themeToggle {
-  @include button;
   align-items: center;
   display: inline-flex;
   gap: $space;
   padding: $space $space * 2;
-  @include interaction.blur-button;
+  & {
+    border: 0;
+    box-shadow: inset 0 0 0 1px $theme-border-color;
+  }
+  &:hover { box-shadow: none; }
+
 }
 
 .trademark { @include small; color: $theme-subtext-color; }

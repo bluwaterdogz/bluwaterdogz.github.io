@@ -1,11 +1,11 @@
 import styles from "./styles.module.scss";
 import { HTMLProps, useRef } from "react";
-import { navItems } from "../consts";
-import { useOutsideClick } from "../../../hooks/useOutsideClick";
-import { NavList } from "../nav-list";
-import { Lang } from "../../lang";
-import { useNavStore } from "../../../stores/NavStore";
-import { NavMenuIcon } from "../nav-menu-icon";
+import { navItems } from "@components/nav/consts";
+import { useOutsideClick } from "@hooks/useOutsideClick";
+import { NavList } from "@components/nav/nav-list";
+import { Lang } from "@components/lang";
+import { useNavStore } from "@stores/NavStore";
+import { NavMenuIcon } from "@components/nav/nav-menu-icon";
 
 interface MobileNavProps extends HTMLProps<HTMLDivElement> {
   open?: boolean;

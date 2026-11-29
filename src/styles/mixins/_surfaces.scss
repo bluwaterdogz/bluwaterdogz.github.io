@@ -1,0 +1,36 @@
+@use "../colors" as *;
+@use "../variables" as *;
+@use "../gradients" as *;
+@use "tokens" as *;
+@use "borders" as *;
+
+@mixin transparent-surface($blur-radius: $blur, $gradient: false) {
+  background: var(--interactive-surface);
+  @if $gradient {
+    background: $subtle-gradient;
+  }
+  backdrop-filter: blur($blur-radius);
+  -webkit-backdrop-filter: blur($blur-radius);
+}
+
+@mixin pill-surface {
+  @include transparent-surface;
+  border: 1px solid currentColor;
+  border-radius: var(--pill-radius, 999px);
+  box-sizing: border-box;
+  color: $primary-color;
+  min-height: var(--pill-height, #{$space * 2.6});
+  padding: $space-sm * 0.6 $space * 0.8;
+}
+
+@mixin rainbow-pill {
+  @include pill-surface;
+  background: transparent;
+  color: $primary-color;
+  @include gradient-border($highlight-gradient);
+  &:hover, &[aria-pressed="true"] {
+    background: $highlight-gradient;
+    color: var(--gradient-pill-text, #{$white});
+    border-color: transparent;
+  }
+}

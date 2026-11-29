@@ -1,8 +1,8 @@
-import { ReactNode } from "react";
-import { PageEyebrow } from "../page-eyebrow";
+import { type ComponentPropsWithoutRef, ReactNode } from "react";
+import { PageEyebrow } from "@components/common/page-eyebrow";
 import styles from "./styles.module.scss";
 
-interface PageHeadingProps {
+interface PageHeadingProps extends Omit<ComponentPropsWithoutRef<"div">, "title"> {
   children?: ReactNode;
   className?: string;
   contentClassName?: string;
@@ -20,8 +20,9 @@ export const PageHeading = ({
   descriptionClassName = "",
   eyebrow,
   title,
+  ...props
 }: PageHeadingProps) => (
-  <div className={`${styles.heading} ${className}`}>
+  <div {...props} className={`${styles.heading} ${className}`}>
     <PageEyebrow>{eyebrow}</PageEyebrow>
     <div className={contentClassName}>
       <h1>{title}</h1>

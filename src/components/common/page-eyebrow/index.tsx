@@ -1,7 +1,7 @@
-import { ReactNode } from "react";
+import { type ComponentPropsWithoutRef, ReactNode } from "react";
 import styles from "./styles.module.scss";
 
-interface PageEyebrowProps {
+interface PageEyebrowProps extends ComponentPropsWithoutRef<"p"> {
   children: ReactNode;
   className?: string;
 }
@@ -9,6 +9,7 @@ interface PageEyebrowProps {
 export const PageEyebrow = ({
   children,
   className = "",
+  ...props
 }: PageEyebrowProps) => (
-  <p className={`${styles.pageEyebrow} ${className}`}>{children}</p>
+  <p {...props} className={`${styles.pageEyebrow} ${className}`}>{children}</p>
 );

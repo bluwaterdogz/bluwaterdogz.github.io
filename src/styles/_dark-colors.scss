@@ -1,6 +1,13 @@
 @use "colors" as *;
 
 $colors: (
+    "body-text": $white,
+    "display-text": $white,
+    "pill-active-text": $white,
+    "gradient-pill-text": $ink,
+    "gradient-primary": var(--highlight),
+    "button-text": $white,
+    "control-text": var(--subtext),
     "accent": $cyan,
     "accent-mid": $blue,
     "text": #f3f5fc,

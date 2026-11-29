@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { PolyhedronCardList } from "../../components/common/polyhedron-card-list";
+import { PolyhedronCardList } from "@components/common/polyhedron-card-list";
 
 const interests = ["climbing", "chess", "dirtbike", "muayThai"];
 

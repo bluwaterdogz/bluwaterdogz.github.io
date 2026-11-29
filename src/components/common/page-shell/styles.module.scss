@@ -8,11 +8,6 @@
     $page-padding-block-end $page-padding-inline-start;
 }
 
-:where(.container) {
-  margin: 0 auto;
-  max-width: $content-width-wide;
-}
-
 @media (max-width: $medium-screen) {
   :where(.page) {
     padding: $page-padding-block-start $page-padding-inline-tablet
@@ -28,15 +23,9 @@
 }
 
 .animated { position: relative; isolation: isolate; }
-.mesh {
-  height: min(200svh, 1920px);
-  inset: 0 0 auto;
-  mask-image: gradient(to bottom, black 65%, transparent);
-  opacity: 0.5;
-  pointer-events: none;
-  position: absolute;
-  width: 100%;
-  z-index: -1;
+.hasEnder {
+  position: relative;
+  isolation: isolate;
+  view-timeline-name: --page-end;
+  view-timeline-axis: block;
 }
-
-.backgroundClip { position: absolute; inset: 0; overflow: clip; pointer-events: none; z-index: -1; }

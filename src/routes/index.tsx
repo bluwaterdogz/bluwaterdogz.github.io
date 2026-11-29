@@ -1,14 +1,14 @@
 import { createBrowserRouter } from "react-router-dom";
-import { HomePage } from "../pages/home";
-import { SkillsPage } from "../pages/skills";
-import { ProjectsPage } from "../pages/projects";
-import { NotFoundPage } from "../pages/404";
-import { ProjectPage } from "../pages/project";
-import { DefaultLayout } from "../layouts/default";
-import { AboutPage } from "../pages/about";
-import { MicroappsPage } from "../pages/microapps";
-import { microapps } from "../pages/microapps/registry";
-import { PlaceholderPage } from "../pages/placeholder";
+import { HomePage } from "@pages/home";
+import { SkillsPage } from "@pages/skills";
+import { ProjectsPage } from "@pages/projects";
+import { NotFoundPage } from "@pages/404";
+import { ProjectPage } from "@pages/project";
+import { DefaultLayout } from "@layouts/default";
+import { AboutPage } from "@pages/about";
+import { MicroappsPage } from "@pages/microapps";
+import { microapps } from "@pages/microapps/registry";
+import { PlaceholderPage } from "@pages/placeholder";
 import { LazyMicroapp } from "./lazy-microapp";
 
 export const router = createBrowserRouter([

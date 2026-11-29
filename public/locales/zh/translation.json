@@ -123,8 +123,8 @@
     "section2": "闲暇时我喜欢攀岩、下棋、骑摩托车探险和练习泰拳。",
     "location": "目前位于 Chiang Mai，Thailand",
     "cta": "联系我们",
-    "outsideCode": "代码之外",
-    "buildWith": "我用",
+    "outsideCode": "爱好",
+    "buildWith": "工具",
     "interests": {
       "climbing": {
         "title": "攀登",
@@ -145,7 +145,7 @@
     },
     "quote": "我坚信应该编写简洁、可扩展且经久耐用的代码。我重视用户体验和能够真正产生影响的产品。",
     "process": {
-      "eyebrow": "我的过程",
+      "eyebrow": "流程",
       "title": "从问题到生产",
       "description": "从探索到发布，始终保持目标、技术决策和需求清晰的协作式迭代方法。",
       "generativeTitle": "人工智能辅助软件工程，辅以经验丰富的人工监督",
@@ -185,6 +185,22 @@
     "projectsLink": "查看项目",
     "projectsMenu": "项目",
     "names": {
+      "42": "Codex",
+      "43": "Cursor",
+      "44": "Higgsfield",
+      "45": "Azure AD B2C",
+      "46": "SAML 2.0",
+      "47": "OAuth",
+      "48": "XML",
+      "49": "Pandas",
+      "50": "MobX",
+      "51": "WebSockets",
+      "52": "HLS",
+      "53": "Wowza",
+      "54": "Three.js",
+      "55": "WebGL",
+      "56": "WordPress",
+      "57": "SVG",
       "1": "Python",
       "2": "JavaScript",
       "3": "TypeScript",
@@ -222,10 +238,9 @@
       "35": "Terraform",
       "36": "Cypress",
       "37": "CloudWatch",
-      "38": "人工智能辅助开发",
       "39": "GitHub Copilot",
       "40": "ChatGPT",
-      "41": "Claude Code"
+      "41": "Claude"
     },
     "groups": {
       "Languages": "语言",
@@ -235,7 +250,8 @@
       "Frameworks": "框架",
       "DevTools": "开发工具",
       "IT": "它",
-      "Design": "设计"
+      "Design": "设计",
+      "AiAssistedDesign": "AI 辅助设计"
     },
     "views": {
       "development": {

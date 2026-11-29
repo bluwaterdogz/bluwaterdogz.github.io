@@ -1,0 +1,28 @@
+@use "../../../styles/mixins" as *;
+@use "../../../styles/colors" as *;
+@use "../../../styles/variables" as *;
+
+:where(.control) {
+  align-items: center;
+  display: flex;
+  gap: $space;
+  padding: 0 $space * 2;
+  min-width: 0;
+  height: var(--control-height);
+  border-radius: var(--control-radius);
+  backdrop-filter: blur(var(--control-blur));
+  @include gradient-border($highlight-gradient);
+  & { color: var(--control-text, #{$theme-subtext-color}); }
+}
+:where(.input) {
+  @include text;
+  background: transparent;
+  border: 0;
+  color: var(--control-text, #{$theme-subtext-color});
+  min-width: 0;
+  outline: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  &::placeholder { color: var(--control-text, #{$theme-subtext-color}); opacity: 1; }
+}

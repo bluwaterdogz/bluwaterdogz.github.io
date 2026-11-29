@@ -1,5 +1,5 @@
-import { skillGroupings } from "../../../service/skill/data";
-import { SkillGrouping } from "../../../service/skill/types";
+import { skillGroupings } from "@service/skill/data";
+import { SkillGrouping } from "@service/skill/types";
 import styles from "./styles.module.scss";
 import { SkillTimelineGroup } from "./skill-timeline-group";
 

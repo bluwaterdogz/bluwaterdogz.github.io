@@ -1,10 +1,6 @@
-import { useRef, useState } from "react";
-import { skills } from "../../../service/skill/data";
-import { useOutsideClick } from "../../../hooks/useOutsideClick";
-import { InputGroup } from "../../common/input-group";
-import { SkillPills } from "../../common/skill-pills";
+import { skills } from "@service/skill/data";
+import { Select } from "@components/common/select";
 import { useTranslation } from "react-i18next";
-import styles from "./styles.module.scss";
 
 const skillPriority = [
   "3",
@@ -20,7 +16,9 @@ const skillPriority = [
   "24",
   "7",
   "8",
-  "38",
+  "42",
+  "43",
+  "44",
   "20",
   "34",
   "33",
@@ -55,56 +53,22 @@ const prioritizedSkills = skillPriority
   .filter((skill): skill is (typeof skills)[number] => skill != null);
 
 interface SkillFilterProps {
-  onClear: () => void;
-  activeSkillIds: string[];
+  values: string[];
   label: string;
-  onToggle: (skillId: string) => void;
+  onValuesChange: (values: string[]) => void;
 }
 
-export const SkillFilter = ({
-  onClear,
-  activeSkillIds,
-  label,
-  onToggle,
-}: SkillFilterProps) => {
-  const [isExpanded, setIsExpanded] = useState(activeSkillIds.length > 0);
-  const rootRef = useRef<HTMLDivElement>(null);
+export const SkillFilter = ({ values, label, onValuesChange }: SkillFilterProps) => {
   const { t } = useTranslation();
-  useOutsideClick(rootRef, () => setIsExpanded(false));
-
   return (
-    <InputGroup className={styles.field} label={label}>
-      <div ref={rootRef}>
-        <div className={styles.control}>
-          <button
-            aria-expanded={isExpanded}
-            className={styles.trigger}
-            onClick={() => setIsExpanded((current) => !current)}
-            type="button"
-          >
-            <span>{t("projects.skills.technology")}</span>
-            <i className="fa fa-chevron-down" aria-hidden="true" />
-          </button>
-          {activeSkillIds.length > 0 && (
-            <button className={styles.selectedCount} type="button"
-              aria-label={t("projects.skills.clear")} onClick={onClear}>
-              <span className={styles.count}>{activeSkillIds.length}</span>
-              <span className={styles.clearIcon} aria-hidden="true">×</span>
-            </button>
-          )}
-          {isExpanded && (
-            <div className={styles.panel}>
-              <SkillPills
-                activeSkillIds={activeSkillIds}
-                ariaLabel={label}
-                className={styles.skills}
-                onToggle={onToggle}
-                skills={prioritizedSkills}
-              />
-            </div>
-          )}
-        </div>
-      </div>
-    </InputGroup>
+    <Select multiple appearance="pills" label={label}
+      placeholder={t("projects.skills.technology")}
+      values={values} clearLabel={t("projects.skills.clear")}
+      defaultOpen={values.length > 0}
+      options={prioritizedSkills.map(skill => ({
+        value: skill.id, label: t(`skills.names.${skill.id}`),
+        leading: <i className={skill.icon} aria-hidden="true" />,
+      }))}
+      onValuesChange={onValuesChange} />
   );
 };

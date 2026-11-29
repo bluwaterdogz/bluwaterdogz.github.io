@@ -1,5 +1,5 @@
+@use "../../../styles/mixins" as *;
 @use "../../../styles/gradients" as *;
-@use "../../../styles/interactions" as interaction;
 @use "../../../styles/colors" as *;
 @use "../../../styles/variables" as *;
 
@@ -338,9 +338,9 @@
 .expandButton,
 .tinyButton,
 .tinyDangerButton {
-  @include interaction.blur-button(inherit);
+  @include blur-button(inherit);
 }
 
 .primaryButton {
-  @include interaction.gradient-button;
+  @include gradient-button;
 }

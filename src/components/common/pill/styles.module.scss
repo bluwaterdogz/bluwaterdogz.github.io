@@ -1,0 +1,43 @@
+@use "../../../styles/mixins" as *;
+@use "../../../styles/colors" as *;
+@use "../../../styles/variables" as *;
+
+:where(.list) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space * 0.8;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+:where(.pill) {
+  @include pill;
+  @include pill-surface;
+  align-items: center;
+  color: var(--pill-color, #{$primary-color});
+  display: inline-flex;
+  gap: $space-sm;
+  cursor: default;
+  text-decoration: none;
+  transition: background $transition ease, border-color $transition ease, color $transition ease, transform $transition ease;
+  i { color: inherit; font-size: inherit; }
+}
+:where(button.pill, a.pill) { cursor: pointer; }
+:where(.pill.default)[data-selected="true"],
+:where(button.pill.default, a.pill.default):is(:hover, :focus-visible) {
+  backdrop-filter: none;
+  background: var(--pill-color, #{$primary-color});
+  border-color: var(--pill-color, #{$primary-color});
+  color: var(--pill-active-text, #{$on-primary-color});
+  -webkit-backdrop-filter: none;
+  i, span { color: inherit; }
+}
+:where(.rainbow) {
+  @include rainbow-pill;
+  & { color: var(--pill-color, #{$primary-color}); }
+  i, span { color: inherit; }
+}
+:where(button.rainbow, a.rainbow):is(:hover, :focus-visible, [data-selected="true"]) {
+  color: var(--gradient-pill-text, #{$white});
+}
+:where(.pill):focus-visible { outline: 2px solid var(--highlight); outline-offset: 3px; }

@@ -1,12 +1,11 @@
-@use "../../../styles/typography" as *;
+@use "../../../styles/mixins" as *;
 @use "../../../styles/colors" as *;
 @use "../../../styles/variables" as *;
-@use "../../../styles/layout" as layout;
 
 .header {
   display: flex;
   flex-direction: column;
-  gap: $space * 4;
+  gap: $space * 3;
   position: relative;
 }
 
@@ -20,8 +19,8 @@
 }
 
 .projectList {
-  margin-top: $space * 6;
-  @include layout.collection;
+  margin-top: $space * 5;
+  @include collection;
 }
 
 .controls {
@@ -38,13 +37,13 @@
   align-items: center;
   color: $primary-color;
   display: inline-flex;
-  gap: $space * 2;
-  margin-top: $space;
+  gap: $space-sm;
+  margin-top: calc($space / 2);
   text-decoration: none;
 
   i {
     color: $primary-color;
-    font-size: 22px;
+    font-size: 1em;
   }
 
 

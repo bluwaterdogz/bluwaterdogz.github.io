@@ -6,10 +6,9 @@ export const projectStories: Record<string, ProjectStory> = {
       { id: "overview", type: "text" },
       {
         id: "contributions",
-        nodes: ["features", "integrations", "testing", "delivery"],
+        nodes: ["features", "reactive", "cqrs", "database", "versioning", "testing", "delivery"],
         type: "architecture",
       },
-      { id: "outcome", type: "outcome" },
     ],
   },
   "2": {
@@ -17,29 +16,62 @@ export const projectStories: Record<string, ProjectStory> = {
       { id: "overview", type: "text" },
       {
         id: "contributions",
-        nodes: ["leadership", "discovery", "realtime", "modernization"],
+        nodes: ["video", "sessions", "state", "performance", "legacy"],
+        type: "architecture",
+      },
+      { id: "leadership", type: "text" },
+      { id: "outcome", type: "outcome" },
+    ],
+  },
+  "3": {
+    sections: [
+      { id: "overview", type: "text" },
+      {
+        id: "contributions",
+        nodes: ["theme", "surveys", "responsive", "leadership", "maintenance"],
+        type: "architecture",
+      },
+    ],
+  },
+  "4": {
+    sections: [
+      { id: "overview", type: "text" },
+      {
+        id: "contributions",
+        nodes: ["theme", "animations", "tooling", "ownership"],
+        type: "architecture",
+      },
+    ],
+  },
+  "5": {
+    sections: [
+      { id: "overview", type: "text" },
+      {
+        id: "contributions",
+        nodes: ["modeling", "processing", "service", "evaluation"],
         type: "architecture",
       },
       { id: "outcome", type: "outcome" },
     ],
   },
-  "3": {
-    sections: [{ id: "overview", type: "text" }],
-  },
-  "4": {
-    sections: [{ id: "overview", type: "text" }],
-  },
-  "5": {
-    sections: [{ id: "overview", type: "text" }],
-  },
   "6": {
-    sections: [{ id: "overview", type: "text" }],
+    sections: [
+      { id: "overview", type: "text" },
+      {
+        id: "contributions",
+        nodes: ["identity", "policies", "provisioning", "api"],
+        type: "architecture",
+      },
+      { id: "outcome", type: "outcome" },
+    ],
   },
   "7": {
     sections: [{ id: "overview", type: "text" }],
   },
   "8": {
-    sections: [{ id: "overview", type: "text" }],
+    sections: [
+      { id: "overview", type: "text" },
+    ],
   },
   "9": {
     sections: [

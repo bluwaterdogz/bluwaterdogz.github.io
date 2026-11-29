@@ -1,17 +1,18 @@
-import { canvasColors } from "../../../styles/canvas-colors";
-import { Lang } from "../../../components/lang";
+import { Button } from "@components/common/button";
+import { canvasColors } from "@styles/canvas-colors";
+import { Lang } from "@components/lang";
 import styles from "./styles.module.scss";
 import { Trans, useTranslation } from "react-i18next";
-import { PolyhedraBackground } from "../animated-backgrounds/polyhedra-background";
-import { useThemeStore } from "../../../stores/ThemeStore";
-import { MorphingBlobBackground } from "../animated-backgrounds/morphing-blob-background";
-import { blobColors } from "../animated-backgrounds/morphing-blob-background/colors";
+import { PolyhedraBackground } from "@components/common/polyhedron/scene-background";
+import { useThemeStore } from "@stores/ThemeStore";
+import { MorphingBlobBackground } from "@components/home/animated-backgrounds/morphing-blob-background";
+import { blobColors } from "@components/home/animated-backgrounds/morphing-blob-background/colors";
 import { Link } from "react-router-dom";
-import { linkedinProfileUrl } from "../../../service/consts";
-import { skills } from "../../../service/skill/data";
-import { SkillPills } from "../../common/skill-pills";
+import { linkedinProfileUrl } from "@service/consts";
+import { skills } from "@service/skill/data";
+import { SkillPills } from "@components/common/skill-pills";
 
-const featuredSkillIds = ["3", "9", "1", "26", "5", "29", "38"];
+const featuredSkillIds = ["3", "9", "1", "26", "5", "29", "41", "42"];
 
 type BlobBackgroundConfig = {
   backgroundColor?: string;
@@ -52,7 +53,7 @@ export const HeroSection = (props: HeroSectionProps) => {
   const {
     maxShapeSize = 320,
     minShapeSize = 70,
-    shapeCount = 7,
+    shapeCount = 6,
   } = geometricBackground;
 
 
@@ -116,17 +117,17 @@ export const HeroSection = (props: HeroSectionProps) => {
           </h1>
           <p className={styles.introduction}>{t("home.heroIntroduction")}</p>
           <div className={styles.actions}>
-            <Link className={styles.primaryAction} to="/projects">
+            <Button as={Link} variant="gradient" className={styles.primaryAction} to="/projects">
               {t("home.heroPrimaryCta")}
-            </Link>
-            <a
+            </Button>
+            <Button as="a"
               className={styles.secondaryAction}
               href={linkedinProfileUrl}
               rel="noreferrer"
               target="_blank"
             >
               {t("home.heroSecondaryCta")}
-            </a>
+            </Button>
           </div>
           <SkillPills
             ariaLabel={t("home.heroSkillsLabel")}

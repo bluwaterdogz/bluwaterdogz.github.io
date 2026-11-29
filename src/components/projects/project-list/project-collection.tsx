@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
-import { LocalizedProject } from "../../../service/project/types";
-import { ProjectItem } from "../project-item";
+import { LocalizedProject } from "@service/project/types";
+import { ProjectItem } from "@components/projects/project-item";
 
 interface ProjectCollectionProps {
   projects: LocalizedProject[];

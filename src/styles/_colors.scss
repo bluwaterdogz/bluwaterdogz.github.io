@@ -1,23 +1,10 @@
+@forward "palette";
+@use "palette" as *;
 @use "gradients" as *;
-$ink: #101522;
-$slate: #55647a;
-$paper: #f7fafb;
-$white: #ffffff;
-$violet: #a58af6;
-$cyan: #73e9f5;
-$blue: #4267bc;
-$red: #d95868;
-$green: #369b86;
-$amber: #d6a54b;
 $primary-color: var(--highlight);
 $on-primary-color: var(--on-highlight);
-
-
-
-
-
-$action-gradient: gradient(110deg, $cyan, $blue 50%, $violet);
-$highlight-gradient: gradient(110deg, $violet, $cyan);
+$action-gradient: gradient(110deg, var(--gradient-primary, #{$violet}), $blue 50%, $cyan);
+$highlight-gradient: gradient(110deg, var(--gradient-primary, #{$violet}), $cyan);
 $subtle-gradient: gradient(
   150deg,
   rgba($cyan, 0.1),

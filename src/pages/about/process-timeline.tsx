@@ -1,10 +1,10 @@
-import { useRandomPolyhedronIcons } from "../../hooks/useRandomPolyhedronIcons";
+import { useRandomPolyhedronIcons } from "@hooks/useRandomPolyhedronIcons";
 import { useMemo } from "react";
 import { useTranslation } from "react-i18next";
 import {
   JobTimeline,
   JobTimelineItem,
-} from "../../components/home/job-timeline";
+} from "@components/home/job-timeline";
 
 const processSteps = [
   { key: "align", number: "01" },

@@ -1,0 +1,17 @@
+@use "../../../styles/mixins" as *;
+@use "../../../styles/variables" as *;
+@use "../../../styles/colors" as *;
+
+:where(.control) { position: relative; }
+:where(.panel) {
+  @include floating-panel;
+  background: var(--interactive-surface);
+  backdrop-filter: blur($blur * 3);
+  border-radius: $space * 2;
+  padding: $space * 2;
+  top: calc(100% + #{$space});
+  width: 100%;
+  z-index: 120;
+  @include gradient-border($highlight-gradient);
+  & { position: absolute; }
+}

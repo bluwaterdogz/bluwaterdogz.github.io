@@ -1,6 +1,6 @@
+@use "../../../styles/mixins" as *;
 @use "../../../styles/variables" as *;
 @use "../../../styles/colors" as *;
-@use "../../../styles/typography" as *;
 
 .aboutSection {
   background: $theme-surface-color;
@@ -47,7 +47,7 @@
 
 .lead {
   @include lead;
-  margin: $space * 2 0;
+  margin: $space * 1.75 0;
 }
 
 .text {
@@ -82,3 +82,5 @@
     width: 100%;
   }
 }
+
+.eyebrow { @include eyebrow; margin-bottom: $space * 3; }

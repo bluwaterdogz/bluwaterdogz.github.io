@@ -1,0 +1,135 @@
+@use "../colors" as *;
+@use "../variables" as *;
+@use "../gradients" as *;
+@use "tokens" as *;
+
+@mixin display {
+  color: var(--display-text, #{$theme-text-color});
+  font-family: $font-display;
+  font-size: clamp(38px, 5.2vw, 76px);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+  margin: 0;
+  padding: 0;
+}
+
+@mixin title($size: clamp($title-size-small, 5vw, $title-size)) {
+  color: var(--display-text, #{$theme-text-color});
+  font-family: $font-display;
+  font-size: $size;
+  font-weight: 400;
+  line-height: 1;
+  margin: 0;
+  padding: 0;
+}
+
+@mixin heading {
+  color: var(--display-text, #{$theme-text-color});
+  font-family: $font-display;
+  font-size: clamp(36px, 4vw, 48px);
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0;
+  padding: 0;
+}
+
+@mixin subheading {
+  color: var(--display-text, #{$theme-text-color});
+  font-family: $font-display;
+  font-size: $subheading-size;
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0;
+  padding: 0;
+}
+
+@mixin text {
+  color: var(--body-text, #{$theme-subtext-color});
+  font-family: $font-body;
+  font-size: $text-size;
+  font-weight: 300;
+  line-height: $text-line-height;
+  margin: 0;
+  padding: 0;
+}
+
+@mixin lead {
+  @include text;
+  color: $theme-text-color;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+@mixin small {
+  @include text;
+  font-size: $small-text-size;
+  line-height: $small-text-line-height;
+}
+
+@mixin label {
+  color: $primary-color;
+  font-family: $font-body;
+  font-size: $eyebrow-size;
+  font-weight: 600;
+  letter-spacing: 1px;
+  line-height: 1;
+  margin: 0;
+  padding: 0;
+  text-transform: uppercase;
+}
+
+@mixin eyebrow {
+  @include label;
+  align-items: center;
+  display: flex;
+  margin: 0 0 $space * 4;
+}
+
+@mixin muted-eyebrow {
+  @include eyebrow;
+  color: $primary-color;
+  margin-bottom: $space * 3;
+  &::after {
+    background: $highlight-gradient;
+    content: "";
+    height: 1px;
+    margin-left: $space * 2;
+    width: $space * 5;
+  }
+}
+
+@mixin section-heading {
+  @include heading;
+  font-size: clamp(26px, 2.6vw, 32px);
+}
+
+@mixin button {
+  font-family: $font-body;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+  padding: $space * 1.5 $space * 2;
+}
+
+@mixin link {
+  color: $primary-color;
+  font-family: $font-body;
+  font-size: $link-text-size;
+  font-weight: 600;
+  line-height: $link-text-line-height;
+  margin: 0;
+  padding: 0;
+}
+
+@mixin pill {
+  color: $primary-color;
+  font-family: $font-body;
+  font-size: $pill-text-size;
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0;
+  padding: $space-sm $space * 1.5;
+}

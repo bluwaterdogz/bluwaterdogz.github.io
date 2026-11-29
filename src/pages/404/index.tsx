@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
-import { MorphingBlobBackground } from "../../components/home/animated-backgrounds/morphing-blob-background";
-import { blobColors } from "../../components/home/animated-backgrounds/morphing-blob-background/colors";
+import { MorphingBlobBackground } from "@components/home/animated-backgrounds/morphing-blob-background";
+import { blobColors } from "@components/home/animated-backgrounds/morphing-blob-background/colors";
 import styles from "./styles.module.scss";
 
 export const NotFoundPage = () => {

@@ -1,8 +1,8 @@
 import { useTranslation } from "react-i18next";
-import { ContentSection } from "../../content-section";
-import { linkedinProfileUrl } from "../../../service/consts";
+import { ContentSection } from "@components/content-section";
+import { linkedinProfileUrl } from "@service/consts";
 import styles from "./styles.module.scss";
-import { InteractivePolyhedron } from "./polyhedron";
+import { InteractivePolyhedron } from "@components/common/polyhedron/interactive-polyhedron";
 
 export const AboutSection = () => {
   const { t } = useTranslation();
@@ -14,6 +14,7 @@ export const AboutSection = () => {
       contentClassName={styles.content}
     >
       <div className={styles.introduction}>
+        <p className={styles.eyebrow}>{t("home.aboutEyebrow")}</p>
 
         <h2>{t("home.aboutTitle")}</h2>
         <p className={styles.lead}>{t("home.aboutLead")}</p>

@@ -1,22 +1,26 @@
-import { MeshBackground } from "../polyhedron/mesh-background";
-import { ReactNode } from "react";
+import { type ComponentPropsWithoutRef, type ReactNode } from "react";
+import { Container } from "@components/common/container";
 import styles from "./styles.module.scss";
 
-interface PageShellProps {
-  children: ReactNode;
-  animatedBackground?: boolean;
-  className?: string;
+interface PageShellProps extends ComponentPropsWithoutRef<"main"> {
+  background?: ReactNode;
+  header?: ReactNode;
+  ending?: ReactNode;
+  contentWidth?: "wide" | "standard" | "prose";
   contentClassName?: string;
 }
 
+/** Decorative slots are independent of portfolio data or animation presets. */
 export const PageShell = ({
-  children,
-  animatedBackground = false,
-  className = "",
-  contentClassName = "",
+  children, background, header, ending, contentWidth = "wide",
+  className = "", contentClassName = "", ...props
 }: PageShellProps) => (
-  <main className={`${styles.page} ${animatedBackground ? styles.animated : ""} ${className}`}>
-    {animatedBackground && <div className={styles.backgroundClip}><MeshBackground className={styles.mesh} showLattice={false} speed={0.06} /></div>}
-    <div className={`${styles.container} ${contentClassName}`}>{children}</div>
+  <main {...props} className={`${styles.page} ${background ? styles.animated : ""} ${ending ? styles.hasEnder : ""} ${className}`}>
+    {background}
+    {ending}
+    <Container width={contentWidth} className={contentClassName}>
+      {header}
+      {children}
+    </Container>
   </main>
 );

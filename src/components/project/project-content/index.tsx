@@ -1,6 +1,6 @@
-import { Project } from "../../../service/project/types";
+import { Project } from "@service/project/types";
 import styles from "./styles.module.scss";
-import { ProjectStory } from "../project-story";
+import { ProjectStory } from "@components/project/project-story";
 
 interface ProjectContentProps {
   project: Project;
@@ -11,7 +11,7 @@ export const ProjectContent = ({ project }: ProjectContentProps) => {
     <section className={styles.projectContent}>
       <div className={styles.container}>
         <ProjectStory project={project} />
-        <div className={styles.previews}>
+        {(Boolean(project.previewVideos?.length) || Boolean(project.previewImgs?.length)) && <div className={styles.previews}>
           {project.previewVideos?.map((url) => (
             <video
               autoPlay
@@ -26,7 +26,7 @@ export const ProjectContent = ({ project }: ProjectContentProps) => {
           {project.previewImgs?.map((imgSrc) => (
             <img alt="" className={styles.previewImg} key={imgSrc} src={imgSrc} />
           ))}
-        </div>
+        </div>}
       </div>
     </section>
   );

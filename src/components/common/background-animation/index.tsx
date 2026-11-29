@@ -1,4 +1,4 @@
-import { canvasColors, canvasRgba } from "../../../styles/canvas-colors";
+import { canvasColors, canvasRgba } from "@styles/canvas-colors";
 import { useCallback } from "react";
 import styles from "./styles.module.scss";
 

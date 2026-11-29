@@ -1,7 +1,9 @@
+import { PageBackground } from "@components/common/page-background";
+import { PageEnder } from "@components/common/page-ender";
 import { ProjectContent } from "./project-content";
 import { ProjectHeader } from "./project-header";
-import { PageShell } from "../common/page-shell";
-import { projects } from "../../service/project/data";
+import { PageShell } from "@components/common/page-shell";
+import { projects } from "@service/project/data";
 import { Navigate } from "react-router-dom";
 import styles from "./styles.module.scss";
 
@@ -17,6 +19,8 @@ export const Project = ({ id }: ProjectProps) => {
 
   return (
     <PageShell
+      ending={<PageEnder />}
+      background={<PageBackground />}
       className={styles.projectPage}
       contentClassName={styles.pageContainer}
     >

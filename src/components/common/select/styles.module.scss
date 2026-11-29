@@ -1,0 +1,59 @@
+@use "../../../styles/mixins" as *;
+@use "../../../styles/variables" as *;
+@use "../../../styles/colors" as *;
+
+:where(.trigger) {
+  @include text;
+  height: var(--control-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space;
+  @include control-trigger;
+  & { color: var(--control-text, #{$theme-subtext-color}); padding: 0 $space * 2; border-radius: var(--control-radius); backdrop-filter: blur(var(--control-blur)); }
+  &::before { background: $highlight-gradient; }
+  i { font-size: 11px; transition: transform $transition ease; color: inherit; }
+  &[aria-expanded="true"] i { transform: rotate(180deg); }
+}
+:where(.options) {
+  max-height: min(360px, 50svh);
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+}
+:where(.pills) { display: flex; flex-wrap: wrap; gap: $space-sm; padding: $space-sm; }
+:where(.option) {
+  @include button;
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: $theme-text-color;
+  cursor: pointer;
+  display: flex;
+  gap: $space;
+  padding: $space $space * 1.5;
+  text-align: left;
+  width: 100%;
+  &[aria-selected="true"], &:hover, &:focus-visible {
+    background: color-mix(in srgb, #{$primary-color} 10%, transparent);
+    color: $primary-color;
+  }
+}
+:where(.selectedCount) {
+  @include pill;
+  background: $primary-color;
+  border: 0;
+  border-radius: 999px;
+  color: $white;
+  cursor: pointer;
+  height: $space * 2;
+  min-width: $space * 2;
+  padding: 0 $space-sm;
+  position: absolute;
+  right: $space * 4.5;
+  top: calc(($control-height - $space-sm - $space * 2) / 2);
+  .clearIcon { display: none; }
+  &:hover, &:focus-visible {
+    .count { display: none; }
+    .clearIcon { display: inline; }
+  }
+}

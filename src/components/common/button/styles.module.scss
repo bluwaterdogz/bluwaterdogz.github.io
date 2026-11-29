@@ -1,0 +1,29 @@
+@use "../../../styles/mixins" as *;
+@use "../../../styles/variables" as *;
+@use "../../../styles/colors" as *;
+
+:where(.button) {
+  @include button;
+  align-items: center;
+  display: inline-flex;
+  justify-content: center;
+  gap: $space;
+  text-decoration: none;
+}
+:where(.transparent) { @include blur-button; }
+:where(.gradient) { @include gradient-button; }
+:where(.compact) { padding: $space-sm $space; }
+:where(.icon) { width: $control-height; height: $control-height; padding: 0; }
+:where(.directional) {
+  @include blur-button;
+  border: 1px solid $primary-color;
+  color: $primary-color;
+  border-radius: 50%;
+  &:hover, &:focus-visible {
+    background: $primary-color;
+    color: $white;
+    border-color: transparent;
+    &::before { display: none; }
+  }
+}
+:where(.button):disabled, :where(.button)[aria-disabled="true"] { cursor: not-allowed; opacity: 0.6; }

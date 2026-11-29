@@ -1,10 +1,11 @@
+import { PageBackground } from "@components/common/page-background";
 import { useTranslation } from "react-i18next";
-import { SkillTimeline } from "../../components/skills/skill-timeline";
-import { skillGroupings } from "../../service/skill/data";
-import { linkedinProfileUrl } from "../../service/consts";
-import { Statement } from "../../components/common/statement";
-import { PageHeading } from "../../components/common/page-heading";
-import { PageShell } from "../../components/common/page-shell";
+import { SkillTimeline } from "@components/skills/skill-timeline";
+import { skillGroupings } from "@service/skill/data";
+import { linkedinProfileUrl } from "@service/consts";
+import { Statement } from "@components/common/statement";
+import { PageHeading } from "@components/common/page-heading";
+import { PageShell } from "@components/common/page-shell";
 import { InterestList } from "./interest-list";
 import { ProcessTimeline } from "./process-timeline";
 import styles from "./styles.module.scss";
@@ -16,7 +17,7 @@ export const AboutPage = () => {
 
   return (
     <PageShell
-      animatedBackground
+      background={<PageBackground />}
       className={styles.aboutPage}
       contentClassName={styles.pageContainer}
     >
@@ -53,7 +54,7 @@ export const AboutPage = () => {
             <p className={styles.eyebrow}>{t("about.process.eyebrow")}</p>
             <h2>{t("about.process.title")}</h2>
             <p>{t("about.process.description")}</p>
-            <Statement className={styles.processNote}>{t("about.process.generativeTitle")}</Statement>
+            <Statement as="blockquote" className={styles.processNote}>{t("about.process.generativeTitle")}</Statement>
             <p>{t("about.process.generativeDescription")}</p>
           </div>
           <ProcessTimeline className={styles.processTimeline} />
@@ -69,7 +70,7 @@ export const AboutPage = () => {
           <SkillTimeline groups={allSkillGroups} />
         </section>
 
-        <Statement as="blockquote" className={styles.quote}>
+        <Statement as="blockquote" variant="section" className={styles.quote}>
           {t("about.quote")}
         </Statement>
     </PageShell>

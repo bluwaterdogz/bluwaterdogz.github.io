@@ -1,32 +1,7 @@
+@use "../../../styles/mixins" as *;
 @use "../../../styles/variables" as *;
-@use "../../../styles/typography" as *;
-
-.list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: $space * 4 $space * 6;
-}
 
 .card {
-  display: flex;
-  gap: $space;
-  min-width: 0;
-  align-items: flex-start;
-  flex: 0 1 calc((100% - #{$space * 6}) / 2);
-  max-width: $content-width-small;
-
-  img {
-    flex: 0 0 $space * 6;
-    height: $space * 6;
-    width: $space * 6;
-    object-fit: contain;
-  }
-
-  > div { min-width: 0; }
   h3 { @include lead; margin: 0 0 $space; }
   p { @include small; margin: 0; }
-}
-
-@media (max-width: $small-screen) {
-  .card { flex-basis: 100%; }
 }

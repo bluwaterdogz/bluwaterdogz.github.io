@@ -1,15 +1,16 @@
-import { ReactNode } from "react";
+import { type ComponentPropsWithoutRef, type ReactNode } from "react";
 import styles from "./styles.module.scss";
 
-interface InputGroupProps {
+interface InputGroupProps extends ComponentPropsWithoutRef<"div"> {
   children: ReactNode;
-  className?: string;
-  label: string;
+  label: ReactNode;
+  htmlFor?: string;
 }
 
-export const InputGroup = ({ children, className, label }: InputGroupProps) => (
-  <div className={[styles.inputGroup, className].filter(Boolean).join(" ")}>
-    <span className={styles.label}>{label}</span>
+export const InputGroup = ({ children, className = "", label, htmlFor, ...props }: InputGroupProps) => (
+  <div {...props} className={`${styles.inputGroup} ${className}`}>
+    {htmlFor ? <label className={styles.label} htmlFor={htmlFor}>{label}</label> :
+      <span className={styles.label}>{label}</span>}
     {children}
   </div>
 );

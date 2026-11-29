@@ -1,3 +1,4 @@
+@use "variables" as *;
 @use "colors" as *;
 @use "typography" as *;
 
@@ -24,4 +25,12 @@ body {
     scroll-behavior: auto !important;
     transition-duration: 1ms !important;
   }
+}
+
+:root {
+  --control-blur: 4px;
+  --control-height: #{$control-height};
+  --control-radius: #{$space * 2};
+  --pill-radius: 999px;
+  --pill-height: #{$space * 2.6};
 }

@@ -1,59 +1,50 @@
+import { Pill } from "@components/common/pill";
+import { TextInput } from "@components/common/text-input";
 import styles from "./styles.module.scss";
 import { useTranslation } from "react-i18next";
-import { ProjectEmployer } from "../../../service/project/types";
-import { projectEmployers } from "../../../service/project/selectors";
+import { ProjectEmployer } from "@service/project/types";
+import { projectEmployers } from "@service/project/selectors";
 
-import { SkillFilter } from "../skill-filter";
+import { SkillFilter } from "@components/projects/skill-filter";
 
 interface TopBarProps {
-  onClearSkills: () => void;
   activeEmployer: ProjectEmployer | "all";
   onEmployerChange: (employer: ProjectEmployer | "all") => void;
   onSearchChange: (value: string) => void;
   searchTerm: string;
   activeSkills: string[];
-  handleSkillChange: (skillId: string) => void;
+  onSkillsChange: (values: string[]) => void;
 }
 
 export const TopBar = ({
-  onClearSkills,
   activeEmployer,
   onEmployerChange,
   onSearchChange,
   searchTerm,
   activeSkills,
-  handleSkillChange,
+  onSkillsChange,
 }: TopBarProps) => {
   const { t } = useTranslation();
   return (
     <div className={styles.topBar}>
       <div className={styles.categories} aria-label={t("projects.jobs.label")}>
         {projectEmployers.map((employer) => (
-          <button aria-pressed={activeEmployer === employer}
-            className={activeEmployer === employer ? styles.active : undefined}
+          <Pill as="button" variant="rainbow" selected={activeEmployer === employer}
             key={employer} onClick={() => onEmployerChange(employer)} type="button">
             {t(`projects.jobs.${employer}`)}
-          </button>
+          </Pill>
         ))}
       </div>
       <div className={styles.filters}>
-      <div className={styles.search}>
-        <i className="fa fa-search" aria-hidden="true" />
-        <span className={styles.srOnly}>{t("projects.search")}</span>
-        <input
-          aria-label={t("projects.search")}
-          onChange={(event) => onSearchChange(event.target.value)}
-          placeholder={t("projects.search")}
-          type="search"
-          value={searchTerm}
-        />
-      </div>
+        <TextInput wrapperClassName={styles.search} type="search"
+          aria-label={t("projects.search")} placeholder={t("projects.search")}
+          leading={<i className="fa fa-search" aria-hidden="true" />}
+          value={searchTerm} onChange={event => onSearchChange(event.target.value)} />
 
         <SkillFilter
-          onClear={onClearSkills}
-          activeSkillIds={activeSkills}
+          values={activeSkills}
           label={t("projects.skills.label")}
-          onToggle={handleSkillChange}
+          onValuesChange={onSkillsChange}
         />
       </div>
     </div>

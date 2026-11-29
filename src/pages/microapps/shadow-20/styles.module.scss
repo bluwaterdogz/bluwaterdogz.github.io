@@ -1,5 +1,5 @@
+@use "../../../styles/mixins" as *;
 @use "../../../styles/colors" as *;
-@use "../../../styles/interactions" as interaction;
 .page {
   min-height: 100dvh;
   padding: 12px;
@@ -89,5 +89,5 @@
 }
 
 .page button {
-  @include interaction.blur-button(inherit);
+  @include blur-button(inherit);
 }

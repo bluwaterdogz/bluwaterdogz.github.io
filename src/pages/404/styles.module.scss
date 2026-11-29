@@ -1,6 +1,5 @@
-@use "../../styles/interactions" as interaction;
+@use "../../styles/mixins" as *;
 @use "../../styles/colors" as *;
-@use "../../styles/typography" as *;
 @use "../../styles/variables" as *;
 
 .page {
@@ -35,6 +34,6 @@
     transition: background $transition ease, border-color $transition ease,
       color $transition ease;
 
-    @include interaction.blur-button;
+    @include blur-button;
   }
 }

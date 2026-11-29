@@ -1,0 +1,32 @@
+@use "../../../styles/gradients" as *;
+
+@keyframes parallax {
+  from { transform: translateY(-12%); }
+  to { transform: translateY(12%); }
+}
+
+.layer {
+  position: absolute;
+  inset: auto 0 0;
+  height: min(100%, 1000px);
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+  mask-image: gradient(to bottom, transparent 20%, black 60%, black 100%);
+}
+.fill { inset: 0; height: 100%; }
+
+.mesh {
+  position: absolute;
+  inset: -20% 0;
+  width: 100%;
+  height: 140%;
+
+  @supports (animation-timeline: view()) {
+    animation: parallax linear both;
+    animation-timeline: --page-end;
+    animation-range: entry 0% contain 100%;
+    will-change: transform;
+  }
+  @media (prefers-reduced-motion: reduce) { animation: none; }
+}

@@ -1,7 +1,6 @@
-@use "../../styles/interactions" as interaction;
+@use "../../styles/mixins" as *;
 @use "../../styles/colors" as *;
 @use "../../styles/variables" as *;
-@use "../../styles/typography" as *;
 
 .skillsPage {
   padding-bottom: $space * 10;
@@ -52,7 +51,6 @@
     height: $space * 4;
     min-width: $space * 4;
     padding-inline: $space;
-    @include interaction.blur-button;
   }
 
   span {
@@ -120,22 +118,4 @@
   }
 }
 
-.viewSwitcher a {
-  border: 1px solid $primary-color;
-  border-radius: $space;
-}
-
-.viewSwitcher span, .viewSwitcher a { color: $primary-color; }
-
-.viewSwitcher a {
-  padding: 0;
-  width: $control-height;
-  min-width: $control-height;
-  height: $control-height;
-  border-radius: 50%;
-  &:hover, &:focus-visible {
-    background: $primary-color;
-    color: $on-primary-color;
-    border-color: $primary-color;
-  }
-}
+.viewSwitcher span { color: $primary-color; }

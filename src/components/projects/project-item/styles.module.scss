@@ -1,27 +1,6 @@
-@use "../../../styles/surfaces" as surface;
+@use "../../../styles/mixins" as *;
 @use "../../../styles/colors" as *;
 @use "../../../styles/variables" as *;
-@use "../../../styles/interactions" as *;
-@use "../../../styles/typography" as *;
-
-.card {
-  align-items: stretch;
-  @include surface.transparent-surface(2px, true);
-  border-radius: $space * 2;
-  gap: $space * 2.5;
-  color: inherit;
-  display: flex;
-  height: 100%;
-  padding: $space * 2;
-  min-width: 0;
-  text-decoration: none;
-  @include gradient-outline;
-  & { transition: transform $transition ease; }
-  &:hover, &:focus-within { transform: translateY(-$space-sm); }
-  & { box-shadow: inset 0 0 0 1px color-mix(in srgb, #{$theme-text-color} 12%, transparent); }
-
-  &::before { background: $highlight-gradient; }
-}
 
 .project {
   height: 100%;
@@ -43,8 +22,8 @@
   transition: filter $transition ease, transform $transition ease;
   width: 100%;
 
-  .card:hover &,
-  .card:focus-visible & {
+  a:hover &,
+  a:focus-visible & {
     filter: saturate(1.08);
     transform: scale(1.02);
   }
@@ -60,12 +39,14 @@
 
   h2 {
     @include subheading;
+    color: $primary-color;
     hyphens: manual;
     margin: 0;
 
     overflow-wrap: anywhere;
 
     transition: color $transition ease;
+    color: var(--highlight);
   }
 
   > p {
@@ -89,12 +70,10 @@
 
 
 @media (max-width: $mobile-screen) {
-  .card {
-    gap: $space * 1.5;
-    padding: $space * 1.5;
-  }
 
   .imageWrapper { flex-basis: 30%; }
   .projectDetails > p { -webkit-line-clamp: 3; }
   .footer li:nth-child(n + 3) { display: none; }
 }
+
+.card { min-width: 0; }

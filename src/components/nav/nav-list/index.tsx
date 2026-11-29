@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
-import { NavLink } from "../nav-link";
-import { NavItem } from "../types";
+import { NavLink } from "@components/nav/nav-link";
+import { NavItem } from "@components/nav/types";
 interface NavListProps {
   navItems: NavItem[];
 }

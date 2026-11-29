@@ -22,8 +22,6 @@
     &:not(:last-child)::after { @include vertical-connector(-$space * 3); }
   }
   button {
-    @include pill;
-    @include rainbow-pill;
     cursor: pointer;
     text-align: left;
   }

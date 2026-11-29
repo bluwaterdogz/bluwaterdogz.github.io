@@ -1,11 +1,10 @@
+@use "../../../styles/mixins" as *;
 @use "../../../styles/colors" as *;
 @use "../../../styles/variables" as *;
-@use "../../../styles/typography" as *;
 
 .statement {
   @include subheading;
-  font-size: $subheading-size;
-  border-left: 2px solid $theme-border-color;
+  font-size: $subheading-size + $space * 0.4;
   background: transparent;
   color: $theme-text-color;
   font-style: italic;
@@ -24,4 +23,10 @@
   .statement {
     padding: $space * 3;
   }
+}
+
+.section {
+  font-size: $subheading-size + $space * 0.8;
+  margin-inline: auto;
+  text-align: center;
 }

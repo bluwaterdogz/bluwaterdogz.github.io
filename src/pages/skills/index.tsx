@@ -1,14 +1,15 @@
+import { PageBackground } from "@components/common/page-background";
+import { Button } from "@components/common/button";
 import { Link, useSearchParams } from "react-router-dom";
-import { SkillTimeline } from "../../components/skills/skill-timeline";
+import { SkillTimeline } from "@components/skills/skill-timeline";
 import {
   getSkillGroupingsForSection,
   skillSections,
-} from "../../service/skill/data";
+} from "@service/skill/data";
 import styles from "./styles.module.scss";
 import { useTranslation } from "react-i18next";
-import { PageHeading } from "../../components/common/page-heading";
-import { PageShell } from "../../components/common/page-shell";
-import { linkedinProfileUrl } from "../../service/consts";
+import { PageHeading } from "@components/common/page-heading";
+import { PageShell } from "@components/common/page-shell";
 
 export const SkillsPage = () => {
   const { t } = useTranslation();
@@ -27,7 +28,7 @@ export const SkillsPage = () => {
 
   return (
     <PageShell
-      animatedBackground
+      background={<PageBackground />}
       className={styles.skillsPage}
       contentClassName={styles.pageContainer}
     >
@@ -41,29 +42,27 @@ export const SkillsPage = () => {
           title={t(`skills.views.${activeView.i18nKey}.title`)}
         >
           <div className={styles.viewSwitcher}>
-            <Link
+            <Button as={Link} variant="directional" size="icon"
               aria-label={t("skills.previous")}
               title={t("skills.previous")}
               to={`/skills?skillType=${previousView.id}`}
             >
               <i className="fa fa-angle-left" aria-hidden="true" />
-            </Link>
+            </Button>
             <span>
               {activeViewIndex + 1} / {skillSections.length}
             </span>
-            <Link
+            <Button as={Link} variant="directional" size="icon"
               aria-label={t("skills.next")}
               title={t("skills.next")}
               to={`/skills?skillType=${nextView.id}`}
             >
               <i className="fa fa-angle-right" aria-hidden="true" />
-            </Link>
+            </Button>
           </div>
           <a
             className={styles.link}
-            href={linkedinProfileUrl}
-            rel="noreferrer"
-            target="_blank"
+            href="/projects"
           >
             {t("skills.projectsLink")}
 

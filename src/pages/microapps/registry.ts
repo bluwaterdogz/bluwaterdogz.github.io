@@ -33,7 +33,7 @@ export const microapps = [
     description:
       "Practice Thai letters and sounds with grouped study sets, custom selection, and memorization tracking.",
     href: "/microapps/thai-flashcards",
-    load: () => import("./thai_flashcard_app"),
+    load: () => import("./thai-flashcards"),
   }),
   defineMicroapp({
     id: "todo",
@@ -41,7 +41,7 @@ export const microapps = [
     description:
       "Organize tasks with categories, subtasks, drag-and-drop ordering, and local storage persistence.",
     href: "/microapps/todo",
-    load: () => import("./todo_app_localstorage_drag_categories"),
+    load: () => import("./todo"),
   }),
   defineMicroapp({
     id: "golf-stroke-counter",
@@ -49,7 +49,7 @@ export const microapps = [
     description:
       "Track strokes while you play, start new holes, and view per-hole + total scoring after completion.",
     href: "/microapps/golf-stroke-counter",
-    load: () => import("./golf_stroke_counter"),
+    load: () => import("./golf-stroke-counter"),
   }),
   defineMicroapp({
     id: "chameleon",
@@ -65,6 +65,6 @@ export const microapps = [
     description:
       "A 20-level vertical ninja platformer with sword, bow, rope, custom levels, and local replays.",
     href: "/microapps/shadow-20",
-    load: () => import("./shadow20"),
+    load: () => import("./shadow-20"),
   }),
 ] satisfies MicroappDefinition[];

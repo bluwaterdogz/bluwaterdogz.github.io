@@ -3,33 +3,12 @@ import { ContentSection } from "../../content-section";
 import { Statement } from "../../common/statement";
 import { linkedinProfileUrl } from "../../../service/consts";
 import styles from "./styles.module.scss";
+import { MeshBackground } from "../../common/polyhedron/mesh-background";
+import { PolyhedronCardList } from "../../common/polyhedron-card-list";
 
 export const LeadershipSection = () => {
   const { t } = useTranslation();
-  const practices = [
-    {
-      icon: "fa-users",
-      title: t("home.leadership.practices.crossFunctional.title"),
-      description: t(
-        "home.leadership.practices.crossFunctional.description",
-      ),
-    },
-    {
-      icon: "fa-comments-o",
-      title: t("home.leadership.practices.async.title"),
-      description: t("home.leadership.practices.async.description"),
-    },
-    {
-      icon: "fa-clone",
-      title: t("home.leadership.practices.delivery.title"),
-      description: t("home.leadership.practices.delivery.description"),
-    },
-    {
-      icon: "fa-cube",
-      title: t("home.leadership.practices.systems.title"),
-      description: t("home.leadership.practices.systems.description"),
-    },
-  ];
+  const practices = ["crossFunctional", "async", "delivery", "systems"];
 
   return (
     <ContentSection
@@ -37,8 +16,11 @@ export const LeadershipSection = () => {
       sectionClassName={styles.leadershipSection}
       contentClassName={styles.content}
     >
+      <div className={styles.meshLayer} aria-hidden="true">
+        <MeshBackground className={styles.mesh} speed={0.03} density={6} stripDepth={0.196} stripPosition={0.83} vertexGlow={0.65} edgeGlow={0.26} depthContrast={2.9} />
+      </div>
       <div className={styles.introduction}>
-        <p className={styles.eyebrow}>{t("home.leadership.eyebrow")}</p>
+
         <h2>{t("home.leadership.title")}</h2>
         <p className={styles.lead}>{t("home.leadership.copy1")}</p>
         <p className={styles.text}>{t("home.leadership.copy2")}</p>
@@ -50,24 +32,18 @@ export const LeadershipSection = () => {
           target="_blank"
         >
           {t("home.leadership.link")}
-          <span aria-hidden="true">&#8594;</span>
+
         </a>
       </div>
       <div className={styles.approach}>
         <Statement className={styles.statement}>
           {t("home.leadership.approachStatement")}
         </Statement>
-        <div className={styles.practices}>
-          {practices.map(({ description, icon, title }) => (
-            <article className={styles.practice} key={title}>
-              <span className={styles.practiceIcon}>
-                <i aria-hidden="true" className={`fa ${icon}`} />
-              </span>
-              <h3>{title}</h3>
-              <p>{description}</p>
-            </article>
-          ))}
-        </div>
+        <PolyhedronCardList items={practices.map(key => ({
+          id: key,
+          title: t(`home.leadership.practices.${key}.title`),
+          description: t(`home.leadership.practices.${key}.description`),
+        }))} />
       </div>
     </ContentSection>
   );

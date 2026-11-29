@@ -1,10 +1,11 @@
+@use "../../styles/gradients" as *;
 @use "../../styles/colors" as *;
 @use "../../styles/variables" as *;
 
 .page {
   min-height: calc(100vh - $nav-height);
   padding: $space * 4;
-  background: linear-gradient(180deg, $light-color 0%, #ffffff 100%);
+  background: gradient(180deg, $paper 0%, $white 100%);
 }
 
 .hero {
@@ -14,13 +15,13 @@
 
   h1 {
     margin: 0;
-    color: $dark-color;
+    color: $ink;
     font-size: 44px;
   }
 
   p {
     margin: $space 0 0;
-    color: $neutral-color;
+    color: $slate;
     font-size: 18px;
   }
 }
@@ -40,7 +41,7 @@
   padding: $space * 2;
   border-radius: 14px;
   text-decoration: none;
-  background-color: $dark-color;
+  background-color: $ink;
   box-shadow: $box-shadow;
   transition: $transition;
 
@@ -52,7 +53,7 @@
 
   p {
     margin: 0;
-    color: rgba(255, 255, 255, 0.9);
+    color: rgba($white, 0.9);
     font-size: 16px;
     line-height: 1.4;
   }

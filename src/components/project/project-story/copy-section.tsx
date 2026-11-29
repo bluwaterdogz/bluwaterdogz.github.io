@@ -16,11 +16,9 @@ interface CopySectionProps {
 export const CopySection = ({ projectId, section }: CopySectionProps) => {
   const { t } = useTranslation();
   const sectionKey = getSectionKey(projectId, section.id);
-  const eyebrow = t(`${sectionKey}.eyebrow`, { defaultValue: "" });
 
   return (
     <section className={`${styles.copySection} ${styles[section.type]}`}>
-      {eyebrow !== "" && <p className={styles.eyebrow}>{eyebrow}</p>}
       <h2>{t(`${sectionKey}.title`)}</h2>
       <p>{t(`${sectionKey}.content`)}</p>
     </section>

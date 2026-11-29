@@ -1,3 +1,4 @@
+@use "../../../styles/surfaces" as surface;
 @use "../../../styles/colors" as *;
 @use "../../../styles/variables" as *;
 @use "../../../styles/typography" as *;
@@ -6,7 +7,7 @@
 .topBar {
   display: flex;
   flex-direction: column;
-  gap: $space * 2;
+  gap: $space * 3;
 }
 
 .search {
@@ -14,20 +15,26 @@
   display: flex;
   gap: $space;
   padding: 0 $space * 2;
-  width: 100%;
+  flex: 1;
+  min-width: 0;
+  backdrop-filter: blur(2px);
+  height: $control-height - $space-sm;
+  border-radius: $space * 2;
   @include interaction.gradient-outline;
+  &::before { background: $highlight-gradient; }
 
   i {
-    color: $theme-text-color;
+    color: $theme-subtext-color;
   }
 
   input {
     @include text;
     background: transparent;
     border: 0;
-    color: $theme-text-color;
+    color: $theme-subtext-color;
     outline: 0;
-    padding: $space * 2 0;
+    padding: 0;
+    height: 100%;
     width: 100%;
 
     &::placeholder {
@@ -39,7 +46,10 @@
 
 .filters {
   display: flex;
+  align-items: flex-start;
   gap: $space;
+
+  > :last-child { flex: 0 0 36%; }
 }
 
 .srOnly {
@@ -52,27 +62,20 @@
 }
 
 .categories {
+  flex-wrap: wrap;
   display: flex;
-  gap: $space;
+  gap: $space * 0.8;
 
   button {
-    @include button;
-    flex: 1;
-    padding: $space * 1.5 $space;
-    @include interaction.blur-button;
+    @include pill;
+    @include surface.rainbow-pill;
 
-    &.active {
-      @include interaction.gradient-button;
-    }
+
+
   }
 }
 
-@media (max-width: $mobile-screen) {
-  .categories {
-    flex-wrap: wrap;
-
-    button {
-      flex-basis: 40%;
-    }
-  }
+@media (max-width: $small-screen) {
+  .filters { flex-direction: column; }
+  .search, .filters > :last-child { width: 100%; flex: auto; }
 }

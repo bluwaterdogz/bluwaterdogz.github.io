@@ -1,3 +1,4 @@
+import { PolyhedronCardList } from "../../common/polyhedron-card-list";
 import { useTranslation } from "react-i18next";
 import { ProjectStorySection } from "../../../service/project/types";
 import { getSectionKey } from "./section-key";
@@ -23,15 +24,9 @@ export const ArchitectureSection = ({
   return (
     <section className={styles.architectureSection}>
       <h2>{t(`${sectionKey}.title`)}</h2>
-      <div className={styles.architecture}>
-        {section.nodes.map((nodeId, index) => (
-          <article key={nodeId}>
-            <span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
-            <h3>{t(`${sectionKey}.nodes.${nodeId}.label`)}</h3>
-            <p>{t(`${sectionKey}.nodes.${nodeId}.detail`)}</p>
-          </article>
-        ))}
-      </div>
+      <PolyhedronCardList items={section.nodes.map(id => ({
+        id, title: t(`${sectionKey}.nodes.${id}.label`), description: t(`${sectionKey}.nodes.${id}.detail`),
+      }))} />
     </section>
   );
 };

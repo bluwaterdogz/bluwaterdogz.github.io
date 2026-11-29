@@ -14,7 +14,7 @@ export const AboutSection = () => {
       contentClassName={styles.content}
     >
       <div className={styles.introduction}>
-        <p className={styles.eyebrow}>{t("home.aboutEyebrow")}</p>
+
         <h2>{t("home.aboutTitle")}</h2>
         <p className={styles.lead}>{t("home.aboutLead")}</p>
         <p className={styles.text}>{t("home.about")}</p>
@@ -25,7 +25,7 @@ export const AboutSection = () => {
           target="_blank"
         >
           {t("home.aboutLink")}
-          <span aria-hidden="true">&#8594;</span>
+
         </a>
       </div>
       <div className={styles.visual}>

@@ -1,13 +1,29 @@
+@use "../../../styles/gradients" as *;
 @use "../../../styles/variables" as *;
 @use "../../../styles/colors" as *;
 @use "../../../styles/typography" as *;
 @use "../../../styles/interactions" as *;
 
+
+
+@keyframes backgroundParallax {
+  from {
+    transform: translateY(-12%);
+  }
+  to {
+    transform: translateY(12%);
+  }
+}
+
 .leadershipSection {
-  background: $theme-surface-color;
-  overflow-x: clip;
+  background: transparent;
   padding: $space * 8;
   position: relative;
+  isolation: isolate;
+  overflow: clip;
+
+  view-timeline-name: --leadership;
+  view-timeline-axis: block;
 
   @media (max-width: $medium-screen) {
     padding: $space * 7 $space * 6;
@@ -39,9 +55,6 @@
   width: 100%;
 }
 
-.eyebrow {
-  @include eyebrow;
-}
 
 .introduction h2 {
   @include heading;
@@ -70,11 +83,6 @@
   letter-spacing: 1px;
   text-decoration: none;
 
-  span {
-    font-size: 28px;
-    line-height: 0.5;
-    margin-left: $space * 2;
-  }
 }
 
 .approach {
@@ -86,56 +94,30 @@
   margin: 0 0 $space * 4;
 }
 
-.practices {
-  display: flex;
-  flex-wrap: wrap;
-  gap: $space * 2;
+.meshLayer {
+  inset: 0;
+  mask-image: gradient(to bottom, transparent 20%, black 60%, black 100%);
+  overflow: hidden;
+  pointer-events: none;
+  position: absolute;
+  z-index: -1;
 }
 
-.practice {
-  @include card-outline;
-  flex: 1 1 calc((100% - #{$space * 2}) / 2);
-  min-width: 0;
-  min-height: 190px;
-  padding: $space * 2;
-}
+.mesh {
+  height: 140%;
+  inset: -20% 0;
+  pointer-events: none;
+  position: absolute;
+  width: 100%;
+  z-index: -1;
 
-.practiceIcon {
-  align-items: center;
-  background: color-mix(in srgb, #{$primary-color} 8%, transparent);
-  color: $primary-color;
-  display: inline-flex;
-  font-size: 24px;
-  height: $space * 6;
-  justify-content: center;
-  margin-bottom: $space * 2;
-  width: $space * 6;
-}
-
-.practice h3 {
-  @include subheading;
-  margin: 0 0 $space;
-}
-
-.practice p {
-  @include small;
-  margin: 0;
-}
-
-@media (min-width: ($small-screen + 1px)) and (max-width: $medium-screen) {
-  .practice {
-    flex-basis: 100%;
+  @supports (animation-timeline: view()) {
+    animation: backgroundParallax linear both;
+    animation-timeline: --leadership;
+    animation-range: entry 0% contain 100%;
+    will-change: transform;
   }
-
-  .practice {
-    min-height: 0;
-  }
-}
-
-@media (max-width: $mobile-screen) {
-  .practice {
-    flex-basis: 100%;
-  }
+  @media (prefers-reduced-motion: reduce) { animation: none; }
 }
 
 @media (max-width: $small-screen) {

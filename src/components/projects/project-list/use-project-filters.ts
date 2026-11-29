@@ -1,12 +1,10 @@
 import { useSearchParams } from "react-router-dom";
 import { skills } from "../../../service/skill/data";
 import {
-  ProjectCategory,
   ProjectFilters,
 } from "../../../service/project/selectors";
 import { ProjectEmployer } from "../../../service/project/types";
 
-const categories: ProjectCategory[] = ["all", "backend", "data", "mobile", "web"];
 const employers: Array<ProjectEmployer | "all"> = [
   "all",
   "faro",
@@ -18,12 +16,9 @@ const employers: Array<ProjectEmployer | "all"> = [
 
 export const useProjectFilters = () => {
   const [searchParams, setSearchParams] = useSearchParams();
-  const categoryParam = searchParams.get("category") as ProjectCategory | null;
   const employerParam = searchParams.get("job") as ProjectEmployer | "all" | null;
   const filters: ProjectFilters = {
-    category: categoryParam != null && categories.includes(categoryParam)
-      ? categoryParam
-      : "all",
+    category: "all",
     employer: employerParam != null && employers.includes(employerParam)
       ? employerParam
       : "all",
@@ -57,8 +52,6 @@ export const useProjectFilters = () => {
       setSearchParams(nextParams, { replace: true });
     },
     filters,
-    setCategory: (category: ProjectCategory) =>
-      updateParam("category", category, "all"),
     setEmployer: (employer: ProjectEmployer | "all") =>
       updateParam("job", employer, "all"),
     setSearchTerm: (searchTerm: string) =>

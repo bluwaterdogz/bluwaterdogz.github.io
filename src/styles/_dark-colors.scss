@@ -1,0 +1,20 @@
+@use "colors" as *;
+
+$colors: (
+    "accent": $cyan,
+    "accent-mid": $blue,
+    "text": #f3f5fc,
+    "subtext": #b6c1d6,
+    "highlight": $violet,
+    "on-highlight": $ink,
+    "action-fill": $action-gradient,
+    "action-outline": $action-gradient,
+    "background": $ink,
+    "border": rgba(#849fc6, 0.4),
+    "interactive-surface": rgba(#849fc6, 0.1),
+    "blob-palette-1": #164f78,
+    "blob-palette-2": #263c70,
+    "blob-palette-3": #503477,
+    "blob-palette-4": rgba($cyan, 0.5),
+    "ambient-opacity": 0.6
+  );

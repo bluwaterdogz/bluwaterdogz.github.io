@@ -28,7 +28,7 @@
     "aboutHeader": "Quem sou eu?",
     "aboutLead": "Sou engenheiro de software full stack, com uma base sólida em desenvolvimento frontend e experiência na construção dos sistemas que sustentam produtos complexos.",
     "about": "Meu trabalho abrange busca, análise de dados, processamento de dados, APIs e interfaces de usuário em tecnologia de publicidade, saúde e plataformas voltadas ao consumidor. Também liderei iniciativas de modernização do frontend, trabalhando com diferentes equipes para melhorar a arquitetura, resolver problemas técnicos complexos e entregar software confiável, escalável e intuitivo.",
-    "aboutEyebrow": "01 Sobre mim",
+    "aboutEyebrow": "Sobre mim",
     "aboutTitle": "Engenharia de Software e Liderança Técnica",
     "aboutLink": "Saiba mais sobre mim",
     "features": {
@@ -43,7 +43,7 @@
     "section1Content1": "Em minha função como Engenheiro de Software Sênior na startup de tecnologia farmacêutica Faro Health, construí e otimizei microsserviços e módulos de interface do usuário baseados em REST e CQRS usando TypeScript, Node.js, PostgreSQL, Jest e React. Projetei e desenvolvi fatias de funcionalidades e provas de conceito (POCs), escrevi testes unitários e de integração, otimizei o desempenho do aplicativo e construí pipelines de implantação com GitHub Actions.",
     "section1Content2": "Anteriormente, liderei uma equipe internacional remota de front-end na Various Inc., colaborando de perto com designers para modernizar aplicativos legados de streaming de vídeo baseados em JavaScript e Perl. Migramos esses aplicativos para uma pilha escalável e de alto desempenho de React e TypeScript com Next.js, MOBX, WebSockets e Python, com suporte de REST, APIs e um pipeline de CI/CD para implantação perfeita.",
     "experience": {
-      "eyebrow": "02 Experiente",
+      "eyebrow": "Experiente",
       "title": "Experiente",
       "lead": "Desenvolvo e aprimoro software em produção, incluindo interfaces de produto, APIs, sistemas de dados, busca e infraestrutura em nuvem.",
       "summary": "Meu trabalho recente conectou essas áreas em processos de inteligência de audiência e publicidade.",
@@ -73,7 +73,7 @@
       }
     },
     "leadership": {
-      "eyebrow": "03 Líder Técnico",
+      "eyebrow": "Líder Técnico",
       "title": "Líder Técnico",
       "copy1": "Liderei e colaborei com equipes distribuídas nos EUA, Europa, Taiwan e China, trabalhando em diversas áreas, como produto, design, engenharia, dados e infraestrutura.",
       "copy2": "Minha abordagem é direta: estabelecer uma direção técnica clara, planejar e antecipar riscos com antecedência, coordenar adequadamente e manter o foco na entrega de um trabalho confiável. Em cargos anteriores, isso significou coordenar mudanças em diversos serviços e repositórios, mantendo a estabilidade do API e aprimorando a experiência do usuário.",
@@ -269,7 +269,7 @@
     "title": "Coisas que eu construí",
     "introduction": "Projetos selecionados abrangendo desenvolvimento front-end, serviços back-end, processamento de dados e infraestrutura.",
     "search": "Pesquisar projetos",
-    "github": "Confira meu Github",
+    "github": "Github",
     "jobs": {
       "label": "Filtrar por vaga",
       "all": "Todos os empregos",
@@ -280,6 +280,7 @@
       "launchBrigade": "Launch Brigade"
     },
     "skills": {
+      "technology": "Tecnologia",
       "label": "Filtrar por habilidade",
       "all": "Todas as habilidades",
       "clear": "Claro",

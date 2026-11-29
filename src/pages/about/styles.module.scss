@@ -1,3 +1,4 @@
+@use "../../styles/gradients" as *;
 @use "../../styles/variables" as *;
 @use "../../styles/colors" as *;
 @use "../../styles/typography" as *;
@@ -14,6 +15,7 @@
 
 .eyebrow {
   @include eyebrow;
+  color: $primary-color;
 }
 
 .introduction {
@@ -27,7 +29,7 @@
 
 .portrait {
   aspect-ratio: 2 / 3;
-  background: $surface-muted-color;
+  background: $paper;
   max-height: min(680px, calc(100svh - #{$page-padding-block-start + $space * 3}));
   overflow: hidden;
 
@@ -62,12 +64,7 @@
   text-transform: uppercase;
 }
 
-.divider {
-  background: $primary-color;
-  height: 2px;
-  margin: $space * 4 0;
-  width: $space * 4;
-}
+
 
 .location {
   align-items: center;
@@ -102,43 +99,6 @@
 .interests {
 
   margin-top: $space * 8;
-}
-
-.interestGrid {
-  @include layout.collection(2, $space * 2, $mobile-screen);
-
-  article {
-    @include card-outline;
-    min-width: 0;
-    padding: $space * 3;
-    text-align: left;
-    transition: border-color $transition ease, transform $transition ease;
-
-    &:hover {
-      border-color: $primary-color;
-      transform: translateY(-$space-sm);
-    }
-  }
-
-  i {
-    color: $primary-color;
-    font-size: 30px;
-    transition: transform $transition ease;
-  }
-
-  article:hover i {
-    transform: translateY(-$space-sm);
-  }
-
-  h2 {
-    @include subheading;
-    margin: $space * 2 0 $space;
-    overflow-wrap: anywhere;
-  }
-
-  p {
-    @include small;
-  }
 }
 
 .quote {
@@ -188,21 +148,7 @@
   }
 }
 
-.processNote {
-  background: linear-gradient(
-    90deg,
-    color-mix(in srgb, #{$primary-color} 10%, transparent),
-    color-mix(in srgb, #{$primary-color} 2.5%, transparent) 72%,
-    transparent
-  );
-  border-left: 2px solid $primary-color;
-  margin: $space * 3 0;
-  padding: $space * 2 $space * 3;
-
-  p {
-    margin-top: $space * 2;
-  }
-}
+.processNote { margin: $space * 3 0; }
 
 .processTimeline {
   max-width: none;

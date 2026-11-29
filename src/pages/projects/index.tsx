@@ -5,6 +5,7 @@ import { PageShell } from "../../components/common/page-shell";
 export const ProjectsPage = () => {
   return (
     <PageShell
+      animatedBackground
       className={styles.projectsPage}
       contentClassName={styles.pageContainer}
     >

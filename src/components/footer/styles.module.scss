@@ -4,7 +4,7 @@
 @use "../../styles/interactions" as interaction;
 
 .footer {
-  background: color-mix(in srgb, #{$theme-surface-color} 92%, #{$theme-text-color});
+  background: $theme-surface-color;
   border-top: 1px solid $theme-border-color;
   padding: $space * 4 $space * 3;
 }

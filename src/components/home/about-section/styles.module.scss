@@ -35,9 +35,6 @@
   min-width: 0;
 }
 
-.eyebrow {
-  @include eyebrow;
-}
 
 .introduction h2 {
   @include heading;
@@ -65,11 +62,6 @@
   letter-spacing: 1px;
   text-decoration: none;
 
-  span {
-    font-size: 28px;
-    line-height: 0.5;
-    margin-left: $space * 2;
-  }
 }
 
 .visual {

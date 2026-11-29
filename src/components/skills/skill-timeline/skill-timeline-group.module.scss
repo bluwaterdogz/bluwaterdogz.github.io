@@ -27,6 +27,7 @@ $group-dot-top: $space * 3 + math.div($timeline-label-line-height - $dot-size, 2
 
   h2 {
     @include link;
+    color: var(--timeline-color, #{$primary-color});
     margin: $space 0 0;
     white-space: nowrap;
   }
@@ -41,11 +42,6 @@ $group-dot-top: $space * 3 + math.div($timeline-label-line-height - $dot-size, 2
     padding: 0;
   }
 }
-
-.skills a {
-  min-height: $space * 3.5;
-}
-
 @media (max-width: $small-screen) {
   .group {
     grid-template-columns: 1fr;

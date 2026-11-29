@@ -28,7 +28,7 @@
     "aboutHeader": "Vem är jag?",
     "aboutLead": "Jag är fullstackutvecklare med en stark grund inom frontendutveckling och erfarenhet av att bygga systemen bakom komplexa produkter.",
     "about": "Jag har arbetat med sökfunktioner, analys, databehandling, API:er och användargränssnitt inom annonsteknik, hälso- och sjukvård och konsumentinriktade plattformar. Jag har också lett modernisering av frontendapplikationer och samarbetat mellan team för att förbättra arkitekturen, lösa komplexa tekniska problem och leverera tillförlitlig, skalbar och intuitiv programvara.",
-    "aboutEyebrow": "01 Om mig",
+    "aboutEyebrow": "Om mig",
     "aboutTitle": "Programvaruutveckling och tekniskt ledarskap",
     "aboutLink": "Mer om mig",
     "features": {
@@ -43,7 +43,7 @@
     "section1Content1": "I min roll som Senior Software Engineer på läkemedelsteknikstartupen Faro Health byggde och optimerade jag REST och CQRS-baserade mikrotjänster och UI-moduler med TypeScript, Node.js, PostgreSQL, Jest och React. Jag designade och utvecklade feature slices och POC:er, skrev enhets- och integrationstester, optimerade applikationsprestanda och byggde distributionspipelines med GitHub Actions.",
     "section1Content2": "Tidigare ledde jag ett internationellt team för fjärrstyrd frontend på Various Inc., där jag samarbetade nära med designers för att modernisera äldre JavaScript och Perl-baserade videostreamingappar. Vi migrerade dem till en skalbar, högpresterande React och TypeScript stack med Next.js, MOBX, WebSockets och Python, backat upp av REST APIs och en CI/CD pipeline för sömlös distribution.",
     "experience": {
-      "eyebrow": "02 Erfaren",
+      "eyebrow": "Erfaren",
       "title": "Erfaren",
       "lead": "Jag bygger och förbättrar produktionsprogramvara för produktgränssnitt, APIs, datasystem, sök och molninfrastruktur.",
       "summary": "Mitt senaste arbete har kopplat samman dessa lager över arbetsflöden för publikinformation och annonsering.",
@@ -73,7 +73,7 @@
       }
     },
     "leadership": {
-      "eyebrow": "03 Teknisk ledare",
+      "eyebrow": "Teknisk ledare",
       "title": "Teknisk ledare",
       "copy1": "Jag har lett och samarbetat med distribuerade team över hela USA, Europa, Taiwan och China, med fokus på produkt, design, teknik, data och infrastruktur.",
       "copy2": "Min metod är enkel: etablera tydlig teknisk riktning, planera och förutse risker tidigt, koordinera på lämpligt sätt och bibehålla fokus på att leverera tillförlitligt arbete. I tidigare positioner har det inneburit att koordinera förändringar över flera tjänster och datalager samtidigt som man upprätthåller stabiliteten hos API och förbättrar användarupplevelsen.",
@@ -269,7 +269,7 @@
     "title": "Saker jag har byggt",
     "introduction": "Utvalda projekt som omfattar frontend-utveckling, backend-tjänster, databehandling och infrastruktur.",
     "search": "Sök projekt",
-    "github": "Kolla in min Github",
+    "github": "Github",
     "jobs": {
       "label": "Filtrera efter jobb",
       "all": "Alla jobb",
@@ -280,6 +280,7 @@
       "launchBrigade": "Launch Brigade"
     },
     "skills": {
+      "technology": "Teknik",
       "label": "Filtrera efter färdighet",
       "all": "Alla färdigheter",
       "clear": "Rensa",

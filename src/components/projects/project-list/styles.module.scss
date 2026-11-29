@@ -1,18 +1,21 @@
+@use "../../../styles/typography" as *;
 @use "../../../styles/colors" as *;
 @use "../../../styles/variables" as *;
 @use "../../../styles/layout" as layout;
 
 .header {
-  @include layout.two-column(
-    minmax(0, 0.9fr) minmax($space * 42, 1.1fr),
-    clamp($space * 5, 7vw, $space * 8)
-  );
+  display: flex;
+  flex-direction: column;
+  gap: $space * 4;
+  position: relative;
 }
 
 .introduction {
   max-width: none;
+  width: 62%;
   h1 {
-    padding-bottom: $space * 2;
+    @include display;
+    padding-bottom: 0;
   }
 }
 
@@ -26,7 +29,7 @@
   flex-direction: column;
   gap: $space * 2;
   min-width: 0;
-  padding: $space * 3;
+  padding: 0;
   position: relative;
   z-index: 110;
 }
@@ -36,28 +39,37 @@
   color: $primary-color;
   display: inline-flex;
   gap: $space * 2;
-  margin-top: $space * 4;
+  margin-top: $space;
   text-decoration: none;
 
   i {
-    color: $theme-text-color;
+    color: $primary-color;
     font-size: 22px;
   }
 
-  span {
-    font-size: 24px;
-    transition: transform $transition ease;
-  }
 
-  &:hover span,
-  &:focus-visible span {
-    transform: translateX($space-sm);
-  }
 }
 
 @media (max-width: $small-screen) {
   .controls {
-    padding: $space * 2;
+    padding: 0;
   }
 
+}
+
+.description {
+  @include text;
+  color: $theme-subtext-color;
+  margin-top: $space * 2;
+  max-width: $content-width-heading;
+}
+
+.headerPolyhedron {
+  opacity: 0.7;
+}
+
+@media (max-width: $small-screen) {
+  .introduction { width: 100%; }
+  .description { max-width: $content-width-heading; }
+  .headerPolyhedron { display: none; }
 }

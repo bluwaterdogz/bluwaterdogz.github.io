@@ -1,3 +1,4 @@
+import { canvasColors, canvasRgba } from "../../../styles/canvas-colors";
 import { useCallback } from "react";
 import styles from "./styles.module.scss";
 
@@ -23,7 +24,7 @@ export const BackgroundAnimation: React.FunctionComponent = () => {
         }
 
         draw() {
-          ctx.fillStyle = "rgba(255,255,255,1)";
+          ctx.fillStyle = canvasRgba(canvasColors.white);
           ctx.beginPath();
           ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
           ctx.closePath();
@@ -115,7 +116,7 @@ export const BackgroundAnimation: React.FunctionComponent = () => {
 
             if (dist < particleDist * 1.5) {
               let opacity = 1 - dist / (particleDist * 1);
-              ctx.strokeStyle = "rgba(255,255,255," + opacity + ")";
+              ctx.strokeStyle = canvasRgba(canvasColors.white, opacity);
               ctx.lineWidth = 2;
               ctx.beginPath();
               ctx.moveTo(particles[a].x, particles[a].y);

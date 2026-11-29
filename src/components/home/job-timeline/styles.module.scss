@@ -6,9 +6,11 @@
 $timeline-rail-left: -$space * 3;
 
 .timeline {
+  padding-left: $space;
   max-width: $content-width-small;
 
   ol {
+  @include progression;
     list-style: none;
     margin: 0;
     padding: 0 0 0 $space * 4;
@@ -64,7 +66,7 @@ $timeline-rail-left: -$space * 3;
 }
 
 .number {
-  color: $primary-color;
+  color: var(--timeline-color, #{$primary-color});
   font-family: Georgia, "Times New Roman", serif;
   font-size: 30px;
   left: -$space * 11;
@@ -74,8 +76,11 @@ $timeline-rail-left: -$space * 3;
 }
 
 .itemIcon {
-  color: $primary-color;
+  color: var(--timeline-color, #{$primary-color});
   font-size: 34px;
+  height: $space * 6;
+  width: $space * 6;
+  object-fit: contain;
   position: absolute;
   right: 0;
   top: 0;
@@ -83,7 +88,7 @@ $timeline-rail-left: -$space * 3;
 
 .period {
   @include small;
-  color: $primary-color;
+  color: var(--timeline-color, #{$primary-color});
   font-weight: 600;
   margin: 0 0 $space;
 }

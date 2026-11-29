@@ -5,6 +5,8 @@
 
 .field {
   width: 100%;
+
+  > span { display: none; }
 }
 
 .control {
@@ -12,14 +14,22 @@
 }
 
 .trigger {
-  @include button;
+  @include text;
+  height: $control-height - $space-sm;
   display: grid;
   gap: $space;
   grid-template-columns: 1fr auto auto;
   @include control-trigger;
+  & { color: $theme-subtext-color; }
+  & {
+    padding: 0 $space * 2;
+    border-radius: $space * 2;
+    backdrop-filter: blur(2px);
+  }
+  &::before { background: $highlight-gradient; }
 
   > i {
-    color: $primary-color;
+    color: inherit;
     font-size: 11px;
     transition: transform $transition ease;
   }
@@ -33,57 +43,46 @@
   }
 }
 
-.skillsBadge {
-  position: relative;
-  cursor: pointer;
-
-  .close {
-    display: none;
-  }
-
-  &:hover {
-    .count {
-      display: none;
-    }
-
-    .close {
-      display: inline;
-    }
-  }
-}
-
 .panel {
   @include floating-panel;
+  background: var(--interactive-surface);
+  backdrop-filter: blur($blur * 3);
+  border-radius: $space * 2;
   padding: $space * 2;
   top: calc(100% + #{$space});
   width: 100%;
   z-index: 120;
-}
-
-.heading {
-  align-items: center;
-  display: flex;
-  justify-content: space-between;
-  margin-bottom: $space * 1.5;
-
-  p {
-    @include small;
-    margin: 0;
-  }
-
-  button {
-    @include small;
-    padding: $space-sm $space;
-    @include blur-button;
-  }
+  @include gradient-outline;
+  & { position: absolute; }
+  &::before { background: $highlight-gradient; }
 }
 
 .skills {
   gap: $space-sm;
-  max-height: 230px;
+  max-height: min(360px, 50svh);
+  padding: $space-sm;
+  scrollbar-gutter: stable;
   overflow-y: auto;
 
-  button {
-    padding: $space-sm $space;
+}
+
+.selectedCount {
+  @include pill;
+  background: $primary-color;
+  border: 0;
+  border-radius: 999px;
+  color: $white;
+  cursor: pointer;
+  height: $space * 2;
+  min-width: $space * 2;
+  padding: 0 $space-sm;
+  position: absolute;
+  right: $space * 4.5;
+  top: calc(($control-height - $space-sm - $space * 2) / 2);
+
+  .clearIcon { display: none; }
+  &:hover, &:focus-visible {
+    .count { display: none; }
+    .clearIcon { display: inline; }
   }
 }

@@ -1,11 +1,14 @@
+@use "../../../styles/gradients" as *;
+@use "../../../styles/surfaces" as surface;
 @use "../../../styles/colors" as *;
 @use "../../../styles/variables" as *;
 @use "../../../styles/typography" as *;
+@use "../../../styles/interactions" as interaction;
 
 :where(.pills) {
   display: flex;
   flex-wrap: wrap;
-  gap: $space;
+  gap: $space * 0.8;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -13,53 +16,65 @@
   :is(a, button, li > span) {
     @include pill;
     align-items: center;
-    backdrop-filter: blur($blur);
-    background: rgba(white, 0.16);
-    border: 1px solid $theme-border-color;
+    @include surface.pill-surface;
     border-radius: 999px;
-    color: $primary-color;
+    border-color: currentColor;
+    color: var(--pill-color, #{$primary-color});
+    cursor: default;
     display: inline-flex;
     gap: $space-sm;
-    padding: $space-sm $space * 1.4;
+
+
+    box-sizing: border-box;
     text-decoration: none;
     transition: background $transition ease, border-color $transition ease,
       color $transition ease, transform $transition ease;
-    -webkit-backdrop-filter: blur($blur);
 
     &[aria-pressed="true"] {
       backdrop-filter: none;
-      background: $primary-color;
-      border-color: $primary-color;
-      color: $on-primary-color;
+      background: var(--pill-color, #{$primary-color});
+      border-color: var(--pill-color, #{$primary-color});
+      color: var(--pill-active-text, #{$on-primary-color});
       -webkit-backdrop-filter: none;
 
       i {
-        color: $on-primary-color;
+        color: var(--pill-active-text, #{$on-primary-color});
       }
     }
 
-    &:is(button) {
+    &:is(a, button) {
       cursor: pointer;
     }
 
     i {
-      color: $primary-color;
-      font-size: 15px;
+      color: inherit;
+      font-size: inherit;
       transition: color $transition ease;
     }
 
-    &:hover,
-    &:focus-visible {
+    &:is(a, button):hover,
+    &:is(a, button):focus-visible {
       backdrop-filter: none;
-      background: $primary-color;
-      border-color: $primary-color;
-      color: $on-primary-color;
-      transform: translateY(-2px);
+      background: var(--pill-color, #{$primary-color});
+      border-color: var(--pill-color, #{$primary-color});
+      color: var(--pill-active-text, #{$on-primary-color});
+      outline: none;
       -webkit-backdrop-filter: none;
 
       i,span {
-        color: $on-primary-color;
+        color: var(--pill-active-text, #{$on-primary-color});
       }
     }
   }
+}
+
+.rainbow :is(a, button, li > span) {
+  @include interaction.rainbow-pill;
+  & { color: var(--pill-color, #{$primary-color}); }
+  &::before { background: $highlight-gradient; }
+  i, span { color: inherit; }
+}
+
+.rainbow :is(a, button):is(:hover, :focus-visible, [aria-pressed="true"]) {
+  color: $white;
 }

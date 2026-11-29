@@ -1,0 +1,3 @@
+@function gradient($stops...) {
+  @return linear-gradient($stops...);
+}

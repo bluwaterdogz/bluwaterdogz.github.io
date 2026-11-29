@@ -43,6 +43,7 @@ This project is a React 19 + TypeScript portfolio site built with Vite. It uses 
 - Reuse existing spacing, transition, breakpoint, color, and layout variables instead of hard-coding repeated values.
 - Keep responsive behavior in the component's module file with media queries based on shared breakpoints.
 - Global resets, fonts, typography, animations, and theme rules belong in `src/styles`, not in component modules.
+- Use directional caret icons only for the Skills previous/next view buttons. Omit decorative arrows elsewhere.
 
 ## Data And State
 

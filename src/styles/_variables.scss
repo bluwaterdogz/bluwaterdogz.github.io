@@ -1,3 +1,4 @@
+@use "colors" as *;
 $space-sm: 5px;
 $space: 10px;
 $space-1: $space;
@@ -27,7 +28,7 @@ $nav-height: 80px;
 $section-nav-offset: $space * 6;
 $readable-width: 70ch;
 $content-width-readable: 1160px;
-$box-shadow: -3px 4px 10px rgba(0, 0, 0, 0.5);
+$box-shadow: -3px 4px 10px rgba($ink, 0.5);
 $panel-min-height: 760px;
 $panel-min-height-small: 700px;
 $page-padding-block-start: $space * 5;

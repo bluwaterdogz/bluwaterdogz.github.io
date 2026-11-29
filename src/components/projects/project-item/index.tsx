@@ -21,14 +21,17 @@ export const ProjectItem = ({ project }: ProjectItemProps) => {
         to={`/project/${project.id}`}
       >
         <div className={styles.imageWrapper}>
+        <div className={styles.imageWrapperOverlay}>
           <img
             alt=""
             className={styles.projectImage}
             src={project.img ?? "/images/projects/faro/dark_spiral.jpg"}
           />
+          </div>
         </div>
         <div className={styles.projectDetails}>
           <h2>{project.name.trim()}</h2>
+
           <p>{t(`data.projects.description.${project.id}`)}</p>
           <div className={styles.footer}>
             <SkillPills

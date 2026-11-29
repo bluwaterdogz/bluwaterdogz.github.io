@@ -20,6 +20,7 @@ export const SkillTimelineGroup = ({
     <section className={`${styles.group} ${isLast ? styles.last : ""}`}>
       <h2>{t(`skills.groups.${grouping.i18nKey}`)}</h2>
       <SkillPills
+        color="var(--timeline-color)"
         ariaLabel={t(`skills.groups.${grouping.i18nKey}`)}
         className={styles.skills}
         skills={skills}

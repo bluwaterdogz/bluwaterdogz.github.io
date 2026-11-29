@@ -46,7 +46,7 @@ export const ExperienceSection = () => {
       contentClassName={styles.content}
     >
       <div className={styles.introduction}>
-        <p className={styles.eyebrow}>{t("home.experience.eyebrow")}</p>
+
         <h2>{t("home.experience.title")}</h2>
         <p className={styles.lead}>{t("home.experience.lead")}</p>
         <p className={styles.text}>{t("home.experience.summary")}</p>
@@ -58,7 +58,7 @@ export const ExperienceSection = () => {
           target="_blank"
         >
           {t("home.experience.link")}
-          <span aria-hidden="true">&#8594;</span>
+
         </a>
       </div>
       <JobTimeline className={styles.timeline} items={jobs} />

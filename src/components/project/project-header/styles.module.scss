@@ -9,24 +9,23 @@
 
 .container {
   @include layout.two-column(
-    minmax(0, 0.9fr) minmax(0, 1.1fr),
+    minmax(0, 1.7fr) minmax(0, 0.8fr),
     clamp($space * 3, 5vw, $space * 6)
   );
 }
 
 .copy {
-  align-self: center;
+  align-self: start;
 }
 
 .description {
-  @include text;
-  margin: $space * 3 0;
+  @include lead;
+  margin: $space * 2 0;
   max-width: $readable-width;
 }
 
 .summary {
   @include text;
-  color: $theme-text-color;
   margin: 0 0 $space * 2;
   max-width: $readable-width;
 }
@@ -35,20 +34,13 @@
   margin: $space * 3 0;
 }
 
-.backLink {
-  @include link;
-  align-items: center;
-  color: $primary-color;
-  display: inline-flex;
-  gap: $space;
-  text-decoration: none;
-}
 
 .image {
-  aspect-ratio: 16 / 11;
+  aspect-ratio: 1;
+  max-height: 300px;
   display: block;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   width: 100%;
 }
 

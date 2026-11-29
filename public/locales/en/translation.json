@@ -28,7 +28,7 @@
     "aboutHeader": "Who am I?",
     "aboutLead": "I'm a full-stack software engineer with a strong foundation in frontend development and experience building the systems behind complex products.",
     "about": "My work spans search, analytics, data processing, APIs, and user interfaces across advertising technology, healthcare, and consumer platforms. I've also led frontend modernization efforts, working across teams to improve architecture, solve challenging technical problems, and deliver software that's reliable, scalable, and intuitive to use.",
-    "aboutEyebrow": "01 About me",
+    "aboutEyebrow": "About me",
     "aboutTitle": "Software Engineering and Technical Leadership",
     "aboutLink": "More about me",
     "features": {
@@ -43,7 +43,7 @@
     "section1Content1": "In my role as a Senior Software Engineer at pharmaceutical tech startup Faro Health, I built and optimized REST and CQRS-based microservices and UI modules using TypeScript, Node.js, PostgreSQL, Jest, and React. I designed and developed feature slices and POCs, wrote unit and integration tests, optimized application performance, and built deployment pipelines with GitHub Actions.",
     "section1Content2": "Previously, I led an international remote front-end team at Various Inc., collaborating closely with designers to modernize legacy JavaScript and Perl-based video streaming apps. We migrated them to a scalable, high-performance React and TypeScript stack with Next.js, MOBX, WebSockets, and Python, backed by REST APIs and a CI/CD pipeline for seamless deployment.",
     "experience": {
-      "eyebrow": "02 Experienced",
+      "eyebrow": "Experienced",
       "title": "Experienced",
       "lead": "I build and improve production software across product interfaces, APIs, data systems, search, and cloud infrastructure.",
       "summary": "My recent work has connected those layers across audience-intelligence and advertising workflows.",
@@ -73,7 +73,7 @@
       }
     },
     "leadership": {
-      "eyebrow": "03 Technical Leader",
+      "eyebrow": "Technical Leader",
       "title": "Technical Leader",
       "copy1": "I've led and collaborated with distributed teams across the US, Europe, Taiwan, and China, working across product, design, engineering, data, and infrastructure.",
       "copy2": "My approach is straightforward: establish clear technical direction, plan and anticipate risks early, coordinate appropriately and maintain focus on shipping reliable work. In prior positions that has meant coordinating changes across several services and repositories while maintaining API stability and improving user experience.",
@@ -269,7 +269,7 @@
     "title": "Things I've Built",
     "introduction": "Selected projects covering frontend development, backend services, data processing, and infrastructure.",
     "search": "Search projects",
-    "github": "Check out my Github",
+    "github": "Github",
     "jobs": {
       "label": "Filter by job",
       "all": "All jobs",
@@ -280,6 +280,7 @@
       "launchBrigade": "Launch Brigade"
     },
     "skills": {
+      "technology": "Technology",
       "label": "Filter by skill",
       "all": "All skills",
       "clear": "Clear",

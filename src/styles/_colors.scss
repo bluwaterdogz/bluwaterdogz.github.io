@@ -1,28 +1,27 @@
-$primary-color-light: #5154ad;
-$primary-color-dark: #7bd9fa;
+@use "gradients" as *;
+$ink: #101522;
+$slate: #55647a;
+$paper: #f7fafb;
+$white: #ffffff;
+$violet: #a58af6;
+$cyan: #73e9f5;
+$blue: #4267bc;
+$red: #d95868;
+$green: #369b86;
+$amber: #d6a54b;
 $primary-color: var(--highlight);
 $on-primary-color: var(--on-highlight);
-$neutral-color: #55647a;
-$light-color: #e1e7f2;
-$dark-color: #1b273c;
-$surface-color: #f7fafb;
-$surface-muted-color: #c6d0e5;
-$surface-inverse-color: #192237;
 
-$surface-deep-color: #101522;
-$accent-bright-color: #73e9f5;
-$accent-deep-color: #4267bc;
-$border-soft-color: #849fc6;
 
-$accent-secondary-color: #a58af6;
-$accent-tertiary-color: #668bf2;
 
-$text-inverse-color: #f3f5fc;
-$text-muted-inverse-color: #b6c1d6;
 
-$ambient-primary-color: #164f78;
-$ambient-secondary-color: #263c70;
-$ambient-tertiary-color: #503477;
 
-$action-gradient: linear-gradient(110deg, $accent-bright-color, $accent-deep-color 50%, $accent-secondary-color);
-$highlight-gradient: linear-gradient(110deg, $accent-secondary-color, $primary-color-dark);
+$action-gradient: gradient(110deg, $cyan, $blue 50%, $violet);
+$highlight-gradient: gradient(110deg, $violet, $cyan);
+$subtle-gradient: gradient(
+  150deg,
+  rgba($cyan, 0.1),
+  rgba($violet, 0.01) 30%,
+  rgba($violet, 0.01) 70%,
+  rgba($violet, 0.1)
+);

@@ -23,6 +23,7 @@ Live site: [https://bluwaterdogz.github.io](https://bluwaterdogz.github.io)
   - Projects
 - Dynamic project detail pages (`/project/:id`)
 - Microapps section (`/microapps`) with standalone mini apps:
+  - [Chameleon multiplayer game](src/pages/microapps/chameleon/README.md)
   - Thai Learning Flashcards
   - Todo App (localStorage + drag/drop categories)
 - Storybook for UI/component development
@@ -80,7 +81,7 @@ src/
   components/    # Reusable UI components
   layouts/       # Shared layout wrappers
   pages/         # Route-level pages
-    microapps/   # Standalone micro apps
+    microapps/   # Registry and one self-contained directory per microapp
   routes/        # Router config
   service/       # Data/service layer
   stores/        # Zustand stores

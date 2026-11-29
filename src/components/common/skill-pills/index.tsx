@@ -1,3 +1,4 @@
+import { type CSSProperties } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { Skill } from "../../../service/skill/types";
@@ -10,6 +11,8 @@ interface SkillPillsProps {
   linkTo?: "projects" | "skills" | null;
   onToggle?: (skillId: string) => void;
   skills: Skill[];
+  variant?: "default" | "rainbow";
+  color?: CSSProperties["color"];
 }
 
 interface SkillPillLabelProps {
@@ -34,9 +37,11 @@ export const SkillPills = ({
   linkTo = "projects",
   onToggle,
   skills,
+  variant = "default",
+  color,
 }: SkillPillsProps) => {
   return (
-    <ul aria-label={ariaLabel} className={`${styles.pills} ${className}`}>
+    <ul style={color ? { "--pill-color": color } as CSSProperties : undefined} aria-label={ariaLabel} className={`${styles.pills} ${variant === "rainbow" ? styles.rainbow : ""} ${className}`}>
       {skills.map((skill) => (
         <li key={skill.id}>
           {onToggle != null ? (

@@ -16,6 +16,7 @@ export const AboutPage = () => {
 
   return (
     <PageShell
+      animatedBackground
       className={styles.aboutPage}
       contentClassName={styles.pageContainer}
     >
@@ -27,7 +28,6 @@ export const AboutPage = () => {
             title={t("about.title")}
           >
             <p className={styles.role}>{t("about.role")}</p>
-            <div className={styles.divider} />
             <p>{t("about.section1")}</p>
             <p>{t("about.section2")}</p>
             {/* <p className={styles.location}>
@@ -40,7 +40,7 @@ export const AboutPage = () => {
               rel="noreferrer"
               target="_blank"
             >
-              {t("about.cta")} <span aria-hidden="true">&#8594;</span>
+              {t("about.cta")}
             </a>
           </PageHeading>
           <div className={styles.portrait}>
@@ -52,11 +52,8 @@ export const AboutPage = () => {
           <div className={styles.processIntroduction}>
             <p className={styles.eyebrow}>{t("about.process.eyebrow")}</p>
             <h2>{t("about.process.title")}</h2>
-            <div className={styles.divider} />
             <p>{t("about.process.description")}</p>
-            <div className={styles.processNote}>
-              <h3>{t("about.process.generativeTitle")}</h3>
-            </div>
+            <Statement className={styles.processNote}>{t("about.process.generativeTitle")}</Statement>
             <p>{t("about.process.generativeDescription")}</p>
           </div>
           <ProcessTimeline className={styles.processTimeline} />

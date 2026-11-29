@@ -11,7 +11,7 @@ export const SkillTimeline = ({
   groups = skillGroupings,
 }: SkillTimelineProps) => {
   return (
-    <div className={styles.timeline}>
+    <div className={styles.timeline} style={{ "--timeline-count": groups.length } as React.CSSProperties}>
       {groups.map((group, index) => (
         <SkillTimelineGroup
           grouping={group}

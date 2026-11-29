@@ -1,0 +1,105 @@
+@use "../../../styles/gradients" as *;
+@use "../../../styles/interactions" as interaction;
+@use "../../../styles/colors" as *;
+@use "../../../styles/variables" as *;
+
+.page {
+  min-height: calc(100vh - $nav-height);
+  padding: $space * 2;
+  background: gradient(180deg, $paper 0%, $paper 100%);
+}
+
+.inner {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  border: 1px solid $paper;
+  border-radius: 16px;
+  box-shadow: 0 3px 10px rgba($ink, 0.08);
+  padding: $space * 2;
+
+  h1 {
+    margin: 0;
+    color: $ink;
+  }
+
+  p {
+    margin: 8px 0 0;
+    color: $slate;
+  }
+}
+
+.scorePanel {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.scoreItem {
+  border: 1px solid $paper;
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  span {
+    font-size: 0.8rem;
+    color: $slate;
+  }
+
+  strong {
+    font-size: 1.2rem;
+  }
+}
+
+.actionRow {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  button {
+    padding: 8px 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+}
+
+.primary {
+  @include interaction.gradient-button;
+}
+
+.results {
+  margin-top: 18px;
+  border-top: 1px solid $paper;
+  padding-top: 12px;
+
+  h2 {
+    margin: 0;
+  }
+
+  p {
+    margin: 8px 0;
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 18px;
+  }
+}
+
+@media (max-width: $small-screen) {
+  .scorePanel {
+    grid-template-columns: 1fr;
+  }
+}
+
+.actionRow button {
+  @include interaction.blur-button(inherit);
+
+  &.primary {
+    @include interaction.gradient-button;
+  }
+}

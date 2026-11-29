@@ -1,0 +1,722 @@
+@use "../../../styles/colors" as *;
+@use "../../../styles/interactions" as interaction;
+@use "../../../styles/variables" as *;
+
+.chameleon {
+  min-height: 100vh;
+  padding: 24px;
+
+  display: grid;
+  place-items: center;
+
+  background: $paper;
+  color: $ink;
+
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  * {
+    box-sizing: border-box;
+  }
+
+  h1,
+  h2,
+  h3,
+  p {
+    margin-top: 0;
+  }
+
+  h1,
+  h2,
+  h3 {
+    color: $ink;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  small {
+    color: $slate;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+  }
+
+  .muted {
+    color: $slate;
+  }
+
+
+  .panel {
+    width: min(100%, 520px);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    padding: 24px;
+
+    background: $white;
+    color: $ink;
+
+    border: 1px solid $paper;
+    border-radius: 18px;
+
+    box-shadow:
+      0 12px 40px
+      rgba($ink, 0.08);
+
+    &.wide {
+      width: min(100%, 700px);
+    }
+  }
+
+  .join-view {
+    gap: 16px;
+  }
+
+  .game-header,
+  .section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .game-header {
+    padding-bottom: 14px;
+    border-bottom: 1px solid $paper;
+
+    h2 {
+      margin: 4px 0 0;
+      letter-spacing: 0.08em;
+    }
+
+    > div:last-child {
+      display: flex;
+      gap: 8px;
+    }
+  }
+
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+
+  label {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+
+    color: $slate;
+    font-weight: 500;
+  }
+
+  input,
+  select {
+    width: 100%;
+
+    padding: 12px 14px;
+
+    border: 1px solid $paper;
+    border-radius: 10px;
+
+    background: $white;
+    color: $ink;
+
+    font: inherit;
+
+    outline: none;
+
+    transition:
+      border-color $transition ease,
+      box-shadow $transition ease;
+
+    &:focus {
+      border-color: $slate;
+
+      box-shadow:
+        0 0 0 3px
+        rgba($slate, 0.12);
+    }
+  }
+
+  button {
+    padding: 11px 15px;
+
+    font: inherit;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+      background $transition ease,
+      border-color $transition ease,
+      transform $transition ease;
+
+    &:active:not(:disabled) {
+      transform: translateY(1px);
+    }
+
+    &:disabled {
+      cursor: not-allowed;
+      opacity: 0.55;
+    }
+
+    &.big {
+      padding: 15px 18px;
+      font-size: 1.05rem;
+    }
+  }
+
+  .divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: $violet;
+
+  }
+
+
+  .players {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .player {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    min-height: 46px;
+    padding: 9px 11px;
+
+    background: $paper;
+    border: 1px solid $paper;
+    border-radius: 9px;
+
+    color: $ink;
+
+    &.offline {
+      opacity: 0.45;
+    }
+  }
+
+  .dot {
+    width: 8px;
+    height: 8px;
+
+    flex: 0 0 auto;
+
+    border-radius: 50%;
+    background: $green;
+  }
+
+  .offline .dot {
+    background: $violet;
+  }
+
+  .player-name {
+    flex: 1;
+    font-weight: 500;
+  }
+
+  .player-score {
+    color: $slate;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  .tag {
+    padding: 3px 7px;
+
+    border: 1px solid $paper;
+    border-radius: 999px;
+
+    background: $white;
+
+    color: $slate;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+  }
+
+  .kick {
+    padding: 5px 8px;
+
+    color: $red;
+
+    border-color: $paper;
+    background: $paper;
+
+    &:hover:not(:disabled) {
+      background: $paper;
+      border-color: $amber;
+    }
+  }
+
+
+  .settings {
+    padding: 18px;
+
+    background: $paper;
+    border: 1px solid $paper;
+    border-radius: 12px;
+  }
+
+  .checkbox {
+    flex-direction: row;
+    align-items: center;
+
+    input {
+      width: auto;
+    }
+  }
+
+  .range-inputs {
+    display: grid;
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .score-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    label {
+      display: grid;
+      grid-template-columns: 1fr 90px;
+      align-items: center;
+      gap: 12px;
+
+      padding: 7px 0;
+    }
+
+    input {
+      text-align: center;
+    }
+  }
+
+  .score-rules {
+    overflow: hidden;
+
+    background: $white;
+
+    border: 1px solid $paper;
+    border-radius: 10px;
+  }
+
+  .score-rule {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 10px 12px;
+
+    border-bottom: 1px solid $paper;
+
+    &:nth-child(even) {
+      background: $paper;
+    }
+
+    &:last-child {
+      border-bottom: 0;
+    }
+
+    strong {
+      color: $ink;
+    }
+  }
+
+
+  .topic-box {
+    align-items: center;
+
+    padding: 30px;
+
+    text-align: center;
+
+    background: $paper;
+
+    border: 1px solid $paper;
+    border-radius: 15px;
+
+    h1 {
+      margin: 0;
+      color: $slate;
+    }
+
+    small {
+      color: $blue;
+    }
+  }
+
+
+  .role-card {
+    min-height: 240px;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 28px;
+
+    text-align: center;
+
+    background: $paper;
+
+    border: 1px solid $paper;
+    border-radius: 16px;
+
+    h1 {
+      margin: 0;
+
+      font-size:
+        clamp(2.6rem, 9vw, 5rem);
+    }
+  }
+
+  .word-card {
+    background: $paper;
+    border-color: $cyan;
+
+    h1 {
+      color: $ink;
+    }
+
+    small {
+      color: $green;
+    }
+  }
+
+  .chameleon-card {
+    background: $paper;
+    border-color: $amber;
+
+    h1 {
+      color: $red;
+    }
+
+    small {
+      color: $red;
+    }
+
+    p {
+      color: $slate;
+    }
+  }
+
+  .options {
+    display: grid;
+
+    grid-template-columns:
+      repeat(
+        auto-fit,
+        minmax(120px, 1fr)
+      );
+
+    gap: 8px;
+  }
+
+  .option {
+    padding: 11px;
+
+    text-align: center;
+
+    background: $white;
+
+    border: 1px solid $paper;
+    border-radius: 9px;
+
+    color: $slate;
+    font-weight: 500;
+
+    &.selected {
+      font-weight: 700;
+
+      background: $paper;
+      border-color: $green;
+      color: $ink;
+    }
+  }
+
+
+  .vote-grid,
+  .guess-buttons {
+    display: grid;
+
+    grid-template-columns:
+      repeat(
+        auto-fit,
+        minmax(130px, 1fr)
+      );
+
+    gap: 8px;
+  }
+
+  .vote-grid {
+.none {
+      background: $paper;
+      border-color: $violet;
+    }
+  }
+
+  .submitted {
+    padding: 15px;
+
+    text-align: center;
+
+    background: $paper;
+    border: 1px solid $cyan;
+    border-radius: 10px;
+
+    color: $ink;
+    font-weight: 600;
+  }
+
+  .eliminated-notice {
+    padding: 14px;
+
+    text-align: center;
+    font-weight: 600;
+
+    color: $slate;
+    background: $paper;
+    border: 1px solid $paper;
+    border-radius: 10px;
+  }
+
+  .guess-box {
+    padding: 18px;
+
+    background: $paper;
+    border: 1px solid $paper;
+    border-radius: 12px;
+
+    h3 {
+      color: $red;
+    }
+  }
+
+
+  .result-hero {
+    align-items: center;
+
+    padding: 28px;
+
+    text-align: center;
+
+    background: $paper;
+
+    border: 1px solid $amber;
+    border-radius: 15px;
+
+    h1 {
+      margin: 0;
+      color: $slate;
+    }
+
+    small {
+      color: $amber;
+    }
+
+    p {
+      margin-bottom: 0;
+      color: $ink;
+    }
+  }
+
+  .found-result {
+    background: $paper;
+    border-color: $cyan;
+
+    h1 {
+      color: $ink;
+    }
+
+    small {
+      color: $green;
+    }
+  }
+
+  .caught-summary {
+    padding: 13px 14px;
+
+    color: $ink;
+    font-weight: 700;
+
+    background: $paper;
+    border: 1px solid $cyan;
+    border-radius: 10px;
+  }
+
+  .ballot-result {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .ballot-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+
+    color: $slate;
+
+    strong {
+      color: $ink;
+    }
+  }
+
+  .results-list,
+  .scoreboard {
+    overflow: hidden;
+
+    background: $white;
+
+    border: 1px solid $paper;
+    border-radius: 10px;
+  }
+
+  .result-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+
+    padding: 11px 12px;
+
+    border-bottom: 1px solid $paper;
+
+    &:nth-child(even) {
+      background: $paper;
+    }
+
+    &:last-child {
+      border-bottom: 0;
+    }
+  }
+
+  .scoreboard-row {
+    display: grid;
+
+    grid-template-columns:
+      1fr auto auto;
+
+    align-items: center;
+    gap: 15px;
+
+    padding: 12px;
+
+    border-bottom: 1px solid $paper;
+
+    &:nth-child(even) {
+      background: $paper;
+    }
+
+    &:last-child {
+      border-bottom: 0;
+    }
+  }
+
+  .round-score {
+    color: $slate;
+  }
+
+  .total-score {
+    min-width: 70px;
+
+    text-align: right;
+    font-weight: 700;
+    color: $ink;
+  }
+
+  .end-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+
+  .error {
+    padding: 12px;
+
+    background: $paper;
+    color: $red;
+
+    border: 1px solid $paper;
+    border-radius: 9px;
+  }
+
+
+  @media (max-width: 600px) {
+    padding: 10px;
+
+    .panel,
+    .panel.wide {
+      padding: 17px;
+    }
+
+    .game-header {
+      align-items: flex-start;
+
+      > div:last-child {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+      }
+    }
+
+    .score-inputs {
+      label {
+        grid-template-columns:
+          1fr 75px;
+      }
+    }
+
+    .scoreboard-row {
+      grid-template-columns:
+        1fr auto;
+
+      .round-score {
+        grid-row: 2;
+      }
+
+      .total-score {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+      }
+    }
+
+    .end-controls {
+      grid-template-columns: 1fr;
+    }
+
+    .range-inputs {
+      grid-template-columns: 1fr;
+    }
+
+    .ballot-heading {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 4px;
+    }
+  }
+}
+
+.chameleon button:not(.primary),
+.chameleon .vote-grid button.none {
+  @include interaction.blur-button(inherit);
+}
+
+.chameleon button.primary {
+  @include interaction.gradient-button;
+}

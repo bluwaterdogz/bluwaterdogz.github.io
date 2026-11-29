@@ -6,6 +6,7 @@ export interface JobTimelineItem {
   company: string;
   employer?: ProjectEmployer;
   icon?: string;
+  image?: string;
   number?: string;
   period?: string;
   summary: string;
@@ -21,7 +22,9 @@ const TimelineEntry = ({ item }: TimelineEntryProps) => {
       {item.period != null && <p className={styles.period}>{item.period}</p>}
       <h4>{item.company}</h4>
       <p className={styles.summary}>{item.summary}</p>
-      {item.icon != null && (
+      {item.image != null ? (
+        <img alt="" className={styles.itemIcon} src={item.image} />
+      ) : item.icon != null && (
         <i className={`${styles.itemIcon} ${item.icon}`} aria-hidden="true" />
       )}
     </>
@@ -49,7 +52,7 @@ export const JobTimeline = ({
 
   return (
     <aside className={`${styles.timeline} ${className}`}>
-      <ol className={hasNumbers ? styles.numbered : undefined}>
+      <ol style={{ "--timeline-count": items.length } as React.CSSProperties} className={hasNumbers ? styles.numbered : undefined}>
         {items.map((item) => (
           <li key={`${item.period ?? item.number}-${item.company}`}>
             {item.number != null && (

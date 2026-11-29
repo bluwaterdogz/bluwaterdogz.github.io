@@ -1,0 +1,41 @@
+@use "../../../styles/mixins" as *;
+@use "../../../styles/variables" as *;
+
+.layout {
+  display: flex;
+  align-items: flex-start;
+  gap: $space * 3;
+  padding-left: $space * 2;
+  margin-top: $space * 3;
+}
+.rail {
+  @include progression;
+  flex: 0 0 30%;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 $space * 3;
+
+  li {
+    position: relative;
+    padding-bottom: $space;
+    &::before { @include dot(-$space * 3); content: ""; }
+    &:not(:last-child)::after { @include vertical-connector(-$space * 3); }
+  }
+  button {
+    @include pill;
+    @include rainbow-pill;
+    cursor: pointer;
+    text-align: left;
+  }
+}
+.detail {
+  flex: 1;
+  min-width: 0;
+  > p:first-child { @include label; margin-bottom: $space * 1.5; }
+  h3 { @include lead; margin-bottom: $space * 1.5; }
+  > p:last-child { @include text; }
+}
+@media (max-width: $mobile-screen) {
+  .layout { flex-direction: column; gap: $space * 2; }
+  .rail { width: 100%; }
+}

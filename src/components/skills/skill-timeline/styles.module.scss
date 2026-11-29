@@ -1,8 +1,10 @@
+@use "../../../styles/timeline" as *;
 @use "../../../styles/variables" as *;
 
 $timeline-rail-offset: $space * 3;
 
 .timeline {
+  @include progression;
   padding-left: $timeline-rail-offset;
   position: relative;
 }

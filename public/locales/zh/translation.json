@@ -28,7 +28,7 @@
     "aboutHeader": "我是谁？",
     "aboutLead": "我是一名全栈软件工程师，拥有扎实的前端开发基础，并具备构建支撑复杂产品的系统的经验。",
     "about": "我的工作涵盖搜索、数据分析、数据处理、API 和用户界面，涉及广告技术、医疗健康和面向消费者的平台。我也曾主导前端现代化改造，与不同团队协作改进系统架构、解决复杂的技术问题，并交付可靠、可扩展且易于使用的软件。",
-    "aboutEyebrow": "01 关于我",
+    "aboutEyebrow": "关于我",
     "aboutTitle": "软件工程和技术领导力",
     "aboutLink": "关于我的更多信息",
     "features": {
@@ -43,7 +43,7 @@
     "section1Content1": "作为制药科技初创公司Faro Health的高级软件工程师，我使用TypeScript、Node.js、PostgreSQL、Jest和React构建并优化了基于REST和CQRS的微服务和UI模块。我设计和开发了功能切片和概念验证，编写了单元测试和集成测试，优化了应用程序性能，并使用GitHub Actions构建了部署管道。",
     "section1Content2": "此前，我曾在 Various Inc. 领导一支国际化的远程前端团队，与设计师紧密合作，对传统的 JavaScript 和基于 Perl 的视频流媒体应用程序进行现代化改造。我们将其迁移到可扩展、高性能的 React 和 TypeScript 技术栈，并结合 Next.js、MOBX、WebSockets 和 Python，以及 REST、APIs 和 CI/CD 流水线，实现了无缝部署。",
     "experience": {
-      "eyebrow": "02 有经验",
+      "eyebrow": "有经验",
       "title": "经验丰富",
       "lead": "我开发和改进涵盖产品界面、API、数据系统、搜索和云基础设施的生产软件。",
       "summary": "最近的工作将这些部分应用于受众分析与广告业务。",
@@ -73,7 +73,7 @@
       }
     },
     "leadership": {
-      "eyebrow": "03 技术负责人",
+      "eyebrow": "技术负责人",
       "title": "技术负责人",
       "copy1": "我曾领导并与遍布美国、欧洲、Taiwan和China的分布式团队合作，涉及产品、设计、工程、数据和基础设施等领域。",
       "copy2": "我的工作方式很直接：明确技术方向，提前规划并识别风险，协调工作，并专注于交付可靠的软件。在之前的岗位上，我协调过多个服务和代码库的变更，同时保持 API 稳定并改善用户体验。",
@@ -269,7 +269,7 @@
     "title": "我建造过的东西",
     "introduction": "精选项目涵盖前端开发、后端服务、数据处理和基础设施。",
     "search": "搜索项目",
-    "github": "看看我的Github",
+    "github": "Github",
     "jobs": {
       "label": "按职位筛选",
       "all": "所有职位",
@@ -280,6 +280,7 @@
       "launchBrigade": "Launch Brigade"
     },
     "skills": {
+      "technology": "技术",
       "label": "按技能筛选",
       "all": "所有技能",
       "clear": "清除",

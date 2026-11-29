@@ -1,7 +1,6 @@
 import { useRef, useState } from "react";
 import { skills } from "../../../service/skill/data";
 import { useOutsideClick } from "../../../hooks/useOutsideClick";
-import { Badge } from "../../common/badge";
 import { InputGroup } from "../../common/input-group";
 import { SkillPills } from "../../common/skill-pills";
 import { useTranslation } from "react-i18next";
@@ -56,16 +55,16 @@ const prioritizedSkills = skillPriority
   .filter((skill): skill is (typeof skills)[number] => skill != null);
 
 interface SkillFilterProps {
+  onClear: () => void;
   activeSkillIds: string[];
   label: string;
-  onClear: () => void;
   onToggle: (skillId: string) => void;
 }
 
 export const SkillFilter = ({
+  onClear,
   activeSkillIds,
   label,
-  onClear,
   onToggle,
 }: SkillFilterProps) => {
   const [isExpanded, setIsExpanded] = useState(activeSkillIds.length > 0);
@@ -83,34 +82,18 @@ export const SkillFilter = ({
             onClick={() => setIsExpanded((current) => !current)}
             type="button"
           >
-            <span>{t("projects.skills.all")}</span>
-            {activeSkillIds.length > 0 && (
-              <Badge
-                ariaLabel={t("projects.skills.selected", {
-                  count: activeSkillIds.length,
-                })}
-                onClick={(event) => {
-                  event.stopPropagation();
-                  onClear();
-                }}
-              >
-                <span className={styles.skillsBadge}>
-                  <span className={styles.count}>{activeSkillIds.length}</span>
-                  <i className={`fa fa-times ${styles.close}`} aria-hidden="true" />
-                </span>
-              </Badge>
-            )}
+            <span>{t("projects.skills.technology")}</span>
             <i className="fa fa-chevron-down" aria-hidden="true" />
           </button>
+          {activeSkillIds.length > 0 && (
+            <button className={styles.selectedCount} type="button"
+              aria-label={t("projects.skills.clear")} onClick={onClear}>
+              <span className={styles.count}>{activeSkillIds.length}</span>
+              <span className={styles.clearIcon} aria-hidden="true">×</span>
+            </button>
+          )}
           {isExpanded && (
             <div className={styles.panel}>
-              <div className={styles.heading}>
-                {activeSkillIds.length > 0 && (
-                  <button onClick={onClear} type="button">
-                    {t("projects.skills.clear")}
-                  </button>
-                )}
-              </div>
               <SkillPills
                 activeSkillIds={activeSkillIds}
                 ariaLabel={label}

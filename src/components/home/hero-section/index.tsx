@@ -1,3 +1,4 @@
+import { canvasColors } from "../../../styles/canvas-colors";
 import { Lang } from "../../../components/lang";
 import styles from "./styles.module.scss";
 import { Trans, useTranslation } from "react-i18next";
@@ -71,14 +72,14 @@ export const HeroSection = (props: HeroSectionProps) => {
       </div>
       <div className={`${styles.backgroundLayer} ${styles.polyhedraLayer}`}>
         <PolyhedraBackground
-          baseColor={theme === "dark" ? { r: 165, g: 238, b: 255 } : { r: 255, g: 255, b: 255 }}
-          hoverColor={theme === "dark" ? { r: 206, g: 174, b: 255 } : { r: 255, g: 255, b: 255 }}
-          rimLightColor={theme === "dark" ? { r: 230, g: 211, b: 255 } : { r: 255, g: 255, b: 255 }}
+          baseColor={theme === "dark" ? canvasColors.cyan : canvasColors.white}
+          hoverColor={theme === "dark" ? canvasColors.violet : canvasColors.white}
+          rimLightColor={theme === "dark" ? canvasColors.paper : canvasColors.white}
           glowColors={theme === "dark" ? [
-            { r: 117, g: 230, b: 255 },
-            { r: 112, g: 156, b: 255 },
-            { r: 183, g: 143, b: 255 },
-          ] : [{ r: 255, g: 255, b: 255 }]}
+            canvasColors.cyan,
+            canvasColors.violet,
+            canvasColors.violet,
+          ] : [canvasColors.white]}
           maxSize={maxShapeSize}
           minSize={minShapeSize}
           objectCount={shapeCount}

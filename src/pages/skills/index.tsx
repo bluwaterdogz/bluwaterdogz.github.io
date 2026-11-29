@@ -27,6 +27,7 @@ export const SkillsPage = () => {
 
   return (
     <PageShell
+      animatedBackground
       className={styles.skillsPage}
       contentClassName={styles.pageContainer}
     >
@@ -45,7 +46,7 @@ export const SkillsPage = () => {
               title={t("skills.previous")}
               to={`/skills?skillType=${previousView.id}`}
             >
-              <i className="fa fa-arrow-left" aria-hidden="true" />
+              <i className="fa fa-angle-left" aria-hidden="true" />
             </Link>
             <span>
               {activeViewIndex + 1} / {skillSections.length}
@@ -55,7 +56,7 @@ export const SkillsPage = () => {
               title={t("skills.next")}
               to={`/skills?skillType=${nextView.id}`}
             >
-              <i className="fa fa-arrow-right" aria-hidden="true" />
+              <i className="fa fa-angle-right" aria-hidden="true" />
             </Link>
           </div>
           <a
@@ -65,7 +66,7 @@ export const SkillsPage = () => {
             target="_blank"
           >
             {t("skills.projectsLink")}
-            <span aria-hidden="true">&#8594;</span>
+
           </a>
         </PageHeading>
         <SkillTimeline groups={getSkillGroupingsForSection(activeView)} />

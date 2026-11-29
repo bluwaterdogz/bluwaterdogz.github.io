@@ -2,6 +2,8 @@
 @use "../../styles/variables" as *;
 
 .projectsPage {
+  isolation: isolate;
+  position: relative;
   padding-bottom: $space * 8;
 }
 

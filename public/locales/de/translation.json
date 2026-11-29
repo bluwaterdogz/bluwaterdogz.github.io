@@ -28,7 +28,7 @@
     "aboutHeader": "Wer bin ich?",
     "aboutLead": "Ich bin Full-Stack-Softwareentwickler mit fundierten Kenntnissen in der Frontend-Entwicklung und Erfahrung im Aufbau der Systeme hinter komplexen Produkten.",
     "about": "Meine Arbeit umfasst Suche, Analytik, Datenverarbeitung, APIs und Benutzeroberflächen in den Bereichen Werbetechnologie, Gesundheitswesen und Verbraucherplattformen. Außerdem habe ich die Modernisierung von Frontends geleitet und teamübergreifend daran gearbeitet, Architekturen zu verbessern, anspruchsvolle technische Probleme zu lösen und zuverlässige, skalierbare und intuitiv bedienbare Software bereitzustellen.",
-    "aboutEyebrow": "01 Über mich",
+    "aboutEyebrow": "Über mich",
     "aboutTitle": "Softwareentwicklung und technische Führung",
     "aboutLink": "Mehr über mich",
     "features": {
@@ -43,7 +43,7 @@
     "section1Content1": "Als Senior Softwareentwickler beim Pharmatechnik-Startup Faro Health entwickelte und optimierte ich REST- und CQRS-basierte Microservices sowie UI-Module mit TypeScript, Node.js, PostgreSQL, Jest und React. Ich entwickelte Funktionen und Prototypen, schrieb Unit- und Integrationstests, optimierte die Anwendungsleistung und erstellte Deployment-Pipelines mit GitHub Actions.",
     "section1Content2": "Zuvor leitete ich bei Various Inc. ein internationales Remote-Frontend-Team und arbeitete eng mit Designern zusammen, um bestehende Video-Streaming-Anwendungen in JavaScript und Perl zu modernisieren. Wir migrierten sie zu einem skalierbaren, leistungsstarken Stack mit React, TypeScript, Next.js, MobX, WebSockets und Python, unterstützt von REST-APIs und einer CI/CD-Pipeline für reibungslose Deployments.",
     "experience": {
-      "eyebrow": "02 Erfahrung",
+      "eyebrow": "Erfahrung",
       "title": "Erfahrung",
       "lead": "Ich entwickle und verbessere Produktivsoftware in den Bereichen Benutzeroberflächen, APIs, Datensysteme, Suche und Cloud-Infrastruktur.",
       "summary": "Meine jüngste Arbeit verband diese Bereiche in Abläufen für Zielgruppenanalysen und Werbung.",
@@ -73,7 +73,7 @@
       }
     },
     "leadership": {
-      "eyebrow": "03 Technische Führung",
+      "eyebrow": "Technische Führung",
       "title": "Technische Führung",
       "copy1": "Ich habe verteilte Teams in den USA, Europa, Taiwan und China geführt und mit ihnen in den Bereichen Produkt, Design, Engineering, Daten und Infrastruktur zusammengearbeitet.",
       "copy2": "Mein Ansatz ist pragmatisch: eine klare technische Richtung vorgeben, frühzeitig planen und Risiken erkennen, sinnvoll koordinieren und zuverlässige Ergebnisse liefern. In früheren Positionen koordinierte ich Änderungen an mehreren Diensten und Repositories, während die API-Stabilität erhalten und die Benutzerfreundlichkeit verbessert wurde.",
@@ -269,7 +269,7 @@
     "title": "Was ich entwickelt habe",
     "introduction": "Ausgewählte Projekte aus Frontend-Entwicklung, Backend-Services, Datenverarbeitung und Infrastruktur.",
     "search": "Projekte suchen",
-    "github": "Mein GitHub ansehen",
+    "github": "Github",
     "jobs": {
       "label": "Nach Arbeitgeber filtern",
       "all": "Alle Arbeitgeber",
@@ -280,6 +280,7 @@
       "launchBrigade": "Launch Brigade"
     },
     "skills": {
+      "technology": "Technologie",
       "label": "Nach Fähigkeiten filtern",
       "all": "Alle Fähigkeiten",
       "clear": "Zurücksetzen",

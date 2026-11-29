@@ -28,7 +28,7 @@
     "aboutHeader": "Kes ma olen?",
     "aboutLead": "Olen täispinu tarkvarainsener, kellel on tugev taust kasutajaliidese arenduses ja kogemus keerukate toodete aluseks olevate süsteemide loomisel.",
     "about": "Minu töö hõlmab otsingut, analüütikat, andmetöötlust, API-sid ja kasutajaliideseid reklaamitehnoloogia, tervishoiu ning tarbijatele suunatud platvormide valdkonnas. Olen juhtinud ka kasutajaliideste moderniseerimist, tehes koostööd eri meeskondadega, et parandada arhitektuuri, lahendada keerulisi tehnilisi probleeme ning arendada töökindlat, skaleeritavat ja intuitiivselt kasutatavat tarkvara.",
-    "aboutEyebrow": "01 Minust",
+    "aboutEyebrow": "Minust",
     "aboutTitle": "Tarkvaratehnika ja tehniline juhtimine",
     "aboutLink": "Rohkem minu kohta",
     "features": {
@@ -43,7 +43,7 @@
     "section1Content1": "Vanemtarkvarainsenerina farmaatsiatehnoloogia idufirmas Faro Health ehitasin ja optimeerisin REST ja CQRS-põhiseid mikroteenuseid ja kasutajaliidese mooduleid, kasutades TypeScript, Node.js, PostgreSQL, Jest ja React. Kujundasin ja arendasin funktsioonilõike ja POC-e, kirjutasin ühik- ja integratsiooniteste, optimeerisin rakenduste jõudlust ja ehitasin juurutamistorustikke GitHub Actions abil.",
     "section1Content2": "Varem juhtisin Various Inc.-s rahvusvahelist kaugtööjõu meeskonda, tehes disaineritega tihedat koostööd, et kaasajastada vanemaid JavaScript ja Perli-põhiseid video voogedastusrakendusi. Migreerisime need skaleeritavale, suure jõudlusega React ja TypeScript platvormile, mis sisaldasid Next.js, MOBX, WebSockets ja Python, mida toetasid REST APIs ja CI/CD konveier sujuva juurutamise tagamiseks.",
     "experience": {
-      "eyebrow": "02 Kogenud",
+      "eyebrow": "Kogenud",
       "title": "Kogenud",
       "lead": "Ma ehitan ja täiustan tootmistarkvara tooteliideste, APIs, andmesüsteemide, otsingu ja pilveinfrastruktuuri vahel.",
       "summary": "Minu hiljutine töö on ühendanud need kihid sihtrühma analüüsi ja reklaami töövoogude vahel.",
@@ -73,7 +73,7 @@
       }
     },
     "leadership": {
-      "eyebrow": "03 Tehniline juht",
+      "eyebrow": "Tehniline juht",
       "title": "Tehniline juht",
       "copy1": "Olen juhtinud ja teinud koostööd hajutatud meeskondadega üle USA, Euroopa, Taiwan ja China, töötades toote, disaini, inseneriteaduse, andmete ja infrastruktuuri valdkonnas.",
       "copy2": "Minu lähenemine on lihtne: määran selge tehnilise suuna, planeerin ja tuvastan riskid varakult, koordineerin tööd ning keskendun usaldusväärse tarkvara tarnimisele. Varasemates rollides olen koordineerinud muudatusi mitmes teenuses ja repositooriumis, säilitades API stabiilsuse ja parandades kasutajakogemust.",
@@ -269,7 +269,7 @@
     "title": "Asjad, mida olen ehitanud",
     "introduction": "Valitud projektid, mis hõlmavad esiotsa arendust, tagaotsa teenuseid, andmetöötlust ja infrastruktuuri.",
     "search": "Otsi projekte",
-    "github": "Vaadake minu Github",
+    "github": "Github",
     "jobs": {
       "label": "Filtreeri töökoha järgi",
       "all": "Kõik töökohad",
@@ -280,6 +280,7 @@
       "launchBrigade": "Launch Brigade"
     },
     "skills": {
+      "technology": "Tehnoloogia",
       "label": "Filtreeri oskuse järgi",
       "all": "Kõik oskused",
       "clear": "Selge",

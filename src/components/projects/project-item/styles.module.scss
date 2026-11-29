@@ -1,19 +1,26 @@
+@use "../../../styles/surfaces" as surface;
 @use "../../../styles/colors" as *;
 @use "../../../styles/variables" as *;
 @use "../../../styles/interactions" as *;
 @use "../../../styles/typography" as *;
 
 .card {
-  @include card-outline;
   align-items: stretch;
-  background: $theme-surface-color;
+  @include surface.transparent-surface(2px, true);
+  border-radius: $space * 2;
+  gap: $space * 2.5;
   color: inherit;
-  display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  display: flex;
   height: 100%;
-  min-height: $space * 30;
+  padding: $space * 2;
   min-width: 0;
   text-decoration: none;
+  @include gradient-outline;
+  & { transition: transform $transition ease; }
+  &:hover, &:focus-within { transform: translateY(-$space-sm); }
+  & { box-shadow: inset 0 0 0 1px color-mix(in srgb, #{$theme-text-color} 12%, transparent); }
+
+  &::before { background: $highlight-gradient; }
 }
 
 .project {
@@ -22,15 +29,16 @@
 }
 
 .imageWrapper {
+  flex: 0 0 36%;
   display: block;
   min-width: 0;
   overflow: hidden;
 }
 
 .projectImage {
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1;
   display: block;
-  height: 100%;
+  height: auto;
   object-fit: cover;
   transition: filter $transition ease, transform $transition ease;
   width: 100%;
@@ -46,13 +54,15 @@
   display: flex;
   flex-direction: column;
   min-width: 0;
-  padding: $space * 3;
+  flex: 1;
+  position: relative;
+  gap: $space * 1.5;
 
   h2 {
     @include subheading;
-    hyphens: auto;
-    line-height: 1.1;
-    margin: 0 0 $space * 2;
+    hyphens: manual;
+    margin: 0;
+
     overflow-wrap: anywhere;
 
     transition: color $transition ease;
@@ -73,25 +83,18 @@
   display: flex;
   gap: $space;
   margin-top: auto;
-  padding-top: $space * 3;
+  padding-top: $space;
+
 }
 
-.skillPills > li > span {
-  padding: $space-sm $space;
-}
 
 @media (max-width: $mobile-screen) {
   .card {
-    grid-template-columns: 1fr;
-    min-height: 0;
+    gap: $space * 1.5;
+    padding: $space * 1.5;
   }
 
-  .projectImage {
-    aspect-ratio: 16 / 9;
-    height: auto;
-  }
-
-  .footer li:nth-child(n + 3) {
-    display: none;
-  }
+  .imageWrapper { flex-basis: 30%; }
+  .projectDetails > p { -webkit-line-clamp: 3; }
+  .footer li:nth-child(n + 3) { display: none; }
 }

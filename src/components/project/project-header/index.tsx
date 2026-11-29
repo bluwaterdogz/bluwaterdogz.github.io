@@ -1,5 +1,4 @@
 import { useTranslation } from "react-i18next";
-import { Link } from "react-router-dom";
 import { Project } from "../../../service/project/types";
 import styles from "./styles.module.scss";
 import { PageHeading } from "../../common/page-heading";
@@ -22,21 +21,12 @@ export const ProjectHeader = ({ project }: ProjectHeaderProps) => {
           className={styles.copy}
           description={t(`data.projects.stories.${project.id}.kicker`)}
           descriptionClassName={styles.description}
-          eyebrow={t("projects.detail.eyebrow")}
+          eyebrow={t(`projects.jobs.${project.employer}`)}
           title={projectName}
         >
           <p className={styles.summary}>
             {t(`data.projects.stories.${project.id}.summary`)}
           </p>
-          <SkillPills
-            ariaLabel={t("projects.technologies", { name: projectName })}
-            className={styles.skills}
-            skills={projectSkills}
-          />
-          <Link className={styles.backLink} to="/projects">
-            <span aria-hidden="true">&#8592;</span>
-            {t("projects.detail.back")}
-          </Link>
         </PageHeading>
         <img
           alt=""
@@ -44,6 +34,7 @@ export const ProjectHeader = ({ project }: ProjectHeaderProps) => {
           src={project.img ?? "/images/projects/faro/dark_spiral.jpg"}
         />
       </div>
+      <SkillPills ariaLabel={t("projects.technologies", { name: projectName })} className={styles.skills} variant="rainbow" skills={projectSkills} />
     </header>
   );
 };

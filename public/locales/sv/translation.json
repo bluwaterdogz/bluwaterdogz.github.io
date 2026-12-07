@@ -1,84 +1,84 @@
 {
   "common": {
-    "noneFound": "Ingen funnen"
+    "noneFound": "Inga resultat hittades"
   },
   "placeholder": {
-    "comingSoon": "Kommer snart..."
+    "comingSoon": "Kommer snart ..."
   },
   "home": {
-    "header": "<span>Hej<br /> jag heter Brian Velasquez,<br /><em>senior mjukvaru-<br />utvecklare.</em></span>",
-    "heroEyebrow": "Senior mjukvaruingenjör",
+    "header": "<span>Hej<br /> jag heter Brian Velasquez,<br /><em>senior <br />mjukvaruutvecklare.</em></span>",
+    "heroEyebrow": "Senior mjukvaruutvecklare",
     "heroBrand": "brian velasquez",
-    "heroHeadlineStart": "Jag bygger systemen",
+    "heroHeadlineStart": "Bygger systemen",
     "heroHeadlineAccent": "bakom",
-    "heroHeadlineEnd": "framgångsrika produkter.",
-    "heroHeadlineCompact": "<start>Jag bygger systemen</start><end>bakom <accent>framgångsrika</accent> produkter.</end>",
-    "heroHeadlineDark": "<start>Jag bygger systemen</start><phrase><accent>bakom</accent></phrase><end>framgångsrika produkter<dot>.</dot></end>",
-    "heroPrimaryCta": "Kolla in mitt arbete",
-    "heroSecondaryCta": "Kontakta oss",
-    "heroSkillsLabel": "Utvalda färdigheter",
-    "heroName": "I'm Brian Velasquez,",
-    "heroRole": "Senior mjukvaruingenjör.",
-    "heroIntroduction": "Jag heter Brian. Jag bygger intuitiva gränssnitt, pålitliga APIs och dataintensiva plattformar, från den första prototypen till storskalig produktion.",
-    "switchBackground": "Bakgrund för växelhjälte",
+    "heroHeadlineEnd": "fantastiska produkter.",
+    "heroHeadlineCompact": "<start>Bygger systemen</start><phrase>bakom <accent>fantastiska</accent></phrase><end>produkter.</end>",
+    "heroHeadlineDark": "<start>Bygger systemen</start><phrase><accent>bakom</accent></phrase><end>fantastiska produkter<dot>.</dot></end>",
+    "heroPrimaryCta": "Se mitt arbete",
+    "heroSecondaryCta": "Kontakta mig",
+    "heroSkillsLabel": "Utvalda kompetenser",
+    "heroName": "Jag heter Brian Velasquez,",
+    "heroRole": "senior mjukvaruutvecklare.",
+    "heroIntroduction": "Jag heter Brian. Jag bygger intuitiva gränssnitt, tillförlitliga API:er och dataintensiva plattformar, från den första prototypen till storskalig produktion.",
+    "switchBackground": "Byt bakgrund i toppsektionen",
     "backgrounds": {
       "type1": "Typ 1",
       "type2": "Typ 2"
     },
     "aboutHeader": "Vem är jag?",
-    "aboutLead": "Jag är fullstackutvecklare med en stark grund inom frontendutveckling och erfarenhet av att bygga systemen bakom komplexa produkter.",
-    "about": "Jag har arbetat med sökfunktioner, analys, databehandling, API:er och användargränssnitt inom annonsteknik, hälso- och sjukvård och konsumentinriktade plattformar. Jag har också lett modernisering av frontendapplikationer och samarbetat mellan team för att förbättra arkitekturen, lösa komplexa tekniska problem och leverera tillförlitlig, skalbar och intuitiv programvara.",
-    "aboutEyebrow": "Om mig",
-    "aboutTitle": "Programvaruutveckling och tekniskt ledarskap",
+    "aboutLead": "Jag är en fullstackutvecklare med gedigen grund inom frontendutveckling och erfarenhet av att bygga systemen bakom komplexa produkter.",
+    "about": "Mitt arbete omfattar sökning, analys, databehandling, API:er och användargränssnitt inom annonsteknik, hälso- och sjukvård och konsumentplattformar. Jag har även lett modernisering av frontend, samarbetat mellan team för att förbättra arkitektur, lösa svåra tekniska problem och leverera tillförlitlig, skalbar och intuitiv mjukvara.",
+    "aboutEyebrow": "Om",
+    "aboutTitle": "Mjukvaruutveckling och tekniskt ledarskap",
     "aboutLink": "Mer om mig",
     "features": {
-      "experience": "Åratals erfarenhet",
-      "projects": "Projekt driftsatta",
+      "experience": "Års erfarenhet",
+      "projects": "Driftsatta projekt",
       "international": "Internationella projekt",
       "collaboration": "Samarbete",
       "focus": "Fokus",
       "performance": "Prestanda, skalbarhet, UX"
     },
     "section1Title": "Erfaren",
-    "section1Content1": "I min roll som Senior Software Engineer på läkemedelsteknikstartupen Faro Health byggde och optimerade jag REST och CQRS-baserade mikrotjänster och UI-moduler med TypeScript, Node.js, PostgreSQL, Jest och React. Jag designade och utvecklade feature slices och POC:er, skrev enhets- och integrationstester, optimerade applikationsprestanda och byggde distributionspipelines med GitHub Actions.",
-    "section1Content2": "Tidigare ledde jag ett internationellt team för fjärrstyrd frontend på Various Inc., där jag samarbetade nära med designers för att modernisera äldre JavaScript och Perl-baserade videostreamingappar. Vi migrerade dem till en skalbar, högpresterande React och TypeScript stack med Next.js, MOBX, WebSockets och Python, backat upp av REST APIs och en CI/CD pipeline för sömlös distribution.",
+    "section1Content1": "Som senior mjukvaruutvecklare på läkemedelsteknikföretaget Faro Health byggde och optimerade jag REST- och CQRS-baserade mikrotjänster och UI-moduler med TypeScript, Node.js, PostgreSQL, Jest och React. Jag designade och utvecklade vertikala funktionssnitt och konceptbevis, skrev enhets- och integrationstester, optimerade applikationsprestanda och byggde driftsättningspipelines med GitHub Actions.",
+    "section1Content2": "Tidigare ledde jag ett internationellt frontendteam på distans hos Various Inc. och samarbetade nära med designers för att modernisera äldre videoströmningsapplikationer baserade på JavaScript och Perl. Vi migrerade dem till en skalbar och högpresterande React- och TypeScript-stack med Next.js, MobX, WebSockets och Python, med stöd av REST-API:er och en CI/CD-pipeline för smidig driftsättning.",
     "experience": {
-      "eyebrow": "Erfaren",
-      "title": "Erfaren",
-      "lead": "Jag bygger och förbättrar produktionsprogramvara för produktgränssnitt, APIs, datasystem, sök och molninfrastruktur.",
-      "summary": "Mitt senaste arbete har kopplat samman dessa lager över arbetsflöden för publikinformation och annonsering.",
-      "scope": "Tidigare roller inkluderade kliniska studieverktyg på Faro Health och videostreaming för Cams på Various Inc.",
-      "copy1": "Jag är en fullstack-programvaruingenjör med en stark grund inom frontend-utveckling och erfarenhet av att utveckla frontend-applikationer, APIs, sökfunktioner och databehandlingssystem. Mitt arbete omfattar sökning, analys, databehandling, APIs och användargränssnitt inom reklamteknik, hälso- och sjukvård och konsumentplattformar. Jag har också lett moderniseringsarbete inom frontend och arbetat i team för att förbättra arkitekturen, lösa utmanande tekniska problem och leverera programvara som är tillförlitlig, skalbar och intuitiv att använda.",
-      "copy2": "Jag byggde och förfinade sök, filtrering, paginering, autokomplettering, CSV-export, statistik, cachebeteende, inmatningsverktyg och rapporteringsarbetsflöden över Next.js, React, TypeScript, FastAPI, PostgreSQL, OpenSearch, Snowflake, Dagster, Redis och AWS.",
-      "copy3": "Arbetet omfattade frontend, backend, ETL, sökning och infrastruktur. Jag åtgärdade produktionsproblem, utökade testtäckningen, samordnade releaser och bidrog till dataintegration och entitetsavstämning mellan kodbaser.",
-      "copy4": "Innan Mobian hjälpte jag till att bygga Faro Healths plattform för kliniska studier, och bidrog med frontend-funktioner, tjänsteintegrationer, testning och leveransförbättringar.",
-      "copy5": "Tidigare på Various Inc. ledde jag moderniseringsarbetet för frontend för Cams, där jag flyttade applikationer för video och chatt i realtid med hög trafik mot en mer skalbar plattform för React, TypeScript, Next.js, WebSocket och Python.",
-      "link": "Se min upplevelse",
+      "eyebrow": "Erfarenhet",
+      "title": "Över ett decennium av tekniskt arbete",
+      "lead": "Jag bygger och förbättrar produktionsmjukvara inom produktgränssnitt, API:er, datasystem, sökning och molninfrastruktur.",
+      "summary": "Mitt senaste arbete har knutit ihop dessa lager i arbetsflöden för målgruppsanalys och annonsering.",
+      "scope": "Tidigare roller omfattade verktyg för kliniska studier på Faro Health och videoströmning för Cams på Various Inc.",
+      "copy1": "Jag är en fullstackutvecklare med gedigen grund inom frontend och erfarenhet av att utveckla frontendapplikationer, API:er, sökfunktioner och databehandlingssystem. Mitt arbete omfattar sökning, analys, databehandling, API:er och gränssnitt inom annonsteknik, hälso- och sjukvård och konsumentplattformar. Jag har även lett modernisering av frontend, samarbetat mellan team för att förbättra arkitektur, lösa svåra tekniska problem och leverera tillförlitlig, skalbar och intuitiv mjukvara.",
+      "copy2": "Jag byggde och förbättrade sökning, filtrering, paginering, autokomplettering, CSV-exporter, statistik, cachebeteende, datainläsningsverktyg och rapporteringsflöden med Next.js, React, TypeScript, FastAPI, PostgreSQL, OpenSearch, Snowflake, Dagster, Redis och AWS.",
+      "copy3": "Arbetet gick ofta över gränserna mellan frontend, backend, ETL, sökning och infrastruktur. Jag löste också produktionsproblem, utökade testtäckningen, samordnade releaser och bidrog till dataintegration och entitetsavstämning mellan kodbaser.",
+      "copy4": "Före Mobian bidrog jag till Faro Healths plattform för utformning av kliniska studier med frontendfunktioner, tjänsteintegrationer, tester och leveransförbättringar.",
+      "copy5": "Tidigare på Various Inc. ledde jag moderniseringen av Cams frontend och flyttade högtrafikerade realtidsapplikationer för video och chatt till en mer skalbar plattform med React, TypeScript, Next.js, WebSocket och Python.",
+      "link": "Se min erfarenhet",
       "timeline": {
-        "mobianPeriod": "2025 - Nuvarande",
+        "mobianPeriod": "2025 - nu",
         "mobianCompany": "Mobian",
-        "mobianSummary": "Byggde sök-, analys-, rapporterings-, databehandlings- och tillförlitlighetsfunktioner för arbetsflöden för publikinformation och annonsering.",
+        "mobianSummary": "Byggde funktioner för sökning, analys, rapportering, databehandling och tillförlitlighet i arbetsflöden för målgruppsanalys och annonsering.",
         "contractorPeriod": "2024 - 2025",
-        "contractorCompany": "Independent Contractor",
-        "contractorSummary": "Levererade konsultuppdrag inom webbapplikationer, produkter och tekniska konsulttjänster för oberoende kunder.",
+        "contractorCompany": "Fristående konsult",
+        "contractorSummary": "Levererade webbapplikationer, produktutveckling och teknisk rådgivning för egna kunder.",
         "faroPeriod": "2022 - 2024",
         "faroCompany": "Faro Health",
-        "faroSummary": "Bidrog till kliniska studiers design, produktfunktioner, tjänsteintegrationer, tester och förbättringar av implementeringen för en programvaruplattform för hälso- och sjukvården.",
+        "faroSummary": "Bidrog med funktioner för utformning av kliniska studier, tjänsteintegrationer, tester och driftsättningsförbättringar för en mjukvaruplattform inom hälso- och sjukvård.",
         "variousPeriod": "2018 - 2021",
         "variousCompany": "Various Inc.",
-        "variousSummary": "Ledde modernisering för videostreamingapplikationer, vilket omfattade oavbrutna arbetsflöden för video, chatt och betalning i realtid på en mogen plattform med hög trafik.",
+        "variousSummary": "Ledde modernisering av videoströmningsapplikationer med oavbrutna arbetsflöden för realtidsvideo, chatt och betalningar på en etablerad högtrafikplattform.",
         "launchPeriod": "2015 - 2018",
         "launchCompany": "Launch Brigade",
         "launchSummary": "Byggde och underhöll responsiva kundwebbplatser och digitala produkter för en design- och utvecklingsbyrå i San Francisco Bay Area."
       }
     },
     "leadership": {
-      "eyebrow": "Teknisk ledare",
-      "title": "Teknisk ledare",
-      "copy1": "Jag har lett och samarbetat med distribuerade team över hela USA, Europa, Taiwan och China, med fokus på produkt, design, teknik, data och infrastruktur.",
-      "copy2": "Min metod är enkel: etablera tydlig teknisk riktning, planera och förutse risker tidigt, koordinera på lämpligt sätt och bibehålla fokus på att leverera tillförlitligt arbete. I tidigare positioner har det inneburit att koordinera förändringar över flera tjänster och datalager samtidigt som man upprätthåller stabiliteten hos API och förbättrar användarupplevelsen.",
-      "copy3": "Jag är bekväm med att växla mellan arkitektur och implementering, designa system, granska och utvärdera avvägningar, förbättra utvecklingsarbetsflöden och hjälpa team att omvandla breda krav till konkreta, skalbara lösningar.",
-      "link": "Läs om mitt tillvägagångssätt",
+      "eyebrow": "Ledarskap",
+      "title": "Främja positivt och effektivt teamarbete",
+      "copy1": "Jag har lett och samarbetat med distribuerade team i USA, Europa, Taiwan och Kina, inom produkt, design, utveckling, data och infrastruktur.",
+      "copy2": "Mitt arbetssätt är enkelt: skapa en tydlig teknisk riktning, planera och förutse risker tidigt, samordna arbetet och fokusera på att leverera tillförlitliga resultat. Tidigare har det inneburit att samordna förändringar mellan flera tjänster och kodbaser samtidigt som API-stabiliteten bevarats och användarupplevelsen förbättrats.",
+      "copy3": "Jag växlar gärna mellan arkitektur och implementation, utformar system, granskar och bedömer tekniska avvägningar, förbättrar utvecklingsflöden och hjälper team att omvandla breda krav till konkreta, skalbara lösningar.",
+      "link": "Läs om mitt arbetssätt",
       "regionsHeading": "Där jag samarbetar",
       "regions": {
         "northAmerica": "Nordamerika",
@@ -86,103 +86,103 @@
         "europe": "Europa",
         "asia": "Asien"
       },
-      "summary": "Tvärfunktionellt ledarskap inom produkt, design, teknik, data och infrastruktur.",
+      "summary": "Tvärfunktionellt ledarskap inom produkt, design, utveckling, data och infrastruktur.",
       "stats": {
         "regions": "4 regioner",
         "timeZones": "Flera tidszoner"
       },
-      "approachStatement": "Förtroende för system börjar på teamnivå",
+      "approachStatement": "Tilliten till system börjar i teamet",
       "practices": {
         "crossFunctional": {
           "title": "Tvärfunktionellt ledarskap",
-          "description": "Teknik, produkt, design, data och infrastruktur."
+          "description": "Utveckling, produkt, design, data och infrastruktur."
         },
         "async": {
           "title": "Asynkront samarbete",
-          "description": "Tydlig skriftlig kommunikation, ansvarstagande och detaljerade överlämningar."
+          "description": "Tydlig skriftlig kommunikation, ansvar och detaljerade överlämningar."
         },
         "delivery": {
           "title": "Samordning mellan team",
-          "description": "Samordna arbete mellan tjänster, databaser och releasecykler."
+          "description": "Samordna arbete mellan tjänster, kodbaser och releasecykler."
         },
         "systems": {
           "title": "Systemtänkande",
-          "description": "Balans mellan skalbarhet, utveckling, stabilitet och affärskrav genom effektiv planering"
+          "description": "Balansera skalbarhet, utveckling, stabilitet och affärskrav genom effektiv planering"
         }
       }
     },
     "section2Title": "Teknisk ledare",
-    "section2Content1": "Efter att ha lett ett stort internationellt team i USA, Europa, Taiwan och China, bidrar jag med djup expertis inom TypeScript, Node.js, PostgreSQL, Jest och React för att driva innovation. Utöver teknisk design och utveckling säkerställer mina ledarskapsförmågor att teamen förblir samordnade, fokuserade och arbetar mot viktiga milstolpar och företagsmål."
+    "section2Content1": "Med erfarenhet av att leda ett stort internationellt team i USA, Europa, Taiwan och Kina använder jag djup kompetens inom TypeScript, Node.js, PostgreSQL, Jest och React för att driva innovation. Utöver teknisk design och utveckling säkerställer mitt ledarskap att teamen har en gemensam riktning, håller fokus och arbetar mot viktiga milstolpar och företagsmål."
   },
   "about": {
     "eyebrow": "Om mig",
     "portraitAlt": "Brian Velasquez",
     "title": "Hej, jag heter Brian",
-    "role": "Senior mjukvaruingenjör",
-    "section1": "Jag är en erfaren senior mjukvaruingenjör med en passion för elegant, skalbar kod och minimalistisk, intuitiv UX.",
-    "section2": "På min fritid älskar jag att klättra, spela schack, utforska med motorcykel och utöva Muay Thai.",
+    "role": "Senior mjukvaruutvecklare",
+    "section1": "Jag är en erfaren senior mjukvaruutvecklare som brinner för elegant, skalbar kod och minimalistisk, intuitiv UX.",
+    "section2": "På fritiden gillar jag att klättra, spela schack, utforska på motorcykel och träna muay thai.",
     "location": "För närvarande baserad i Chiang Mai, Thailand",
-    "cta": "Kontakta oss",
-    "outsideCode": "Hobbyer",
+    "cta": "Kontakta mig",
+    "outsideCode": "Intressen",
     "buildWith": "Verktyg",
     "interests": {
       "climbing": {
-        "title": "Klättrande",
-        "description": "Att bryta ner komplexa problem, experimentera med olika tillvägagångssätt och lära sig av varje försök."
+        "title": "Klättring",
+        "description": "Bryta ned komplexa problem, prova olika tillvägagångssätt och lära av varje försök."
       },
       "chess": {
         "title": "Schack",
-        "description": "Strategisk planering, problemlösning inom ramarna för begränsningar och anpassning när omständigheterna förändras."
+        "description": "Strategisk planering, problemlösning inom givna ramar och anpassning till förändrade omständigheter."
       },
       "dirtbike": {
-        "title": "Dirtbike",
-        "description": "Oändlig nyfikenhet, att utforska okända platser och friheten att upptäcka vad som finns runt nästa hörn."
+        "title": "Terrängmotorcykel",
+        "description": "Outtömlig nyfikenhet, att utforska okända platser och friheten att upptäcka vad som finns runt nästa kurva."
       },
       "muayThai": {
-        "title": "Muay Thai",
-        "description": "Mental klarhet, att hålla fokus under press och disciplinen att fortsätta förbättras."
+        "title": "Muay thai",
+        "description": "Mental skärpa, fokus under press och disciplinen att fortsätta utvecklas."
       }
     },
-    "quote": "Jag tror på att skriva kod som är ren, skalbar och byggd för att hålla. Jag bryr mig om genomtänkta användarupplevelser och produkter som gör en verklig skillnad.",
+    "quote": "Jag tror på ren, skalbar kod som håller över tid. Jag värdesätter genomtänkta användarupplevelser och produkter som gör verklig skillnad.",
     "process": {
       "eyebrow": "Process",
       "title": "Från problem till produktion",
-      "description": "En samarbetsinriktad, iterativ metod som håller mål, tekniska beslut och krav tydliga från upptäckt till lansering.",
-      "generativeTitle": "AI-assisterad mjukvaruutveckling, med erfaren mänsklig övervakning",
-      "generativeDescription": "Jag använder AI för att accelerera forskning, planering, granskning, testning och dokumentation, samtidigt som jag verifierar varje utdata mot kodbasen och verkligt systembeteende.",
+      "description": "Ett samarbetsinriktat, iterativt arbetssätt som håller mål, tekniska beslut och krav tydliga från utforskning till lansering.",
+      "generativeTitle": "AI-assisterad mjukvaruutveckling med erfaren mänsklig granskning",
+      "generativeDescription": "Jag använder AI för att påskynda research, planering, granskning, testning och dokumentation, samtidigt som jag verifierar varje resultat mot kodbasen och systemets faktiska beteende.",
       "steps": {
         "align": {
-          "title": "Justera",
-          "description": "Förtydliga problemet, begränsningar, beroenden och definitionen av framgång."
+          "title": "Samordna",
+          "description": "Klargör problemet, begränsningar, beroenden och framgångskriterier."
         },
         "map": {
-          "title": "Karta",
-          "description": "Spåra relevant användargränssnitt, tjänster, dataflöden och operativa risker."
+          "title": "Kartlägg",
+          "description": "Kartlägg relevanta gränssnitt, tjänster, dataflöden och driftsrisker."
         },
         "shape": {
-          "title": "Form",
-          "description": "Jämför tillvägagångssätt, skapa prototyper för osäkra idéer och dela upp arbetet i fokuserade steg."
+          "title": "Utforma",
+          "description": "Jämför tillvägagångssätt, skapa prototyper av osäkra idéer och dela upp arbetet i fokuserade steg."
         },
         "build": {
-          "title": "Bygga",
-          "description": "Implementera funktioner över hela stacken med hjälp av tydliga, återanvändbara DRY men skalbara mönster."
+          "title": "Bygg",
+          "description": "Implementera funktioner i hela stacken med tydliga, återanvändbara, skalbara mönster enligt DRY-principen."
         },
         "verify": {
-          "title": "Kontrollera",
-          "description": "Testa kontinuerligt med enhets-, integrations-, end-to-end- och manuell validering."
+          "title": "Verifiera",
+          "description": "Testa kontinuerligt med enhets-, integrations- och end-to-end-tester samt manuell validering."
         },
         "improve": {
           "title": "Förbättra",
-          "description": "Verifiera utgåvor, granska produktionsbeteende och förfina baserat på data och feedback."
+          "description": "Verifiera releaser, granska produktionsbeteende och förbättra baserat på data och återkoppling."
         }
       }
     }
   },
   "skills": {
-    "eyebrow": "Färdigheter",
-    "previous": "Tidigare färdighetstyp",
-    "next": "Nästa färdighetstyp",
-    "projectsLink": "Visa projekt",
+    "eyebrow": "Kompetenser",
+    "previous": "Föregående kompetenskategori",
+    "next": "Nästa kompetenskategori",
+    "projectsLink": "Se projekt",
     "projectsMenu": "Projekt",
     "names": {
       "42": "Codex",
@@ -243,66 +243,66 @@
       "41": "Claude"
     },
     "groups": {
-      "Languages": "Språk",
+      "Languages": "Programmeringsspråk",
       "BackendData": "Backend och data",
-      "Frontend": "Gränssnitt",
+      "Frontend": "Frontend",
       "CloudTools": "Moln och verktyg",
       "Frameworks": "Ramverk",
-      "DevTools": "Utvecklarverktyg",
-      "IT": "DET",
+      "DevTools": "Utvecklingsverktyg",
+      "IT": "IT",
       "Design": "Design",
       "AiAssistedDesign": "AI-assisterad design"
     },
     "views": {
       "development": {
         "title": "Utveckling",
-        "description": "Tekniker och verktyg jag använder för att bygga, leverera och skala upp tillförlitliga produkter."
+        "description": "Tekniker och verktyg jag använder för att bygga, leverera och skala tillförlitliga produkter."
       },
       "infrastructure": {
         "title": "Infrastruktur",
-        "description": "Utvecklingsverktyg, molnplattformar, leveranssystem och operativa metoder jag använder för att köra pålitlig programvara."
+        "description": "Utvecklingsverktyg, molnplattformar, leveranssystem och driftmetoder jag använder för att köra tillförlitlig mjukvara."
       },
       "frameworks": {
         "title": "Ramverk",
         "description": "Applikationsramverk jag använder för att omvandla produktidéer till underhållbara gränssnitt och tjänster."
       },
       "devTools": {
-        "title": "Utvecklarverktyg",
-        "description": "Verktyg jag använder för att utveckla, testa, dokumentera och leverera pålitlig programvara."
+        "title": "Utvecklingsverktyg",
+        "description": "Verktyg jag använder för att utveckla, testa, dokumentera och leverera tillförlitlig mjukvara."
       },
       "it": {
-        "title": "DET",
-        "description": "Molntjänster, distributionsplattformar och systemadministrationsverktyg som jag använder."
+        "title": "IT",
+        "description": "Molntjänster, driftsättningsplattformar och systemadministrationsverktyg jag använder."
       },
       "design": {
         "title": "Design",
-        "description": "Verktyg jag använder för gränssnittsdesign, prototyper och resurser."
+        "description": "Verktyg jag använder för gränssnittsdesign, prototyper och grafiska resurser."
       }
     }
   },
   "projects": {
     "eyebrow": "Projekt",
-    "title": "Saker jag har byggt",
-    "introduction": "Utvalda projekt som omfattar frontend-utveckling, backend-tjänster, databehandling och infrastruktur.",
+    "title": "Det jag har byggt",
+    "introduction": "Utvalda projekt inom frontendutveckling, backendtjänster, databehandling och infrastruktur.",
     "search": "Sök projekt",
-    "github": "Github",
+    "github": "GitHub",
     "jobs": {
-      "label": "Filtrera efter jobb",
-      "all": "Alla jobb",
+      "label": "Filtrera efter arbetsgivare",
+      "all": "Alla arbetsgivare",
       "mobian": "Mobian",
       "faro": "Faro Health",
-      "independent": "Oberoende entreprenör",
+      "independent": "Fristående konsult",
       "various": "Various Inc.",
       "launchBrigade": "Launch Brigade"
     },
     "skills": {
       "technology": "Teknik",
-      "label": "Filtrera efter färdighet",
-      "all": "Alla färdigheter",
+      "label": "Filtrera efter kompetens",
+      "all": "Alla kompetenser",
       "clear": "Rensa",
-      "selected": "{{count}} valda färdigheter"
+      "selected": "{{count}} valda kompetenser"
     },
-    "technologies": "{{name}} teknologier",
+    "technologies": "Tekniker för {{name}}",
     "viewProject": "Visa {{name}}",
     "detail": {
       "decisionFields": {
@@ -318,13 +318,13 @@
     "categories": {
       "label": "Projektkategorier",
       "all": "Alla",
-      "web": "Web",
+      "web": "Webb",
       "mobile": "Mobil",
       "backend": "Backend",
       "data": "Data"
     },
     "cta": {
-      "title": "Har du en idé i åtanke?",
+      "title": "Har du en idé?",
       "description": "Jag är alltid öppen för intressanta projekt och samarbeten.",
       "label": "Låt oss bygga något"
     }
@@ -348,174 +348,440 @@
   },
   "nav": {
     "home": "Hem",
-    "skills": "Färdigheter",
+    "skills": "Kompetenser",
     "projects": "Projekt",
     "microapps": "Mikroappar",
     "about": "Om",
-    "openMenu": "Öppna menyn",
-    "closeMenu": "Stäng menyn"
+    "openMenu": "Öppna meny",
+    "closeMenu": "Stäng meny"
   },
   "data": {
     "projects": {
       "name": {
         "1": "Faro Study Designer",
-        "2": "Various Inc Viewer",
-        "3": "San Anselmo City Plan Website",
-        "4": "Launch Brigade Website",
-        "5": "Faro Data Analytics Dashboard POC",
-        "6": "Faro B2C SSO Implementation",
-        "7": "LotLinx Website",
+        "2": "Various Inc. videospelare",
+        "3": "Webbplats för San Anselmos stadsplan",
+        "4": "Launch Brigades webbplats",
+        "5": "Konceptbevis för Faros dataanalysdashboard",
+        "6": "Faro B2C SSO-implementation",
+        "7": "LotLinx webbplats",
         "8": "Metafold 3D MVP",
-        "9": "Persona & Channel Intelligence",
-        "10": "Context Ingestion & Brand-Safety Tooling",
-        "11": "Advertising Operations & Reporting Integrations",
-        "12": "Platform Engineering, Infrastructure and Releases",
-        "13": "UI Components & Design System"
+        "9": "Persona- och kanalinsikter",
+        "10": "Kontextdatainläsning och verktyg för varumärkessäkerhet",
+        "11": "Integrationer för annonsverksamhet och rapportering",
+        "12": "Plattformsutveckling, infrastruktur och releaser",
+        "13": "UI-komponenter och designsystem"
       },
       "stories": {
         "1": {
           "kicker": "Produktutveckling för kliniska studier",
-          "summary": "Funktioner för kliniska studiers design, backend-integrationer, automatiserad testning och distributionspipelines.",
+          "summary": "Fullstackutveckling av en plattform för utformning av kliniska studier baserad på reaktiva gränssnitt, CQRS och event sourcing.",
           "sections": {
-            "overview": {
-              "title": "Klinisk studiedesignplattform",
-              "content": "Jag bidrog till Faro Study Designer, en hälsovårdsprodukt som används för att planera, dokumentera och utvärdera kliniska protokoll. Jag utvecklade funktioner för kliniska studier med React och TypeScript, integrerade backend-tjänster och bidrog med automatiserade tester och distributionspipelines."
+            "outcome": {
+              "content": "Arbetet utökade funktionaliteten för kliniska studier, den automatiserade testtäckningen och stödet för fortsatt utveckling."
             },
-            "contributions": {
-              "title": "Bidrag och resultat",
+            "overview": {
+              "title": "Plattform för utformning av kliniska studier",
+              "content": "Faro Study Designer stödjer planering, dokumentation och utvärdering av protokoll för kliniska studier. Utvecklingen innebar att omvandla produktkrav till funktionalitet som omfattade webbläsare, applikationstjänster och den underliggande datamodellen för kliniska studier. Jag arbetade med React, TypeScript, Node.js och PostgreSQL, utvecklade nya funktioner och underhöll befintliga inom en etablerad event sourcing-arkitektur. Arbetet kombinerade interaktiv produktutveckling, tjänsteintegration, datamodellering och automatiserad testning."
+            },
+            "interfaces": {
+              "title": "Interaktiva och reaktiva gränssnitt",
+              "content": "Utvecklade dra-och-släpp-interaktioner, komplexa formulär och interaktiva visualiseringsmoduler för studieutformning. Gränssnitten behövde återspegla ändringar i applikationsdata och reagera på direkt användarinteraktion. Använde reaktiv programmering för att hantera asynkrona uppdateringar och hålla visat tillstånd förenligt med applikationsdata. Utvecklade nya funktioner och åtgärdade fel i befintliga gränssnitt."
+            },
+            "domain": {
+              "title": "Funktionsutveckling med CQRS och event sourcing",
+              "content": "Implementerade funktioner som vertikala snitt genom en befintlig arkitektur för Command Query Responsibility Segregation (CQRS) och event sourcing. En enskild funktion kunde omfatta ändringar i domänmodeller, kommandon och kommandohanterare för att ändra tillstånd, frågor och frågehanterare för att hämta data samt React-gränssnitten som använde tjänsterna. Bidrog till att integrera applikationslagren i stället för att behandla frontend- och backendändringar som separata funktioner."
+            },
+            "systemDiagram": {
+              "title": "CQRS och event sourcing",
+              "description": "Konceptuell illustration av separata skriv- och läsoperationer i en event sourcing-applikation.",
               "nodes": {
-                "features": {
-                  "label": "Produktegenskaper",
-                  "detail": "Byggde frontend- och backend-funktionssegment för arbetsflöden för studiedesign"
+                "frontend": {
+                  "label": "Frontend",
+                  "detail": "Användargränssnitt"
                 },
-                "integrations": {
-                  "label": "Tjänsteintegration",
-                  "detail": "Integrerade UI-moduler med tjänstegränser i REST- och CQRS-stil"
+                "commands": {
+                  "label": "Kommandon",
+                  "detail": "Skicka ändringar"
                 },
-                "testing": {
-                  "label": "Pålitlighet",
-                  "detail": "Förbättrad tillförlitlighet med enhets- och integrationstester"
+                "queries": {
+                  "label": "Frågor",
+                  "detail": "Läs aktuellt tillstånd"
                 },
-                "delivery": {
-                  "label": "Leverans",
-                  "detail": "Använde GitHub Actions för att stödja automatiserad testning, byggnationer och distributioner"
+                "eventStore": {
+                  "label": "Händelselager",
+                  "detail": "Registrerade ändringar"
+                },
+                "projections": {
+                  "label": "Projektioner",
+                  "detail": "Läsmodeller"
+                }
+              },
+              "groups": {
+                "api": {
+                  "label": "Applikationstjänst"
+                },
+                "persistence": {
+                  "label": "Persistens"
                 }
               }
             },
-            "outcome": {
-              "content": "Arbetet utökade funktionaliteten i kliniska studier, automatiserad testtäckning och stöd för kontinuerlig utveckling."
+            "persistence": {
+              "title": "Datamodellering, versionshantering och revision",
+              "content": "Utformade och ändrade PostgreSQL-datamodeller, skrev databasfrågor och utvecklade migreringar allt eftersom applikationen utvecklades. Kliniska studieprotokoll ändras under utformningen, så det är viktigt att bevara revisionshistoriken. Bidrog till befintliga funktioner för versionshantering och revision genom applikationens mekanismer för registrering av ändringar i studiedata."
+            },
+            "contributions": {
+              "title": "Testning och leverans",
+              "nodes": {
+                "testing": {
+                  "label": "Enhets- och integrationstester",
+                  "detail": "Utvecklade automatiserade tester tillsammans med frontend- och backendändringar, som täckte enskilda delar av applikationslogiken och samspel mellan komponenter."
+                },
+                "e2e": {
+                  "label": "End-to-end-testning av frontend",
+                  "detail": "Bidrog till Cypress-tester för webbläsarbaserade arbetsflöden och kompletterade tester på lägre nivå med täckning från användargränssnittet."
+                },
+                "delivery": {
+                  "label": "CI/CD-migrering",
+                  "detail": "Migrerade befintliga Jenkins-skript till GitHub Actions och implementerade och ändrade arbetsflöden för automatiserad testning, byggen och driftsättningar."
+                }
+              }
+            },
+            "engineering": {
+              "title": "Arbete över applikationsgränser",
+              "content": "Funktionsutvecklingen krävde samordning av ändringar i UI, applikationstjänster och databas i stället för oberoende implementation av varje lager. Bidrog över dessa gränser med produktens befintliga arkitekturkonventioner och utökade funktionerna för utformning av kliniska studier. Automatiserade tester och leveransflöden var en del av utvecklingsarbetet, tillsammans med själva applikationskoden."
             }
           }
         },
         "2": {
-          "kicker": "Modernisera en realtidsprodukt",
-          "summary": "Frontend-modernisering för arbetsflöden för live discovery, video, chatt och interaktiva sessioner.",
+          "kicker": "Modernisering av en realtidsapplikation",
+          "summary": "Ledde frontendmigreringen av en högtrafikerad plattform för livevideo och chatt samtidigt som realtidsfunktionerna fortsatte att utvecklas.",
           "sections": {
             "overview": {
-              "title": "Cams produktmodernisering i realtid",
-              "content": "Jag ledde moderniseringsarbetet för frontend för Cams, en mogen plattform med hög trafik med live discovery, video, chatt, publika rum och privata interaktiva sessioner. Arbetet krävde att aktivt produktbeteende bevarades samtidigt som äldre JavaScript och Perl-baserade applikationsfunktioner migrerades till React, TypeScript och Next.js, integrerat med WebSocket och Python tjänster."
+              "title": "Modernisering av en etablerad strömningsplattform",
+              "content": "Cams är en etablerad konsumentplattform som kombinerar upptäckt av livesändningar, videouppspelning, chatt, offentliga rum och privata interaktiva sessioner. Jag ledde frontendteamet som ersatte äldre JavaScript-gränssnitt med Perl-tjänster i backend med en modern React- och TypeScript-applikation. Migreringen genomfördes medan produkten var i bruk, så de nya gränssnitten behövde bevara befintligt produktbeteende och fungera med befintliga backendtjänster under övergången."
             },
-            "contributions": {
-              "title": "Bidrag och resultat",
-              "nodes": {
-                "leadership": {
-                  "label": "Teamledarskap",
-                  "detail": "Koordinerade ett internationellt frontend-team med fokus på produkt-, design- och teknikprioriteringar"
-                },
-                "discovery": {
-                  "label": "Produktarbetsflöden",
-                  "detail": "Förbättrade gränssnitt för identifiering, närvaro, chatt och sessionsstatus"
-                },
-                "realtime": {
-                  "label": "Beteende i realtid",
-                  "detail": "Stödde UI-uppdateringar i realtid utan att störa aktiva videoströmmar och chattsessioner"
-                },
-                "modernization": {
-                  "label": "Modernisering",
-                  "detail": "Migrerade äldre gränssnitt och funktioner till React och TypeScript"
+            "frontend": {
+              "title": "Frontendarkitektur och migreringsstrategi",
+              "content": "Etablerade frontendarkitekturen med React, TypeScript och Next.js, inklusive organisering av komponenter, delade bibliotek och applikationstillstånd. Applikationen migrerades stegvis, sida för sida, i stället för att ersättas i en enda release. Utvecklade modulära adaptrar för kompatibilitet med äldre tjänster, så att moderniserade sidor kunde införas medan andra delar fortsatte använda den tidigare implementationen. Samordnade frontendändringar med backendteamet under migreringen."
+            },
+            "technicalDecisions": {
+              "title": "Tekniska beslut",
+              "items": {
+                "incrementalMigration": {
+                  "title": "Stegvis frontendmigrering",
+                  "constraint": "Modernisera en etablerad applikation samtidigt som funktionaliteten i den befintliga produkten bevaras.",
+                  "approach": "Migrera sidor individuellt till React, TypeScript och Next.js med modulära adaptrar för kompatibilitet med befintliga tjänster.",
+                  "tradeoffs": "Äldre och moderna frontendimplementationer behövde samexistera under övergången, vilket krävde kompatibilitetsarbete och samordning mellan team.",
+                  "outcome": "Slutförde migreringen genom stegvisa produktionsreleaser."
                 }
               }
             },
+            "video": {
+              "title": "Livevideo och interaktiva sessioner",
+              "content": "Utvecklade frontendgränssnitt för videouppspelning och sessioner med standardtekniker för strömning och realtidskommunikation. Uppspelningen ingick i bredare interaktiva flöden för livechatt, rumsaktivitet, sessionshantering och aviseringar. Implementerade gränssnitt som återspeglade asynkrona uppdateringar under aktiva sessioner."
+            },
+            "state": {
+              "title": "Applikationstillstånd och reaktiva uppdateringar",
+              "content": "Använde MobX för tillståndshantering och RxJS för reaktiva dataflöden. En strömningsprodukt får uppdateringar oberoende av användarens åtgärder, inklusive chattmeddelanden, aviseringar och ändringar av sessionstillstånd. Arbetade med frontendbeteendet som sammanförde dessa händelser med användarinteraktioner, med särskilt fokus på renderingsprestanda, samtidiga händelser, återställning av anslutningar och webbläsarkompatibilitet."
+            },
+            "systemDiagram": {
+              "title": "Koncept för realtidsapplikationer",
+              "description": "Konceptuell illustration av video och interaktiv kommunikation.",
+              "nodes": {
+                "streaming": {
+                  "label": "Medieströmning",
+                  "detail": "Livevideo"
+                },
+                "events": {
+                  "label": "Realtidskommunikation",
+                  "detail": "Interaktiva uppdateringar"
+                },
+                "interface": {
+                  "label": "Användargränssnitt",
+                  "detail": "Video och chatt"
+                }
+              }
+            },
+            "contributions": {
+              "title": "Viktiga tekniska ansvarsområden",
+              "nodes": {
+                "legacy": {
+                  "label": "Kompatibilitet med äldre system",
+                  "detail": "Implementerade adaptrar för befintliga applikationstjänster så att den nya frontenden kunde införas stegvis."
+                },
+                "video": {
+                  "label": "Strömningsgränssnitt",
+                  "detail": "Utvecklade videouppspelning och interaktiva sessionsfunktioner i React-applikationen och integrerade dem med befintlig strömningsbackend."
+                },
+                "sessions": {
+                  "label": "Realtidsinteraktioner",
+                  "detail": "Utvecklade chatt- och sessionsgränssnitt som reagerade på inkommande WebSocket-händelser och direkt användarinmatning."
+                },
+                "performance": {
+                  "label": "Webbläsarbeteende",
+                  "detail": "Arbetade med effektiv rendering, hantering av samtidiga händelser, återställning efter anslutningsavbrott och enhetligt beteende i olika webbläsare."
+                }
+              }
+            },
+            "leadership": {
+              "title": "Tekniskt ledarskap för ett distribuerat team",
+              "content": "Ledde ett distribuerat frontendteam med cirka tio utvecklare. Etablerade tekniska konventioner, fördelade ansvar för sidor, delegerade implementation och granskade kod. Samordnade med designers och backendutvecklare för att omvandla krav till ändringar som passade både befintlig produkt och ny frontendarkitektur. Vägledde utvecklare och ansvarade för teknisk planering för att föra migreringen framåt samtidigt som aktiva produktfunktioner utvecklades och underhölls."
+            },
             "outcome": {
-              "content": "Moderniseringen uppdaterade frontend-arkitekturen för live discovery, video, chatt och privata sessioner samtidigt som befintlig funktionalitet bevarades."
+              "content": "Slutförde frontendmigreringen under uppdraget och lanserade den moderniserade applikationen stegvis i produktion med bibehållen kompatibilitet med befintlig produkt."
             }
           }
         },
         "3": {
-          "kicker": "Information och undersökningar för allmänheten",
-          "summary": "En webbplats för medborgare som hjälper invånare att förstå föreslagna planändringar och delta i processen.",
+          "kicker": "Offentlig information och medborgardeltagande",
+          "summary": "Anpassad WordPress-utveckling och tekniskt ledarskap för uppdateringen av San Anselmos översiktsplan, inklusive invånarenkäter och två års produktionsunderhåll.",
           "sections": {
             "overview": {
-              "title": "San Anselmo webbplats för stadsplanering",
-              "content": "En WordPress-webbplats för 2025 års San Anselmo översiktsplanuppdatering som ger invånarna information om föreslagna förändringar av stadens infrastruktur, zonindelning och offentliga platser. Den inkluderar projektuppdateringar, hållbarhetsinitiativ, transportförbättringar och offentliga undersökningar för feedback från allmänheten."
+              "title": "En webbplats för uppdateringen av översiktsplanen",
+              "content": "Webbplatsen för San Anselmos översiktsplan informerade invånarna om föreslagna förändringar i lokal infrastruktur, markanvändning, transporter och offentliga miljöer. Den samlade planeringsinformation, projektuppdateringar och hållbarhetsinitiativ med möjligheter till återkoppling. Ledde utvecklingen av webbplatsen och den responsiva presentationen och omsatte designen till en offentlig WordPress-applikation."
+            },
+            "theme": {
+              "title": "Anpassat WordPress-tema och designsystem",
+              "content": "Utvecklade ett anpassat WordPress-tema med återanvändbara sidmallar och ett gemensamt designsystem. Utgick från Figma-design som tillhandahölls av en designer och implementerade responsiva layouter för olika typer av planeringsinformation. Mallarna gav en enhetlig struktur för projektinnehåll på olika sidor och skärmstorlekar."
+            },
+            "contributions": {
+              "title": "Publika funktioner",
+              "nodes": {
+                "surveys": {
+                  "label": "Medborgardeltagande",
+                  "detail": "Implementerade offentliga enkäter och återkopplingsfunktioner som gav invånarna möjlighet att svara på planeringsinformationen på webbplatsen."
+                },
+                "responsive": {
+                  "label": "Designimplementation",
+                  "detail": "Omsatte tillhandahållen design till responsiva WordPress-layouter med gemensamt designsystem och sidmallar för konsekvens."
+                }
+              }
+            },
+            "leadership": {
+              "title": "Teamledarskap och projektansvar",
+              "content": "Rekryterade och ledde ett utvecklingsteam som implementerade webbplatsen. Samordnade arbetet kring designen, det anpassade temat och funktioner för medborgardeltagande. Hanterade driftsättningen och underhöll webbplatsen i produktion i två år efter lanseringen."
             }
           }
         },
         "4": {
-          "kicker": "Utveckling av byråns webbplats",
-          "summary": "En lättskött marknadsföringssajt för en San Francisco Bay Area design- och utvecklingsbyrå.",
+          "kicker": "Utveckling av byråwebbplats",
+          "summary": "Helhetsutveckling av en anpassad WordPress-webbplats med responsiva layouter, animerad SVG och byggverktyg för frontend.",
           "sections": {
             "overview": {
-              "title": "Launch Brigade webbplats",
-              "content": "Launch Brigade är en webbdesign- och utvecklingsbyrå baserad i San Francisco Bay Area. Jag bidrog till utvecklingen av byråns responsiva webbplats, inklusive sidlayout, innehållspresentation och frontend-implementering."
+              "title": "Webbplats för en design- och utvecklingsbyrå",
+              "content": "Launch Brigade är en webbdesign- och utvecklingsbyrå i San Francisco Bay Area. Ansvarade för utvecklingen av byråns webbplats och samarbetade direkt med designers för att omsätta designen till responsiva webbsidor. Projektet kombinerade ett anpassat WordPress-tema för innehållspresentation med egna interaktiva funktioner som ingick i webbplatsens visuella identitet."
+            },
+            "theme": {
+              "title": "Tema och återanvändbara designmönster",
+              "content": "Utvecklade återanvändbara WordPress-sidmallar och ett gemensamt designsystem för webbplatsens layouter och stilar. Implementerade den responsiva frontenden med mallarna som grund och anpassade presentationen till olika skärmstorlekar med bibehållen design mellan sidorna."
+            },
+            "contributions": {
+              "title": "Frontendimplementation",
+              "nodes": {
+                "animations": {
+                  "label": "Animation och SVG",
+                  "detail": "Utvecklade anpassade animationer, inklusive animerad SVG-grafik, och implementerade interaktiva funktioner i samarbete med designers."
+                },
+                "tooling": {
+                  "label": "Byggverktyg",
+                  "detail": "Etablerade byggverktyg för frontend med Webpack och implementerade stilarkitekturen i SCSS. Ansvarade för verktygen tillsammans med temat och frontendimplementationen."
+                }
+              }
+            },
+            "ownership": {
+              "title": "Från utveckling till produktion",
+              "content": "Ansvarade för hela utvecklingsprojektet, från implementation av tillhandahållen design och etablering av byggverktyg till driftsättning av WordPress-webbplatsen. Fortsatte med produktionsunderhåll efter driftsättningen."
             }
           }
         },
         "5": {
-          "kicker": "Utforska kliniska studiers analyser",
-          "summary": "En Pandas-baserad analysprototyp för att fråga efter och visualisera data från kliniska studier.",
+          "kicker": "Konfigurerbar analys av kliniska studier",
+          "summary": "Ett konceptbevis för analys av kostnader, patientbelastning och blodprovsvolymer i kliniska studier genom konfigurerbara rapporter.",
           "sections": {
             "overview": {
-              "title": "Bevis på koncept för dataanalysinstrumentpanel",
-              "content": "Data Analytics Dashboard var ett Pandas-baserat proof of concept som använde Study Designer-data lagrade i ett stjärnschema för att skapa en analysmikrotjänst och ett frontend. Det gjorde det möjligt för användare att filtrera och analysera Study Designer-data via ett frontend anslutet till analystjänsten."
+              "title": "Analys av kliniska studier",
+              "content": "Utformning av kliniska studier innebär bedömning av både vetenskapliga krav och praktiska konsekvenser av protokollet. Relevanta mätvärden inkluderar blodvolymen som tas från en patient under studien, uppskattad kostnad för studieprocedurer och belastningen på deltagarna. Utformade och utvecklade en fristående analysmikrotjänst för att undersöka hur befintliga Study Designer-data kunde stödja konfigurerbar analys av dessa mätvärden."
+            },
+            "modeling": {
+              "title": "Dimensionell datamodellering",
+              "content": "Samarbetade med en annan utvecklare om ett stjärnschema för kliniska studiedata. Den dimensionella modellen gjorde det möjligt att analysera mätvärden utifrån olika aspekter av en studie utan en separat fördefinierad rapport för varje datakombination. Utvecklade analyskonceptbeviset kring modellen."
+            },
+            "reporting": {
+              "title": "Konfigurerbara rapporter och datahierarkier",
+              "content": "Rapporteringsgränssnittet lät användare välja mätvärden och dimensioner, använda filter, ändra grupperingskriterier och justera datahierarkin. Analystjänsten behövde dynamiskt stödja kombinationerna så att användare kunde ändra analysens omfattning och struktur utan att en ny rapport behövde implementeras för varje konfiguration."
+            },
+            "systemDiagram": {
+              "title": "Dataflöde för analys",
+              "nodes": {
+                "interface": {
+                  "label": "Rapporteringsgränssnitt",
+                  "detail": "Konfigurera rapporter"
+                },
+                "analytics": {
+                  "label": "Analystjänst",
+                  "detail": "Behandla rapportförfrågningar"
+                },
+                "data": {
+                  "label": "Källdata",
+                  "detail": "Dimensionell modell"
+                }
+              }
+            },
+            "contributions": {
+              "title": "Implementation av analystjänsten",
+              "nodes": {
+                "service": {
+                  "label": "Flask-mikrotjänst",
+                  "detail": "Byggde den fristående Python-tjänsten från grunden och implementerade analysfunktionerna som rapporteringsgränssnittet använde."
+                },
+                "processing": {
+                  "label": "Databehandling med Pandas",
+                  "detail": "Implementerade sammanfogning av datamängder, statistisk analys, filtrering och aggregering och omvandlade studiedata till resultat lämpade för frontendvisualiseringar."
+                },
+                "configuration": {
+                  "label": "Dynamisk analys",
+                  "detail": "Implementerade stöd för användardefinierade mätvärden, dimensioner, filter, grupperingar och hierarkier i analystjänsten."
+                }
+              }
+            },
+            "evaluation": {
+              "title": "Teknisk utvärdering",
+              "content": "Konceptbeviset utvärderade också om en skräddarsydd analysimplementation passade produktens långsiktiga krav. Bedömde beräknings- och minnesbehovet för konfigurerbara analyser i avsedd dataskala och vägde flexibiliteten mot kraven från större datamängder."
+            },
+            "technicalDecisions": {
+              "title": "Tekniska beslut",
+              "items": {
+                "customAnalytics": {
+                  "title": "Utvärdering av en skräddarsydd analysimplementation",
+                  "constraint": "Stödja konfigurerbar analys av kliniska studier och bedöma om en skräddarsydd implementation kunde hantera avsedd dataskala.",
+                  "approach": "Bygga ett fristående konceptbevis med Flask och Pandas baserat på en dimensionell datamodell och utvärdera analysförmåga och resursbehov.",
+                  "tradeoffs": "En skräddarsydd lösning erbjöd flexibel rapportkonfiguration men krävde utvärdering av utvecklingsinsats, underhållbarhet och skalbarhet.",
+                  "outcome": "Demonstrerade prototypen internt och använde skalbarhetsutvärderingen som beslutsunderlag för att inte gå vidare med en helt skräddarsydd analyslösning."
+                }
+              }
+            },
+            "outcome": {
+              "content": "Demonstrerade den fungerande prototypen internt. Skalbarhetsutvärderingen bidrog till beslutet att inte gå vidare med en helt skräddarsydd analyslösning."
             }
           }
         },
         "6": {
           "kicker": "Organisationsspecifik autentisering",
-          "summary": "Identitetsleverantörsagnostisk SSO för organisationer som använder sina egna autentiseringstjänster.",
+          "summary": "Single sign-on i produktion för Study Designer med Azure AD B2C och federering med externa identitetsleverantörer.",
           "sections": {
             "overview": {
-              "title": "Faro B2C SSO implementering",
-              "content": "En identitetsleverantörsagnostisk implementering av enkel inloggning för Study Designer. Den gjorde det möjligt för organisationer att autentisera användare via sina befintliga identitetsleverantörer med hjälp av SAML eller OAuth-baserade integrationer, med autentiserad åtkomst till applikationen API."
+              "title": "Identitetsfederering för Study Designer",
+              "content": "Implementerade single sign-on för organisationer som använde externa identitetsleverantörer. Arbetet omfattade konfiguration av identitetsfederering och integration av autentiserad åtkomst i applikationen."
+            },
+            "federation": {
+              "title": "OAuth- och SAML-integrationer",
+              "content": "Implementerade integrationer med standardprotokollen OAuth och SAML 2.0 för federerad autentisering av organisationers användare."
+            },
+            "policies": {
+              "title": "Anpassade Azure AD B2C-policyer",
+              "content": "Utvecklade och underhöll anpassade autentiseringspolicyer med standardverktyg för identitetskonfiguration och anpassade integrationen till olika organisatoriska autentiseringskrav."
+            },
+            "systemDiagram": {
+              "title": "Identitetsfederering",
+              "description": "Konceptuell illustration av federerad inloggning och applikationsåtkomst.",
+              "nodes": {
+                "external": {
+                  "label": "Externa identitetsleverantörer",
+                  "detail": "Federerad inloggning"
+                },
+                "organization": {
+                  "label": "Organisationsidentiteter",
+                  "detail": "Företagsinloggning"
+                },
+                "identity": {
+                  "label": "Identitetsfederering",
+                  "detail": "Enhetlig autentisering"
+                },
+                "application": {
+                  "label": "Applikation",
+                  "detail": "Autentiserad åtkomst"
+                }
+              }
+            },
+            "contributions": {
+              "title": "Applikationsintegration",
+              "nodes": {
+                "identity": {
+                  "label": "Konfiguration av identitetsleverantörer",
+                  "detail": "Konfigurerade integrationer med externa identitetsleverantörer med standardprotokoll för federering."
+                },
+                "provisioning": {
+                  "label": "Identitetsintegration",
+                  "detail": "Integrerade federerade identiteter med applikationsfunktionalitet."
+                },
+                "api": {
+                  "label": "Applikationsintegration",
+                  "detail": "Implementerade autentiserad åtkomst med standardiserade identitetsmekanismer."
+                }
+              }
+            },
+            "outcome": {
+              "content": "Driftsatte single sign-on-implementationen i produktion så att kundorganisationer kunde autentisera sig via sina befintliga identitetsleverantörer."
             }
           }
         },
         "7": {
-          "kicker": "Webbplats för plattform för fordonsinventering",
-          "summary": "En produktwebbplats som förklarar hur data och maskininlärning stöder återförsäljares lagerbeslut.",
+          "kicker": "Webbplats för en fordonslagerplattform",
+          "summary": "En produktwebbplats som förklarar hur data och maskininlärning stödjer bilhandlares lagerbeslut.",
           "sections": {
             "overview": {
               "title": "LotLinx webbplats",
-              "content": "LotLinx är en AI-driven plattform för lagerhantering inom fordonsindustrin som använder maskininlärning och dataanalys för att hjälpa återförsäljare att optimera lageromsättning och lönsamhet. Webbplatsen förklarar hur plattformen använder marknadsefterfrågan, prissättning och konsumentdata för att stödja lagerbeslut."
+              "content": "LotLinx är en AI-driven plattform för fordonslagerhantering som använder maskininlärning och dataanalys för att hjälpa bilhandlare optimera lageromsättning och lönsamhet. Webbplatsen förklarar hur plattformen använder efterfrågan, prissättning och konsumentdata som underlag för lagerbeslut."
             }
           }
         },
         "8": {
-          "kicker": "Komplex geometri i webbläsaren",
-          "summary": "Frontend-prototyparbete för en molnplattform fokuserad på invecklade additiv tillverkningsmodeller.",
+          "kicker": "Interaktiv 3D-modellering",
+          "summary": "Frontendarkitektur och webbläsarbaserad interaktion med komplexa gitterstrukturer för en investerarinriktad MVP inom additiv tillverkning.",
           "sections": {
             "overview": {
-              "title": "Metafold 3D MVP",
-              "content": "Metafold 3D är en molnplattform för att designa komplexa 3D-modeller optimerade för additiv tillverkning. Jag bidrog med frontend-prototyparbete för att visualisera och arbeta med invecklade geometrier som lätta gitterstrukturer."
+              "title": "En webbläsarbaserad 3D-modelleringsprototyp",
+              "content": "Metafold 3D är en molnbaserad produkt för att designa komplex geometri för additiv tillverkning, inklusive lätta gitterstrukturer. Utvecklade frontendarkitekturen för en investerarinriktad MVP där användare kunde visa och interagera med strukturerna direkt i webbläsaren. Prototypen kombinerade React- och TypeScript-gränssnitt med Three.js och WebGL för interaktiv 3D-visualisering."
+            },
+            "interaction": {
+              "title": "Interaktiv modellutforskning",
+              "content": "Frontenden behövde stödja både inspektion och ändring av modeller. Implementerade kamerakontroller, objektval och skalning samt gränssnitt för olika operationer på gitterstrukturer. Arbetet förenade interaktiva 3D-kontroller och det omgivande applikationsgränssnittet i prototypen."
+            },
+            "contributions": {
+              "title": "Frontendimplementation",
+              "nodes": {
+                "architecture": {
+                  "label": "Applikationsarkitektur",
+                  "detail": "Etablerade React- och TypeScript-strukturen för MVP:ns frontend."
+                },
+                "visualization": {
+                  "label": "3D-visualisering",
+                  "detail": "Integrerade Three.js och WebGL för att visa och interagera med komplexa gitterstrukturer i webbläsaren."
+                },
+                "controls": {
+                  "label": "Modellinteraktion",
+                  "detail": "Implementerade kontroller för kamerarörelse, val, skalning och andra modelloperationer."
+                }
+              }
             }
           }
         },
         "9": {
-          "kicker": "Göra målgruppsinformation sökbar",
-          "summary": "Sök- och rapporteringsfunktioner som höll frågor och filter konsekventa i hela användargränssnittet, backend-tjänster och CSV-exporter.",
+          "kicker": "Göra målgruppsinsikter sökbara",
+          "summary": "Sök- och rapporteringsfunktioner som höll frågor och filter enhetliga mellan UI, backendtjänster och CSV-exporter.",
           "sections": {
             "challenge": {
               "eyebrow": "Utmaningen",
-              "title": "Användare behövde snabba, konsekventa och likhetsbaserade sökningar över publik- och kanaldata.",
-              "content": "Annonsörer behövde söka i publik- och kanalregister, tillämpa filter, granska historisk data och exportera resultat. Sökbeteendet var tvunget att förbli konsekvent vad gäller filtrering, paginering, historisk rapportering och export."
+              "title": "Användare behövde snabba, enhetliga likhetsbaserade sökningar i målgrupps- och kanaldata.",
+              "content": "Annonsörer behövde söka målgrupps- och kanalposter, tillämpa filter, granska historiska data och exportera resultat. Sökbeteendet behövde vara konsekvent vid filtrering, paginering, historisk rapportering och export."
             },
             "architecture": {
-              "title": "Ett sökkontrakt över hela stacken",
+              "title": "Sök- och rapporteringsfunktioner",
               "nodes": {
                 "interface": {
                   "label": "Sökgränssnitt",
-                  "detail": "Autofullständig, oändlig scrollning, datumfilter"
+                  "detail": "Autokomplettering, oändlig scrollning, datumfilter"
                 },
                 "api": {
                   "label": "API-utveckling",
@@ -523,31 +789,53 @@
                 },
                 "search": {
                   "label": "Datahämtning",
-                  "detail": "Historiska data och indexerad upptäckt"
+                  "detail": "Historiska data och indexbaserad sökning"
                 },
                 "exports": {
-                  "label": "Rapporter och export",
-                  "detail": "Snabb läsning och filtermedveten CSV-utdata"
+                  "label": "Rapportering och export",
+                  "detail": "CSV-export som tar hänsyn till filter"
+                }
+              }
+            },
+            "systemDiagram": {
+              "title": "Koncept för sökning och rapportering",
+              "description": "Konceptuell illustration av sökning, utforskning och rapportering.",
+              "nodes": {
+                "records": {
+                  "label": "Data",
+                  "detail": "Normalisera, transformera och ladda data"
+                },
+                "search": {
+                  "label": "Sökning",
+                  "detail": "Sök bland liknande vektoriserade poster"
+                },
+                "interface": {
+                  "label": "Research",
+                  "detail": "Utforska liknande innehåll"
+                },
+                "exports": {
+                  "label": "Rapportering",
+                  "detail": "Exportera resultat till efterföljande användare"
                 }
               }
             },
             "progression": {
-              "title": "Teknisk progression",
+              "title": "Utvecklingsförlopp",
               "steps": {
                 "discover": {
-                  "label": "Upptäcka",
-                  "title": "Definiera arbetsflödet för publiken",
-                  "content": "Jag definierade krav för sökning, filtrering, paginering, historisk rapportering och export för annonsörsundersökningar."
+                  "label": "Utforska",
+                  "title": "Definiera arbetsflödet för målgrupper",
+                  "content": "Definierade krav på sökning, filtrering, paginering, historisk rapportering och export för annonsörers research."
                 },
                 "connect": {
-                  "label": "Ansluta",
-                  "title": "Sökgränssnitt",
-                  "content": "Integrerade sök- och rapporteringsfunktioner för konsekvent användarbeteende."
+                  "label": "Anslut",
+                  "title": "Integrera sökfunktioner",
+                  "content": "Utvecklade och integrerade sök- och rapporteringsfunktioner för att stödja konsekvent användarbeteende."
                 },
                 "interact": {
-                  "label": "Påverka varandra",
+                  "label": "Interagera",
                   "title": "Implementera interaktiv sökning",
-                  "content": "Jag byggde serversidesfunktioner för autofullständig ifyllning, oändlig rullning, datumfiltrering och kanalstatistik i React och Next.js."
+                  "content": "Byggde serverbaserad autokomplettering, oändlig scrollning, datumfiltrering och kanalstatistik i React och Next.js."
                 },
                 "export": {
                   "label": "Exportera",
@@ -555,9 +843,9 @@
                   "content": "Strömmande CSV-exporter använde de aktiva sök- och filterparametrarna från gränssnittet."
                 },
                 "validate": {
-                  "label": "Bekräfta",
-                  "title": "Testsökning, filtrering och export",
-                  "content": "Jag verifierade beteendet över gränssnittet, API-gränserna, sökinfrastrukturen och datatjänsterna så att varje sökväg gav konsekventa resultat."
+                  "label": "Validera",
+                  "title": "Testa sökning, filtrering och export",
+                  "content": "Verifierade beteendet i gränssnitt, API-gränser, sökinfrastruktur och datatjänster för att varje väg skulle ge konsekventa resultat."
                 }
               }
             },
@@ -567,98 +855,120 @@
           }
         },
         "10": {
-          "kicker": "Hålla stora volymer kontextuell data tillförlitliga",
-          "summary": "Ett inmatningssystem för URL-normalisering, metadataklassificering och återställning från bearbetningsfel.",
+          "kicker": "Säkerställa tillförlitlighet för stora mängder kontextdata",
+          "summary": "Ett datainläsningssystem för URL-normalisering, metadataklassificering och återställning efter bearbetningsfel.",
           "sections": {
             "challenge": {
-              "eyebrow": "Problemet med tillförlitlighet",
-              "title": "Inkonsekventa webbadresser gör det svårt att matcha och kombinera data",
-              "content": "Duplicerade URL:er och inkonsekventa metadata gjorde det svårt att matcha poster. Asynkron bearbetning krävde också tillförlitlig jobbspårning och återställning."
+              "eyebrow": "Tillförlitlighetsproblemet",
+              "title": "Inkonsekventa URL:er försvårar matchning och sammanslagning av data",
+              "content": "Dubbletter av URL:er och inkonsekventa metadata gjorde det svårt att matcha poster. Asynkron bearbetning krävde också tillförlitlig jobbspårning och återställning."
             },
             "pipeline": {
-              "title": "Kontextpipelinen",
+              "title": "Kontextpipeline",
               "steps": {
                 "ingest": {
-                  "label": "Inta",
-                  "title": "Inmata webbsides-, video- och kanaldata",
-                  "content": "Jag hjälpte till att utveckla verktyg för att mata in webbsides-, video- och kanaldata för asynkron bearbetning."
+                  "label": "Läs in",
+                  "title": "Läs in webbside-, video- och kanaldata",
+                  "content": "Bidrog till verktyg för inläsning av webbside-, video- och kanaldata för asynkron bearbetning."
                 },
                 "normalize": {
                   "label": "Normalisera",
-                  "title": "Normalisera webbadresser för konsekvent matchning",
-                  "content": "Standardiserade URL-format och alias så att poster som hänvisar till samma resurs kan matchas."
+                  "title": "Normalisera URL:er för konsekvent matchning",
+                  "content": "Standardiserade URL-format och alias så att poster som hänvisade till samma resurs kunde matchas."
                 },
                 "dedupe": {
-                  "label": "Deduplicera",
+                  "label": "Avlägsna dubbletter",
                   "title": "Identifiera dubbletter och minska upprepad bearbetning",
-                  "content": "Deduplicering och aliasavstämning minskade redundant bearbetning samtidigt som kopplingar mellan alternativa URL:er och deras kanoniska poster bibehölls."
+                  "content": "Implementerade deduplicering och datanormalisering för att förbättra posternas konsekvens."
                 },
                 "classify": {
                   "label": "Klassificera",
                   "title": "Klassificera normaliserat innehåll",
-                  "content": "Batchbearbetningen skickade normaliserade metadata till nedströms klassificeringstjänster."
+                  "content": "Bidrog till metadataklassificering som en del av databehandlingen."
                 },
                 "persist": {
-                  "label": "Envisas",
-                  "title": "Bevara metadata och bearbetningsstatus",
-                  "content": "Förbättrade datalagring och datakonsistens."
+                  "label": "Lagra",
+                  "title": "Lagra metadata och bearbetningstillstånd",
+                  "content": "Förbättrade metadatalagring och datakonsistens."
                 },
                 "recover": {
-                  "label": "Återvinna",
-                  "title": "Gör fel diagnostiserbara",
-                  "content": "Förbättrade bearbetningens tillförlitlighet och feldiagnostik."
+                  "label": "Återställ",
+                  "title": "Gör fel möjliga att diagnostisera",
+                  "content": "Förbättrade bearbetningens tillförlitlighet och driftdiagnostik."
                 }
               }
             },
             "architecture": {
-              "title": "Bearbetnings-, persistens- och återställningskomponenter",
+              "title": "Komponenter för bearbetning, persistens och återställning",
               "nodes": {
                 "urls": {
                   "label": "URL-normalisering",
-                  "detail": "Normalisering, alias, parsning, reservfunktioner"
+                  "detail": "Normalisering och postmatchning"
                 },
                 "services": {
-                  "label": "Databearbetning",
+                  "label": "Databehandling",
                   "detail": "Batchbearbetning och metadatapersistens"
                 },
                 "serverless": {
-                  "label": "Databearbetning",
-                  "detail": "Asynkron bearbetning"
+                  "label": "Molnbearbetning",
+                  "detail": "Asynkrona arbetsbelastningar"
                 },
                 "diagnostics": {
-                  "label": "Driftövervakning",
+                  "label": "Observerbarhet",
                   "detail": "Loggning, övervakning och felutredning"
                 }
               }
             },
+            "systemDiagram": {
+              "title": "Databehandlingspipeline",
+              "description": "Konceptuell översikt över datahämtning, bearbetning, lagring och åtkomst.",
+              "nodes": {
+                "retrieval": {
+                  "label": "Datahämtning",
+                  "detail": "Hämta källposter"
+                },
+                "etl": {
+                  "label": "ETL",
+                  "detail": "Transformera och normalisera data"
+                },
+                "persist": {
+                  "label": "Persistens",
+                  "detail": "Lagra bearbetade poster"
+                },
+                "api": {
+                  "label": "API",
+                  "detail": "Ge dataåtkomst"
+                }
+              }
+            },
             "outcome": {
-              "content": "Verktygen stödde identifiering och hantering av dubbletter av poster, återanvändning av bearbetade metadata och återställning från misslyckade inmatningsjobb."
+              "content": "Verktygen stödde identifiering och hantering av dubblettposter, återanvändning av bearbetade metadata och återställning efter misslyckade inläsningsjobb."
             }
           }
         },
         "11": {
-          "kicker": "Koppla samman fragmenterad annonsdata",
-          "summary": "Annonsörssökning, entitetsmatchning, rapporteringsmappning och export från externa annonsplattformar.",
+          "kicker": "Koppla samman fragmenterade annonsdata",
+          "summary": "Annonsörssökning, entitetsmatchning, rapporteringsmappningar och exporter mellan externa annonsplattformar.",
           "sections": {
             "challenge": {
               "eyebrow": "Integrationsgapet",
-              "title": "Olika plattformar beskrev samma verksamhet på olika sätt",
-              "content": "Externa annonsplattformar använder olika identifierare, rapportstrukturer och namnkonventioner. Användare behöver konsekventa sökningar och rapporter."
+              "title": "Olika plattformar beskrev samma företag på olika sätt",
+              "content": "Externa annonsplattformar använder olika identifierare, rapporteringsstrukturer och namnkonventioner. Användare behövde ett enhetligt sätt att hitta annonsörer, skilja dubblettposter åt, kartlägga placeringar och hämta rapporteringsdata."
             },
             "architecture": {
-              "title": "Avstämma innan presentation",
+              "title": "Stäm av före presentation",
               "nodes": {
                 "platforms": {
                   "label": "Externa plattformar",
-                  "detail": "Externa annonsplattformar"
+                  "detail": "Annonsdatakällor"
                 },
                 "resolution": {
-                  "label": "Enhetsupplösning",
-                  "detail": "Källkvalificerade val och dubbeldisambiguering"
+                  "label": "Entitetsupplösning",
+                  "detail": "Källidentifierade val och särskiljning av dubbletter"
                 },
                 "pipelines": {
                   "label": "Datapipelines",
-                  "detail": "Databearbetning"
+                  "detail": "Datatransformation och rapportering"
                 },
                 "workflows": {
                   "label": "Produktarbetsflöden",
@@ -666,18 +976,36 @@
                 }
               }
             },
+            "systemDiagram": {
+              "title": "Integration av annonsdata",
+              "description": "Konceptuell illustration av integration av data från externa källor.",
+              "nodes": {
+                "sources": {
+                  "label": "Annonsdataleverantörer",
+                  "detail": "Källposter"
+                },
+                "integration": {
+                  "label": "Dataintegration",
+                  "detail": "Entitetsmatchning"
+                },
+                "workflows": {
+                  "label": "Rapporteringsflöden",
+                  "detail": "Sökning och exporter"
+                }
+              }
+            },
             "progression": {
               "title": "Integration",
               "steps": {
                 "connect": {
-                  "label": "Ansluta",
+                  "label": "Anslut",
                   "title": "Integrera externa annonssystem",
-                  "content": "Utvecklade sökning efter annonsörer och rapporteringsentiteter från externa datakällor."
+                  "content": "Byggde sökning efter annonsörer och rapporteringsentiteter över externa annonsdatakällor."
                 },
                 "reconcile": {
-                  "label": "Förena",
-                  "title": "Lös skillnader mellan enheter",
-                  "content": "Behöll annonsörsidentifierare kopplade till deras källplattformar samtidigt som poster med identiska namn särskildes."
+                  "label": "Stäm av",
+                  "title": "Lös skillnader mellan entiteter",
+                  "content": "Behöll kopplingen mellan annonsörsidentifierare och deras källplattformar samtidigt som poster med identiska namn särskildes."
                 },
                 "sync": {
                   "label": "Synkronisera",
@@ -686,146 +1014,168 @@
                 },
                 "present": {
                   "label": "Presentera",
-                  "title": "Bygg gränssnitt för sökning, kartläggning och export",
-                  "content": "Sökresultat, gallerier, mappningar och exporter utgjorde ett gemensamt gränssnitt för data från båda plattformarna."
+                  "title": "Bygg gränssnitt för sökning, mappning och export",
+                  "content": "Sökresultat, gallerier, mappningar och exporter gav ett gemensamt gränssnitt för data från flera källor."
                 }
               }
             },
             "outcome": {
-              "content": "De resulterande verktygen gjorde det lättare att navigera bland annonsenheter och välja målgruppsinformation, samtidigt som ursprungliga plattformsidentifierare och deras tillhörande rapporteringsdata bevarades."
+              "content": "Verktygen gjorde det enklare att navigera bland annonsentiteter och välja målgruppsinformation samtidigt som ursprungliga plattformsidentifierare och tillhörande rapporteringsdata bevarades."
             }
           }
         },
         "12": {
-          "kicker": "Göra en multitjänstplattform mer tillförlitlig",
-          "summary": "Cross-repository-infrastruktur, testning, observerbarhet och releasearbete för en produktionsannonseringsplattform.",
+          "kicker": "Göra en flertjänstplattform mer tillförlitlig",
+          "summary": "Arbete med infrastruktur, testning, observerbarhet och releaser mellan kodbaser för en annonsplattform i produktion.",
           "sections": {
             "architecture": {
               "title": "Tillförlitlighet över tjänstegränser",
               "nodes": {
                 "frontend": {
-                  "label": "Gränssnitt",
-                  "detail": "Utökade testtäckningen och förbättrade infrastrukturen."
+                  "label": "Frontend",
+                  "detail": "Cypress-täckning och inledande Playwright-täckning"
                 },
                 "apis": {
-                  "label": "Applikation APIs",
-                  "detail": "API-utveckling"
+                  "label": "Applikations-API:er",
+                  "detail": "API-kontrakt och förbättringar av tjänstekonfiguration"
                 },
                 "pipelines": {
-                  "label": "Databearbetning",
-                  "detail": "Databearbetning"
+                  "label": "Databehandling",
+                  "detail": "ETL- och rapporteringsförbättringar"
                 },
                 "infrastructure": {
-                  "label": "AWS infrastruktur",
-                  "detail": "Driftövervakning"
+                  "label": "Molninfrastruktur",
+                  "detail": "Driftverktyg och övervakning"
                 }
               }
             },
             "progression": {
-              "title": "Operativa bidrag",
+              "title": "Driftbidrag",
               "steps": {
                 "identify": {
                   "label": "Identifiera",
-                  "title": "Spåra problem över olika tjänster",
-                  "content": "Undersökte produktionsproblem i applikations- och infrastrukturlager."
+                  "title": "Spåra problem mellan tjänster",
+                  "content": "Utredde produktionsproblem över applikations- och infrastrukturlager."
                 },
                 "improve": {
                   "label": "Förbättra",
-                  "title": "Stärka tester och infrastruktur",
-                  "content": "Utökade testtäckningen och förbättrade infrastrukturen."
+                  "title": "Stärk tester och infrastruktur",
+                  "content": "Utökade Cypress-täckningen, introducerade Playwright-tester och bidrog till infrastruktur- och konfigurationsförbättringar."
                 },
                 "release": {
-                  "label": "Släppa",
-                  "title": "Koordinera leverans mellan arkiv",
-                  "content": "Jag koordinerade relaterade kodändringar, säkerhetsuppdateringar för ramverket och utgåvor över flera repositories."
+                  "label": "Lansera",
+                  "title": "Samordna leveranser mellan kodbaser",
+                  "content": "Samordnade relaterade kodändringar, säkerhetsuppdateringar av ramverk och releaser i flera kodbaser."
                 },
                 "monitor": {
                   "label": "Övervaka",
-                  "title": "Övervaka produktionen och utreda fel",
-                  "content": "Undersökte produktionsproblem i applikations- och infrastrukturlager."
+                  "title": "Övervaka produktion och utred fel",
+                  "content": "Använde driftövervakning och kontroller efter releaser för att utreda produktionsproblem."
                 }
               }
             },
             "outcome": {
-              "content": "Arbetet omfattade utökad testtäckning, förbättringar av serverlös bearbetning, säkerhetsuppdateringar för ramverket, korrigeringar för tjänstkonfiguration, ETL-synkronisering och samordnade utgåvor."
+              "content": "Arbetet omfattade utökad testtäckning, infrastrukturförbättringar, ramverksuppdateringar, förbättrad databehandling och samordnade releaser."
             }
           }
         },
         "13": {
-          "kicker": "Bygga enhetliga gränssnitt över en komplex produkt",
+          "kicker": "Bygga enhetliga gränssnitt för en komplex produkt",
           "summary": "Delade React-komponenter, semantiska designtokens och konsekvent hantering av API-drivet UI-beteende.",
           "sections": {
             "challenge": {
               "eyebrow": "Produktutmaningen",
-              "title": "Analysfunktioner behövde konsekventa UI-komponenter och beteende",
-              "content": "Instrumentpaneler, tabeller, gallerier och sökverktyg utvecklades i takt med nya datamängder och arbetsflöden. Gränssnittet behövde återanvändbara komponenter som standardiserade beteendet över olika funktioner."
+              "title": "Analysfunktioner behövde enhetliga UI-komponenter och konsekvent beteende",
+              "content": "Dashboards, tabeller, gallerier och sökverktyg utvecklades tillsammans med nya datamängder och arbetsflöden. Gränssnittet behövde återanvändbara komponenter som standardiserade beteendet mellan olika funktioner."
             },
             "architecture": {
               "title": "Delade komponenter och designtokens",
               "nodes": {
                 "tokens": {
                   "label": "Semantiska tokens",
-                  "detail": "Delat visuellt språk och Material UI-varianter"
+                  "detail": "Gemensamt visuellt språk och Material UI-varianter"
                 },
                 "patterns": {
                   "label": "Interaktionsmönster",
-                  "detail": "Autoslutförande, filter, paginering och laddningstillstånd"
+                  "detail": "Autokomplettering, filter, paginering och laddningstillstånd"
                 },
                 "integration": {
                   "label": "Dataintegration",
-                  "detail": "API svar, paginering och hantering av frontend-tillstånd"
+                  "detail": "API-svar, paginering och frontendens tillståndshantering"
                 },
                 "coverage": {
-                  "label": "Regressionstäckning",
-                  "detail": "Validering av Jest, Cypress och Playwright"
+                  "label": "Regressionstesttäckning",
+                  "detail": "Validering med Jest, Cypress och Playwright"
+                }
+              }
+            },
+            "systemDiagram": {
+              "title": "Gemensam gränssnittsarkitektur",
+              "description": "Sambandet mellan designtokens, återanvändbara komponenter, applikationsdata och produktgränssnitt.",
+              "nodes": {
+                "tokens": {
+                  "label": "Designsystem",
+                  "detail": "Gemensamma visuella regler"
+                },
+                "api": {
+                  "label": "Applikationsdata",
+                  "detail": "API-svar och frontendtillstånd"
+                },
+                "components": {
+                  "label": "Återanvändbara komponenter",
+                  "detail": "Återanvändbara interaktionsmönster"
+                },
+                "interfaces": {
+                  "label": "Produktgränssnitt",
+                  "detail": "Dashboards, tabeller, gallerier och sökning"
                 }
               }
             },
             "progression": {
-              "title": "Design-systemprogression",
+              "title": "Utveckling av designsystemet",
               "steps": {
                 "audit": {
                   "label": "Granska",
-                  "title": "Hitta upprepade UX-problem",
-                  "content": "Jag identifierade inkonsekvenser mellan dashboards, tabeller, gallerier, sökning, filter och laddningstillstånd."
+                  "title": "Hitta återkommande UX-problem",
+                  "content": "Identifierade inkonsekvenser i dashboards, tabeller, gallerier, sökning, filter och laddningstillstånd."
                 },
                 "systemize": {
-                  "label": "Systemisera",
+                  "label": "Systematisera",
                   "title": "Bygg återanvändbara gränssnittsmönster",
-                  "content": "Semantiska tokens, Material UI-varianter och delade React-komponenter ersatte inkonsekventa implementeringar."
+                  "content": "Semantiska tokens, Material UI-varianter och delade React-komponenter ersatte inkonsekventa implementationer."
                 },
                 "integrate": {
                   "label": "Integrera",
-                  "title": "Integrera konsumenter med applikationen APIs",
-                  "content": "Jag implementerade hantering av komponenttillstånd för API-svar, paginering, autokomplettering och exportfunktionalitet."
+                  "title": "Integrera konsumenter med applikations-API:er",
+                  "content": "Implementerade komponenternas tillståndshantering för API-svar, paginering, autokomplettering och exportfunktionalitet."
                 },
                 "validate": {
-                  "label": "Bekräfta",
+                  "label": "Validera",
                   "title": "Testa UI-funktionalitet",
-                  "content": "Täckningen Jest, Cypress och Playwright verifierade autentiserade sökvägar och minskade regressioner."
+                  "content": "Utvecklade Jest-, Cypress- och Playwright-tester för att verifiera applikationens beteende."
                 }
               }
             },
             "outcome": {
-              "content": "Delade React-komponenter och UI-mönster minskade dubbletter av implementeringar och standardiserade sök-, filtrerings- och rapporteringsgränssnitt."
+              "content": "Delade React-komponenter och UI-mönster minskade duplicerade implementationer och standardiserade gränssnitt för sökning, filtrering och rapportering."
             }
           }
         }
       },
       "description": {
-        "1": "Funktioner för kliniska studiers design, samarbetsflöden, tjänsteintegrationer och leveransförbättringar för en hälsovårdsprodukt",
-        "2": "Frontend-modernisering och produktarbete i realtid för Cams video-, chatt-, upptäckts- och sessionsarbetsflöden",
-        "3": "Utveckling av en webbplats för stadsplanering med information till allmänheten och invånarundersökningar",
-        "4": "Responsiv webbutveckling, layoutdesign och innehållsorganisation för en designbyrå Bay Area",
-        "5": "Analyskoncept som skapade filtrerbara rapporter med hjälp av studiedesigndata",
-        "6": "Identitetsleverantörsoberoende SSO-arbete som stödde organisationsspecifika autentiseringskrav",
-        "7": "Implementering av marknadsföringssida för en AI-produkt för fordonslager",
-        "8": "Frontend-prototyparbete för en geometrisk modelleringsprodukt fokuserad på visualisering av komplex gitterstruktur",
-        "9": "Förbättringar av sökning, filtrering, analys och export som gjorde upptäckten av publik och kanal snabbare och mer tillförlitlig",
-        "10": "URL-normalisering, metadatabearbetning, dubblettdetektering och återställningsverktyg för asynkrona inmatningsjobb",
-        "11": "Rapportering, entitetssökning, kampanjkontroll och exportarbetsflöden som kopplade samman annonsdriftsdata",
-        "12": "Förbättringar av testning, infrastruktur, observerbarhet, säkerhet och releaser som minskade plattformsrisken",
-        "13": "Återanvändbara React-komponenter, uppdateringar av designsystem och förbättringar av sökning, filtrering, instrumentpaneler och interaktioner mellan användargränssnitt"
+        "1": "Fullstackfunktioner för klinisk studieutformning, reaktiva gränssnitt, PostgreSQL-datamodellering, testning och driftsättningsflöden",
+        "2": "Frontendarkitektur, tekniskt ledarskap, stegvis migrering till React och Next.js, utveckling av livevideo och realtidssessioner",
+        "3": "Anpassat WordPress-tema, offentliga enkäter, responsiv design och tekniskt ledarskap för en kommunal planeringswebbplats",
+        "4": "Anpassad WordPress-utveckling, SVG-animationer, responsiva layouter och Webpack/SCSS-byggverktyg för en designbyrå",
+        "5": "Fristående Flask- och Pandas-analystjänst för konfigurerbar rapportering om kliniska studier och utvärdering av skalbarhet",
+        "6": "Azure AD B2C-identitetsfederering, anpassade XML-autentiseringspolicyer, SAML- och OAuth-integrationer, kontoprovisionering och API-autentisering",
+        "7": "Implementation av marknadsföringswebbplats för en AI-baserad fordonslagerprodukt",
+        "8": "React- och Three.js-frontendarkitektur, WebGL-visualisering och interaktiva operationer på gitterstrukturer",
+        "9": "Förbättringar av sökning, filtrering, analys och export som gjorde målgrupps- och kanalupptäckt snabbare och mer tillförlitlig",
+        "10": "URL-normalisering, metadatabehandling, dubblettdetektering och återställningsverktyg för asynkrona inläsningsjobb",
+        "11": "Rapportering, entitetssökning, kampanjstyrning och exportflöden som knöt samman data för annonsverksamhet",
+        "12": "Förbättringar av testning, infrastruktur, observerbarhet, säkerhet och releaser som minskade plattformsrisker",
+        "13": "Återanvändbara React-komponenter, designsystemuppdateringar och förbättringar av sökning, filtrering, dashboards och UI-interaktioner"
       }
     }
   }

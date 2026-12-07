@@ -6,174 +6,174 @@
     "comingSoon": "Próximamente..."
   },
   "home": {
-    "header": "<span>Hola<br /> Soy Brian Velasquez,<br /><em>Ingeniero de Software <br />Senior.</em></span>",
-    "heroEyebrow": "Ingeniero de software senior",
+    "header": "<span>Hola<br /> soy Brian Velasquez,<br /><em>Ingeniero de software <br />sénior.</em></span>",
+    "heroEyebrow": "Ingeniero de software sénior",
     "heroBrand": "brian velasquez",
-    "heroHeadlineStart": "Desarrollo los sistemas",
-    "heroHeadlineAccent": "detrás de",
+    "heroHeadlineStart": "Construyo los sistemas",
+    "heroHeadlineAccent": "que hay detrás de",
     "heroHeadlineEnd": "grandes productos.",
-    "heroHeadlineCompact": "<start>Desarrollo los sistemas</start><end>detrás de <accent>grandes</accent> productos.</end>",
-    "heroHeadlineDark": "<start>Desarrollo los sistemas</start><phrase><accent>detrás de</accent></phrase><end>grandes productos<dot>.</dot></end>",
-    "heroPrimaryCta": "Ver mis proyectos",
-    "heroSecondaryCta": "Contactar",
-    "heroSkillsLabel": "Tecnologías destacadas",
-    "heroName": "I'm Brian Velasquez,",
-    "heroRole": "Ingeniero de software senior.",
-    "heroIntroduction": "Soy Brian. Desarrollo interfaces intuitivas, API fiables y plataformas que procesan grandes volúmenes de datos, desde los primeros prototipos hasta sistemas de producción a gran escala.",
-    "switchBackground": "Cambiar el fondo de la portada",
+    "heroHeadlineCompact": "<start>Construyo los sistemas</start><phrase>que hay detrás de <accent>grandes</accent></phrase><end>productos.</end>",
+    "heroHeadlineDark": "<start>Construyo los sistemas</start><phrase><accent>que hay detrás de</accent></phrase><end>grandes productos<dot>.</dot></end>",
+    "heroPrimaryCta": "Explora mi trabajo",
+    "heroSecondaryCta": "Contacta conmigo",
+    "heroSkillsLabel": "Habilidades destacadas",
+    "heroName": "Soy Brian Velasquez,",
+    "heroRole": "Ingeniero de software sénior.",
+    "heroIntroduction": "Soy Brian. Desarrollo interfaces intuitivas, API fiables y plataformas intensivas en datos, desde el primer prototipo hasta la producción a escala.",
+    "switchBackground": "Cambiar el fondo principal",
     "backgrounds": {
       "type1": "Tipo 1",
       "type2": "Tipo 2"
     },
     "aboutHeader": "¿Quién soy?",
-    "aboutLead": "Soy ingeniero de software full stack, con una sólida base en desarrollo frontend y experiencia construyendo los sistemas que sustentan productos complejos.",
-    "about": "Mi trabajo abarca búsqueda, analítica, procesamiento de datos, API e interfaces de usuario en los sectores de tecnología publicitaria, salud y plataformas de consumo. También he liderado iniciativas de modernización del frontend, colaborando con distintos equipos para mejorar la arquitectura, resolver problemas técnicos complejos y entregar software fiable, escalable e intuitivo.",
-    "aboutEyebrow": "Sobre mí",
+    "aboutLead": "Soy ingeniero de software full-stack con una sólida base en desarrollo frontend y experiencia en la construcción de los sistemas que sustentan productos complejos.",
+    "about": "Mi trabajo abarca búsquedas, análisis, procesamiento de datos, API e interfaces de usuario en tecnología publicitaria, salud y plataformas de consumo. También he liderado iniciativas de modernización frontend, colaborando entre equipos para mejorar la arquitectura, resolver problemas técnicos complejos y entregar software fiable, escalable e intuitivo.",
+    "aboutEyebrow": "Acerca de",
     "aboutTitle": "Ingeniería de software y liderazgo técnico",
     "aboutLink": "Más sobre mí",
     "features": {
       "experience": "Años de experiencia",
-      "projects": "Proyectos publicados",
+      "projects": "Proyectos desplegados",
       "international": "Proyectos internacionales",
       "collaboration": "Colaboración",
-      "focus": "Especialidad",
-      "performance": "Rendimiento, escalabilidad y UX"
+      "focus": "Enfoque",
+      "performance": "Rendimiento, escalabilidad, UX"
     },
     "section1Title": "Experiencia",
-    "section1Content1": "Como ingeniero de software senior en Faro Health, una startup de tecnología farmacéutica, desarrollé y optimicé microservicios basados en REST y CQRS y módulos de interfaz con TypeScript, Node.js, PostgreSQL, Jest y React. Diseñé y desarrollé funcionalidades y pruebas de concepto, escribí pruebas unitarias y de integración, optimicé el rendimiento y configuré canalizaciones de despliegue con GitHub Actions.",
-    "section1Content2": "Anteriormente dirigí un equipo internacional de frontend remoto en Various Inc., colaborando con diseñadores para modernizar aplicaciones de vídeo en streaming heredadas escritas en JavaScript y Perl. Las migramos a una plataforma escalable de alto rendimiento con React, TypeScript, Next.js, MobX, WebSockets y Python, respaldada por API REST y una canalización CI/CD para automatizar los despliegues.",
+    "section1Content1": "Como ingeniero de software sénior en Faro Health, una startup de tecnología farmacéutica, desarrollé y optimicé microservicios basados en REST y CQRS y módulos de interfaz con TypeScript, Node.js, PostgreSQL, Jest y React. Diseñé y desarrollé funcionalidades verticales y pruebas de concepto, escribí pruebas unitarias y de integración, optimicé el rendimiento y construí pipelines de despliegue con GitHub Actions.",
+    "section1Content2": "Anteriormente dirigí un equipo frontend internacional y remoto en Various Inc., colaborando estrechamente con diseñadores para modernizar aplicaciones de vídeo en streaming basadas en JavaScript y Perl. Las migramos a un stack escalable y de alto rendimiento con React, TypeScript, Next.js, MobX, WebSockets y Python, respaldado por API REST y un pipeline de CI/CD para facilitar el despliegue.",
     "experience": {
       "eyebrow": "Experiencia",
-      "title": "Experiencia",
-      "lead": "Desarrollo y mejoro software de producción, desde interfaces y API hasta sistemas de datos, búsqueda e infraestructura en la nube.",
-      "summary": "Mi trabajo reciente conectó estos componentes en procesos de inteligencia de audiencias y publicidad.",
-      "scope": "Antes trabajé en herramientas para estudios clínicos en Faro Health y en aplicaciones de vídeo en streaming para Cams en Various Inc.",
-      "copy1": "Soy ingeniero de software full stack con una sólida base en frontend y experiencia desarrollando aplicaciones web, API, funciones de búsqueda y sistemas de procesamiento de datos. He trabajado en búsqueda, análisis, procesamiento de datos, API e interfaces para plataformas publicitarias, sanitarias y de consumo. También he dirigido iniciativas de modernización del frontend y colaborado con distintos equipos para mejorar la arquitectura, resolver problemas técnicos complejos y entregar software fiable, escalable e intuitivo.",
-      "copy2": "Desarrollé y mejoré funciones de búsqueda, filtrado, paginación, autocompletado, exportación CSV, estadísticas, caché, herramientas de ingesta e informes usando Next.js, React, TypeScript, FastAPI, PostgreSQL, OpenSearch, Snowflake, Dagster, Redis y AWS.",
-      "copy3": "Mi trabajo abarcó frontend, backend, ETL, búsqueda e infraestructura. También resolví problemas en producción, amplié la cobertura de pruebas, coordiné lanzamientos y contribuí a la integración de datos y conciliación de entidades entre repositorios.",
-      "copy4": "Antes de Mobian, participé en el desarrollo de la plataforma de diseño de estudios clínicos de Faro Health, aportando funciones de frontend, integraciones de servicios, pruebas y mejoras de despliegue.",
-      "copy5": "Anteriormente dirigí la modernización del frontend de Cams en Various Inc., migrando aplicaciones de vídeo y chat en tiempo real de alto tráfico a una plataforma más escalable con React, TypeScript, Next.js, WebSocket y Python.",
+      "title": "Más de una década de trabajo técnico",
+      "lead": "Desarrollo y mejoro software en producción que abarca interfaces de producto, API, sistemas de datos, búsqueda e infraestructura en la nube.",
+      "summary": "Mi trabajo reciente ha conectado esas capas en flujos de análisis de audiencias y publicidad.",
+      "scope": "Mis puestos anteriores incluyeron herramientas para estudios clínicos en Faro Health y streaming de vídeo para Cams en Various Inc.",
+      "copy1": "Soy ingeniero de software full-stack con una sólida base en frontend y experiencia desarrollando aplicaciones frontend, API, funciones de búsqueda y sistemas de procesamiento de datos. Mi trabajo abarca búsquedas, análisis, procesamiento de datos, API e interfaces de usuario en tecnología publicitaria, salud y plataformas de consumo. También he liderado iniciativas de modernización frontend, colaborando entre equipos para mejorar la arquitectura, resolver problemas técnicos complejos y entregar software fiable, escalable e intuitivo.",
+      "copy2": "Desarrollé y perfeccioné búsquedas, filtros, paginación, autocompletado, exportaciones CSV, estadísticas, comportamiento de caché, herramientas de ingesta y flujos de informes con Next.js, React, TypeScript, FastAPI, PostgreSQL, OpenSearch, Snowflake, Dagster, Redis y AWS.",
+      "copy3": "El trabajo abarcaba habitualmente frontend, backend, ETL, búsqueda e infraestructura. También resolví incidencias de producción, amplié la cobertura de pruebas, coordiné lanzamientos y contribuí a la integración de datos y reconciliación de entidades entre repositorios.",
+      "copy4": "Antes de Mobian, contribuí a construir la plataforma de diseño de estudios clínicos de Faro Health, desarrollando funcionalidades frontend, integraciones de servicios, pruebas y mejoras de entrega.",
+      "copy5": "En Various Inc. lideré anteriormente la modernización frontend de Cams, migrando aplicaciones de vídeo y chat en tiempo real de alto tráfico hacia una plataforma más escalable con React, TypeScript, Next.js, WebSocket y Python.",
       "link": "Ver mi experiencia",
       "timeline": {
         "mobianPeriod": "2025 - Actualidad",
         "mobianCompany": "Mobian",
-        "mobianSummary": "Desarrollé funciones de búsqueda, análisis, informes, procesamiento de datos y fiabilidad para procesos de inteligencia de audiencias y publicidad.",
+        "mobianSummary": "Desarrollé funciones de búsqueda, análisis, informes, procesamiento de datos y fiabilidad para flujos de análisis de audiencias y publicidad.",
         "contractorPeriod": "2024 - 2025",
-        "contractorCompany": "Independent Contractor",
-        "contractorSummary": "Desarrollé aplicaciones web y ofrecí consultoría técnica y de productos para clientes independientes.",
+        "contractorCompany": "Profesional independiente",
+        "contractorSummary": "Realicé proyectos de aplicaciones web, producto y consultoría técnica para clientes independientes.",
         "faroPeriod": "2022 - 2024",
         "faroCompany": "Faro Health",
-        "faroSummary": "Contribuí a funcionalidades de diseño de estudios clínicos, integraciones de servicios, pruebas y mejoras del despliegue de una plataforma sanitaria.",
+        "faroSummary": "Contribuí a funcionalidades de diseño de estudios clínicos, integraciones de servicios, pruebas y mejoras de despliegue para una plataforma de software sanitario.",
         "variousPeriod": "2018 - 2021",
         "variousCompany": "Various Inc.",
-        "variousSummary": "Dirigí la modernización de aplicaciones de vídeo en streaming, manteniendo funciones de vídeo, chat y pagos en tiempo real en una plataforma consolidada con mucho tráfico.",
+        "variousSummary": "Lideré la modernización de aplicaciones de streaming de vídeo, con flujos ininterrumpidos de vídeo en tiempo real, chat y pagos en una plataforma consolidada de alto tráfico.",
         "launchPeriod": "2015 - 2018",
         "launchCompany": "Launch Brigade",
-        "launchSummary": "Desarrollé y mantuve sitios web adaptables y productos digitales para una agencia de diseño y desarrollo del área de la bahía de San Francisco."
+        "launchSummary": "Desarrollé y mantuve sitios web adaptables y productos digitales para clientes de una agencia de diseño y desarrollo del área de la bahía de San Francisco."
       }
     },
     "leadership": {
-      "eyebrow": "Liderazgo técnico",
-      "title": "Liderazgo técnico",
-      "copy1": "He dirigido y colaborado con equipos distribuidos por Estados Unidos, Europa, Taiwán y China, en áreas de producto, diseño, ingeniería, datos e infraestructura.",
-      "copy2": "Mi enfoque es directo: establecer una dirección técnica clara, planificar y anticipar riesgos, coordinar el trabajo y mantener al equipo centrado en entregar software fiable. En puestos anteriores coordiné cambios en varios servicios y repositorios manteniendo la estabilidad de las API y mejorando la experiencia de usuario.",
-      "copy3": "Trabajo tanto en arquitectura como en implementación: diseño sistemas, evalúo alternativas técnicas, mejoro los procesos de desarrollo y ayudo a convertir requisitos generales en soluciones concretas y escalables.",
-      "link": "Conocer mi enfoque",
+      "eyebrow": "Liderazgo",
+      "title": "Fomentar un trabajo en equipo positivo y eficaz",
+      "copy1": "He liderado y colaborado con equipos distribuidos en Estados Unidos, Europa, Taiwán y China, trabajando en producto, diseño, ingeniería, datos e infraestructura.",
+      "copy2": "Mi enfoque es sencillo: establecer una dirección técnica clara, planificar y anticipar riesgos, coordinar adecuadamente y mantener el foco en entregar trabajo fiable. En puestos anteriores esto ha supuesto coordinar cambios en varios servicios y repositorios, manteniendo la estabilidad de las API y mejorando la experiencia de usuario.",
+      "copy3": "Me desenvuelvo bien tanto en arquitectura como en implementación: diseño sistemas, evalúo compromisos técnicos, mejoro flujos de desarrollo y ayudo a los equipos a convertir requisitos generales en soluciones concretas y escalables.",
+      "link": "Conoce mi enfoque",
       "regionsHeading": "Dónde colaboro",
       "regions": {
-        "northAmerica": "América del Norte",
-        "southAmerica": "América del Sur",
+        "northAmerica": "Norteamérica",
+        "southAmerica": "Sudamérica",
         "europe": "Europa",
         "asia": "Asia"
       },
-      "summary": "Liderazgo interdisciplinario en producto, diseño, ingeniería, datos e infraestructura.",
+      "summary": "Liderazgo transversal en producto, diseño, ingeniería, datos e infraestructura.",
       "stats": {
         "regions": "4 regiones",
-        "timeZones": "Varias zonas horarias"
+        "timeZones": "Múltiples zonas horarias"
       },
-      "approachStatement": "La confianza en los sistemas empieza por el equipo",
+      "approachStatement": "La confianza en los sistemas empieza en el equipo",
       "practices": {
         "crossFunctional": {
-          "title": "Liderazgo interdisciplinario",
+          "title": "Liderazgo transversal",
           "description": "Ingeniería, producto, diseño, datos e infraestructura."
         },
         "async": {
           "title": "Colaboración asíncrona",
-          "description": "Comunicación escrita clara, responsabilidad y traspasos de trabajo detallados."
+          "description": "Comunicación escrita clara, responsabilidades definidas y traspasos detallados."
         },
         "delivery": {
           "title": "Coordinación entre equipos",
-          "description": "Coordinación del trabajo entre servicios, repositorios y ciclos de publicación."
+          "description": "Coordinar trabajo entre servicios, repositorios y ciclos de lanzamiento."
         },
         "systems": {
           "title": "Pensamiento sistémico",
-          "description": "Equilibrar escalabilidad, desarrollo, estabilidad y necesidades del negocio mediante una planificación eficaz."
+          "description": "Equilibrar escalabilidad, desarrollo, estabilidad y requisitos de negocio mediante una planificación eficaz"
         }
       }
     },
     "section2Title": "Líder técnico",
-    "section2Content1": "Tras dirigir un gran equipo internacional en Estados Unidos, Europa, Taiwán y China, aporto amplia experiencia en TypeScript, Node.js, PostgreSQL, Jest y React para impulsar la innovación. Además del diseño y desarrollo técnico, mi liderazgo ayuda a mantener a los equipos coordinados, centrados en los hitos y objetivos de la empresa."
+    "section2Content1": "Tras liderar un gran equipo internacional en Estados Unidos, Europa, Taiwán y China, aporto amplia experiencia en TypeScript, Node.js, PostgreSQL, Jest y React para impulsar la innovación. Además del diseño y desarrollo técnico, mis capacidades de liderazgo mantienen a los equipos alineados, enfocados y orientados a los hitos y objetivos empresariales."
   },
   "about": {
     "eyebrow": "Sobre mí",
     "portraitAlt": "Brian Velasquez",
     "title": "Hola, soy Brian",
-    "role": "Ingeniero de software senior",
-    "section1": "Soy un ingeniero de software senior con experiencia y pasión por el código elegante y escalable y las interfaces mínimas e intuitivas.",
-    "section2": "En mi tiempo libre me gusta escalar, jugar al ajedrez, explorar en moto y practicar muay thai.",
+    "role": "Ingeniero de software sénior",
+    "section1": "Soy un ingeniero de software sénior con experiencia, apasionado por el código elegante y escalable y por una UX minimalista e intuitiva.",
+    "section2": "En mi tiempo libre me encanta escalar, jugar al ajedrez, explorar en moto y practicar muay thai.",
     "location": "Actualmente vivo en Chiang Mai, Tailandia",
-    "cta": "Contactar",
+    "cta": "Contacta conmigo",
     "outsideCode": "Aficiones",
     "buildWith": "Herramientas",
     "interests": {
       "climbing": {
         "title": "Escalada",
-        "description": "Descomponer problemas complejos, probar distintos enfoques y aprender de cada intento."
+        "description": "Descomponer problemas complejos, experimentar con distintos enfoques y aprender de cada intento."
       },
       "chess": {
         "title": "Ajedrez",
-        "description": "Planificación estratégica, resolución de problemas con limitaciones y adaptación a situaciones cambiantes."
+        "description": "Planificación estratégica, resolución de problemas con restricciones y adaptación a circunstancias cambiantes."
       },
       "dirtbike": {
-        "title": "Motociclismo",
-        "description": "Curiosidad constante, descubrir lugares nuevos y la libertad de explorar qué hay tras la siguiente curva."
+        "title": "Moto de campo",
+        "description": "Curiosidad inagotable, exploración de lugares desconocidos y libertad para descubrir qué hay tras la próxima curva."
       },
       "muayThai": {
         "title": "Muay thai",
         "description": "Claridad mental, concentración bajo presión y disciplina para seguir mejorando."
       }
     },
-    "quote": "Creo en escribir código limpio, escalable y duradero. Me importan las experiencias de usuario bien diseñadas y los productos que tienen un impacto real.",
+    "quote": "Creo en escribir código limpio, escalable y duradero. Me importan las experiencias de usuario bien pensadas y los productos que generan un impacto real.",
     "process": {
       "eyebrow": "Proceso",
       "title": "Del problema a producción",
-      "description": "Un enfoque colaborativo e iterativo que mantiene claros los objetivos, las decisiones técnicas y los requisitos desde la investigación inicial hasta el lanzamiento.",
-      "generativeTitle": "Ingeniería de software asistida por IA con supervisión humana experimentada",
-      "generativeDescription": "Utilizo IA para acelerar la investigación, planificación, revisión, pruebas y documentación, verificando los resultados con el código y el comportamiento real del sistema.",
+      "description": "Un enfoque colaborativo e iterativo que mantiene claros los objetivos, las decisiones técnicas y los requisitos desde el descubrimiento hasta el lanzamiento.",
+      "generativeTitle": "Ingeniería de software asistida por IA, con supervisión humana experimentada",
+      "generativeDescription": "Uso IA para acelerar la investigación, la planificación, la revisión, las pruebas y la documentación, verificando cada resultado frente al código y al comportamiento real del sistema.",
       "steps": {
         "align": {
           "title": "Alinear",
-          "description": "Aclarar el problema, las limitaciones, las dependencias y los criterios de éxito."
+          "description": "Aclarar el problema, las restricciones, las dependencias y los criterios de éxito."
         },
         "map": {
-          "title": "Analizar",
-          "description": "Examinar las interfaces, los servicios, los flujos de datos y los riesgos operativos relevantes."
+          "title": "Mapear",
+          "description": "Identificar la interfaz, los servicios, los flujos de datos y los riesgos operativos pertinentes."
         },
         "shape": {
           "title": "Diseñar",
-          "description": "Comparar enfoques, crear prototipos de ideas inciertas y dividir el trabajo en tareas concretas."
+          "description": "Comparar enfoques, prototipar ideas inciertas y dividir el trabajo en incrementos concretos."
         },
         "build": {
-          "title": "Desarrollar",
-          "description": "Implementar funciones en todas las capas necesarias utilizando patrones claros, reutilizables, DRY y escalables."
+          "title": "Construir",
+          "description": "Implementar funcionalidades en todo el stack con patrones claros, reutilizables, DRY y escalables."
         },
         "verify": {
           "title": "Verificar",
-          "description": "Probar continuamente con pruebas unitarias, de integración, de extremo a extremo y validación manual."
+          "description": "Realizar pruebas continuamente: unitarias, de integración, de extremo a extremo y validación manual."
         },
         "improve": {
           "title": "Mejorar",
-          "description": "Verificar las versiones publicadas, revisar el comportamiento en producción y mejorar según los datos y los comentarios."
+          "description": "Verificar lanzamientos, revisar el comportamiento en producción y perfeccionar a partir de datos y comentarios."
         }
       }
     }
@@ -181,7 +181,7 @@
   "skills": {
     "eyebrow": "Habilidades",
     "previous": "Tipo de habilidad anterior",
-    "next": "Tipo de habilidad siguiente",
+    "next": "Siguiente tipo de habilidad",
     "projectsLink": "Ver proyectos",
     "projectsMenu": "Proyectos",
     "names": {
@@ -256,11 +256,11 @@
     "views": {
       "development": {
         "title": "Desarrollo",
-        "description": "Tecnologías y herramientas que utilizo para crear, publicar y escalar productos fiables."
+        "description": "Tecnologías y herramientas que utilizo para construir, entregar y escalar productos fiables."
       },
       "infrastructure": {
         "title": "Infraestructura",
-        "description": "Herramientas de desarrollo, plataformas en la nube, sistemas de despliegue y prácticas operativas para ejecutar software fiable."
+        "description": "Herramientas de desarrollo, plataformas en la nube, sistemas de entrega y prácticas operativas que utilizo para ejecutar software fiable."
       },
       "frameworks": {
         "title": "Frameworks",
@@ -268,7 +268,7 @@
       },
       "devTools": {
         "title": "Herramientas de desarrollo",
-        "description": "Herramientas para desarrollar, probar, documentar y publicar software fiable."
+        "description": "Herramientas que utilizo para desarrollar, probar, documentar y entregar software fiable."
       },
       "it": {
         "title": "TI",
@@ -276,22 +276,22 @@
       },
       "design": {
         "title": "Diseño",
-        "description": "Herramientas de diseño de interfaces, prototipado y recursos gráficos."
+        "description": "Herramientas que utilizo para diseño de interfaces, prototipado y recursos gráficos."
       }
     }
   },
   "projects": {
     "eyebrow": "Proyectos",
-    "title": "Lo que he creado",
-    "introduction": "Proyectos seleccionados de frontend, servicios backend, procesamiento de datos e infraestructura.",
+    "title": "Lo que he construido",
+    "introduction": "Selección de proyectos de desarrollo frontend, servicios backend, procesamiento de datos e infraestructura.",
     "search": "Buscar proyectos",
-    "github": "Github",
+    "github": "GitHub",
     "jobs": {
       "label": "Filtrar por empleo",
       "all": "Todos los empleos",
       "mobian": "Mobian",
       "faro": "Faro Health",
-      "independent": "Contratista independiente",
+      "independent": "Profesional independiente",
       "various": "Various Inc.",
       "launchBrigade": "Launch Brigade"
     },
@@ -299,7 +299,7 @@
       "technology": "Tecnología",
       "label": "Filtrar por habilidad",
       "all": "Todas las habilidades",
-      "clear": "Borrar",
+      "clear": "Limpiar",
       "selected": "{{count}} habilidades seleccionadas"
     },
     "technologies": "Tecnologías de {{name}}",
@@ -308,7 +308,7 @@
       "decisionFields": {
         "constraint": "Restricción",
         "approach": "Enfoque",
-        "tradeoffs": "Compromisos",
+        "tradeoffs": "Compromisos técnicos",
         "outcome": "Resultado"
       },
       "eyebrow": "Proyecto",
@@ -324,9 +324,9 @@
       "data": "Datos"
     },
     "cta": {
-      "title": "¿Tienes una idea?",
+      "title": "¿Tienes una idea en mente?",
       "description": "Siempre estoy abierto a proyectos y colaboraciones interesantes.",
-      "label": "Creemos algo juntos"
+      "label": "Construyamos algo"
     }
   },
   "theme": {
@@ -351,7 +351,7 @@
     "skills": "Habilidades",
     "projects": "Proyectos",
     "microapps": "Microaplicaciones",
-    "about": "Sobre mí",
+    "about": "Acerca de",
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú"
   },
@@ -359,159 +359,425 @@
     "projects": {
       "name": {
         "1": "Faro Study Designer",
-        "2": "Various Inc Viewer",
-        "3": "San Anselmo City Plan Website",
-        "4": "Launch Brigade Website",
-        "5": "Faro Data Analytics Dashboard POC",
-        "6": "Faro B2C SSO Implementation",
-        "7": "LotLinx Website",
-        "8": "Metafold 3D MVP",
-        "9": "Persona & Channel Intelligence",
-        "10": "Context Ingestion & Brand-Safety Tooling",
-        "11": "Advertising Operations & Reporting Integrations",
-        "12": "Platform Engineering, Infrastructure and Releases",
-        "13": "UI Components & Design System"
+        "2": "Visor de Various Inc.",
+        "3": "Sitio web del plan urbanístico de San Anselmo",
+        "4": "Sitio web de Launch Brigade",
+        "5": "Prueba de concepto del panel de análisis de datos de Faro",
+        "6": "Implementación de SSO B2C de Faro",
+        "7": "Sitio web de LotLinx",
+        "8": "MVP de Metafold 3D",
+        "9": "Inteligencia de perfiles y canales",
+        "10": "Ingesta de contexto y herramientas de seguridad de marca",
+        "11": "Integraciones de operaciones publicitarias e informes",
+        "12": "Ingeniería de plataforma, infraestructura y lanzamientos",
+        "13": "Componentes de UI y sistema de diseño"
       },
       "stories": {
         "1": {
-          "kicker": "Ingeniería de producto para estudios clínicos",
-          "summary": "Funciones para diseñar estudios clínicos, integraciones backend, pruebas automatizadas y canalizaciones de despliegue.",
+          "kicker": "Ingeniería de productos para estudios clínicos",
+          "summary": "Desarrollo full-stack de una plataforma de diseño de estudios clínicos basada en interfaces reactivas, CQRS y event sourcing.",
           "sections": {
+            "outcome": {
+              "content": "El trabajo amplió las funcionalidades de estudios clínicos, la cobertura de pruebas automatizadas y el soporte al desarrollo continuo."
+            },
             "overview": {
               "title": "Plataforma de diseño de estudios clínicos",
-              "content": "Contribuí a Faro Study Designer, un producto sanitario para planificar, documentar y evaluar protocolos clínicos. Desarrollé funciones para estudios clínicos con React y TypeScript, integré servicios backend y contribuí a las pruebas automatizadas y las canalizaciones de despliegue."
+              "content": "Faro Study Designer facilita la planificación, documentación y evaluación de protocolos de estudios clínicos. El desarrollo consistió en convertir requisitos de producto en funcionalidades que abarcaban el navegador, los servicios de aplicación y el modelo de datos de estudios clínicos. Trabajé con React, TypeScript, Node.js y PostgreSQL, aportando nuevas funcionalidades y manteniendo las existentes dentro de una arquitectura consolidada de event sourcing. El trabajo combinó desarrollo interactivo de producto, integración de servicios, modelado de datos y pruebas automatizadas."
             },
-            "contributions": {
-              "title": "Contribuciones y resultados",
+            "interfaces": {
+              "title": "Interfaces interactivas y reactivas",
+              "content": "Desarrollé interacciones de arrastrar y soltar, formularios complejos y módulos de visualización interactiva para los flujos de diseño de estudios. Estas interfaces debían reflejar cambios en los datos de la aplicación y responder a la interacción directa del usuario. Utilicé programación reactiva para gestionar actualizaciones asíncronas y mantener el estado mostrado coherente con los datos. Desarrollé nuevas funcionalidades y resolví defectos en interfaces existentes."
+            },
+            "domain": {
+              "title": "Desarrollo de funcionalidades con CQRS y event sourcing",
+              "content": "Implementé funcionalidades como cortes verticales en una arquitectura existente de segregación de responsabilidades de comandos y consultas (CQRS) y event sourcing. Una funcionalidad podía requerir cambios en modelos de dominio, comandos y sus manejadores para modificar el estado, consultas y sus manejadores para recuperar datos, e interfaces React que consumían esos servicios. Contribuí a integrar estas capas en lugar de tratar los cambios frontend y backend como funcionalidades separadas."
+            },
+            "systemDiagram": {
+              "title": "CQRS y event sourcing",
+              "description": "Ilustración conceptual de operaciones de escritura y lectura separadas en una aplicación basada en event sourcing.",
               "nodes": {
-                "features": {
-                  "label": "Funciones del producto",
-                  "detail": "Desarrollé funcionalidades frontend y backend para los procesos de diseño de estudios."
+                "frontend": {
+                  "label": "Frontend",
+                  "detail": "Interfaz de usuario"
                 },
-                "integrations": {
-                  "label": "Integración de servicios",
-                  "detail": "Integré módulos de interfaz con API REST y servicios basados en CQRS."
+                "commands": {
+                  "label": "Comandos",
+                  "detail": "Enviar cambios"
                 },
-                "testing": {
-                  "label": "Fiabilidad",
-                  "detail": "Mejoré la fiabilidad con pruebas unitarias y de integración."
+                "queries": {
+                  "label": "Consultas",
+                  "detail": "Leer estado actual"
                 },
-                "delivery": {
-                  "label": "Despliegue",
-                  "detail": "Usé GitHub Actions para facilitar pruebas, compilaciones y despliegues automatizados."
+                "eventStore": {
+                  "label": "Almacén de eventos",
+                  "detail": "Cambios registrados"
+                },
+                "projections": {
+                  "label": "Proyecciones",
+                  "detail": "Modelos de lectura"
+                }
+              },
+              "groups": {
+                "api": {
+                  "label": "Servicio de aplicación"
+                },
+                "persistence": {
+                  "label": "Persistencia"
                 }
               }
             },
-            "outcome": {
-              "content": "Este trabajo amplió las funciones de estudios clínicos, la cobertura de pruebas automatizadas y la capacidad de seguir desarrollando el producto."
+            "persistence": {
+              "title": "Modelado de datos, versionado y auditoría",
+              "content": "Diseñé y modifiqué modelos de datos PostgreSQL, escribí consultas y desarrollé migraciones a medida que evolucionaba la aplicación. Los protocolos de estudios clínicos cambian durante el diseño, por lo que conservar un registro de revisiones es importante para el producto. Contribuí a las funciones existentes de versionado y auditoría, trabajando con los mecanismos de la aplicación para registrar cambios en los datos del estudio."
+            },
+            "contributions": {
+              "title": "Pruebas y entrega",
+              "nodes": {
+                "testing": {
+                  "label": "Pruebas unitarias y de integración",
+                  "detail": "Desarrollé pruebas automatizadas junto con cambios frontend y backend, cubriendo unidades individuales de lógica e interacciones entre componentes de la aplicación."
+                },
+                "e2e": {
+                  "label": "Pruebas frontend de extremo a extremo",
+                  "detail": "Contribuí a pruebas Cypress de flujos en el navegador, complementando las pruebas de nivel inferior con cobertura desde la interfaz de usuario."
+                },
+                "delivery": {
+                  "label": "Migración de CI/CD",
+                  "detail": "Migré scripts existentes de Jenkins a GitHub Actions e implementé y modifiqué flujos de pruebas automatizadas, compilaciones y despliegues."
+                }
+              }
+            },
+            "engineering": {
+              "title": "Trabajo entre capas de la aplicación",
+              "content": "El desarrollo de funcionalidades requería coordinar cambios en la UI, los servicios y la base de datos en lugar de implementar cada capa de forma independiente. Contribuí en esas capas siguiendo las convenciones arquitectónicas existentes y ampliando las funcionalidades disponibles para los diseñadores de estudios clínicos. Las pruebas automatizadas y los flujos de entrega formaban parte del trabajo, junto con el código de aplicación."
             }
           }
         },
         "2": {
-          "kicker": "Modernización de un producto en tiempo real",
-          "summary": "Modernización del frontend de búsqueda en directo, vídeo, chat y sesiones interactivas.",
+          "kicker": "Modernización de una aplicación en tiempo real",
+          "summary": "Lideré la migración frontend de una plataforma de vídeo en directo y chat de alto tráfico, mientras seguía desarrollando sus funcionalidades en tiempo real.",
           "sections": {
             "overview": {
-              "title": "Modernización del producto Cams en tiempo real",
-              "content": "Dirigí la modernización del frontend de Cams, una plataforma consolidada y de alto tráfico con búsqueda en directo, vídeo, chat, salas públicas y sesiones privadas interactivas. El trabajo exigía conservar las funciones existentes mientras migrábamos aplicaciones heredadas de JavaScript y Perl a React, TypeScript y Next.js, conectadas con servicios WebSocket y Python."
+              "title": "Modernización de una plataforma de streaming consolidada",
+              "content": "Cams es una plataforma de consumo consolidada que combina descubrimiento de emisiones en directo, reproducción de vídeo, chat, salas públicas y sesiones interactivas privadas. Lideré el equipo frontend encargado de sustituir interfaces JavaScript heredadas respaldadas por servicios Perl por una aplicación moderna con React y TypeScript. La migración se realizó mientras el producto existente seguía en uso, por lo que las nuevas interfaces debían preservar su comportamiento y funcionar con los servicios backend existentes durante la transición."
             },
-            "contributions": {
-              "title": "Contribuciones y resultados",
-              "nodes": {
-                "leadership": {
-                  "label": "Liderazgo del equipo",
-                  "detail": "Coordiné un equipo internacional de frontend entre prioridades de producto, diseño e ingeniería."
-                },
-                "discovery": {
-                  "label": "Funciones del producto",
-                  "detail": "Mejoré las interfaces de búsqueda, presencia, chat y estado de las sesiones."
-                },
-                "realtime": {
-                  "label": "Funcionalidad en tiempo real",
-                  "detail": "Implementé actualizaciones de la interfaz en tiempo real sin interrumpir transmisiones de vídeo ni sesiones de chat activas."
-                },
-                "modernization": {
-                  "label": "Modernización",
-                  "detail": "Migré interfaces y funciones heredadas a React y TypeScript."
+            "frontend": {
+              "title": "Arquitectura frontend y estrategia de migración",
+              "content": "Establecí la arquitectura frontend con React, TypeScript y Next.js, incluida la organización de componentes, bibliotecas compartidas y estado de aplicación. La migración fue incremental, página a página, en lugar de reemplazar la aplicación en un único lanzamiento. Desarrollé adaptadores modulares para mantener la compatibilidad con servicios heredados, permitiendo introducir páginas modernizadas mientras otras zonas seguían funcionando con la implementación anterior. Coordiné los cambios frontend con el equipo backend durante la migración."
+            },
+            "technicalDecisions": {
+              "title": "Decisiones técnicas",
+              "items": {
+                "incrementalMigration": {
+                  "title": "Migración frontend incremental",
+                  "constraint": "Modernizar una aplicación consolidada conservando las funcionalidades del producto en uso.",
+                  "approach": "Migrar páginas individualmente a React, TypeScript y Next.js, utilizando adaptadores modulares para mantener la compatibilidad con servicios existentes.",
+                  "tradeoffs": "Las implementaciones frontend heredadas y modernas debían coexistir durante la transición, lo que exigía trabajo de compatibilidad y coordinación entre equipos.",
+                  "outcome": "Completé la migración mediante lanzamientos incrementales a producción."
                 }
               }
             },
+            "video": {
+              "title": "Vídeo en directo y sesiones interactivas",
+              "content": "Desarrollé interfaces frontend de reproducción de vídeo y sesiones utilizando tecnologías estándar de streaming y comunicación en tiempo real. La reproducción formaba parte de flujos interactivos más amplios que incluían chat en directo, actividad en salas, gestión de sesiones y notificaciones. Implementé interfaces que reflejaban actualizaciones asíncronas durante las sesiones activas."
+            },
+            "state": {
+              "title": "Estado de aplicación y actualizaciones reactivas",
+              "content": "Utilicé MobX para gestionar el estado y RxJS para manejar flujos de datos reactivos. Una aplicación de streaming recibe actualizaciones independientemente de las acciones del usuario, como mensajes de chat, notificaciones y cambios de estado de sesión. Trabajé en el comportamiento frontend que combinaba estos eventos con las interacciones de usuario, prestando especial atención al rendimiento de renderizado, los eventos concurrentes, la recuperación de conexiones y la compatibilidad entre navegadores."
+            },
+            "systemDiagram": {
+              "title": "Conceptos de aplicaciones en tiempo real",
+              "description": "Ilustración conceptual de vídeo y comunicación interactiva.",
+              "nodes": {
+                "streaming": {
+                  "label": "Streaming multimedia",
+                  "detail": "Vídeo en directo"
+                },
+                "events": {
+                  "label": "Comunicación en tiempo real",
+                  "detail": "Actualizaciones interactivas"
+                },
+                "interface": {
+                  "label": "Interfaz de usuario",
+                  "detail": "Vídeo y chat"
+                }
+              }
+            },
+            "contributions": {
+              "title": "Responsabilidades técnicas principales",
+              "nodes": {
+                "legacy": {
+                  "label": "Compatibilidad con sistemas heredados",
+                  "detail": "Implementé adaptadores para servicios existentes, permitiendo introducir el nuevo frontend de forma incremental."
+                },
+                "video": {
+                  "label": "Interfaces de streaming",
+                  "detail": "Desarrollé funciones de reproducción de vídeo y sesiones interactivas en la aplicación React, integrándolas con el backend de streaming existente."
+                },
+                "sessions": {
+                  "label": "Interacciones en tiempo real",
+                  "detail": "Desarrollé interfaces de chat y sesiones que respondían tanto a eventos WebSocket entrantes como a acciones directas del usuario."
+                },
+                "performance": {
+                  "label": "Comportamiento del navegador",
+                  "detail": "Trabajé en eficiencia de renderizado, gestión de eventos concurrentes, recuperación tras interrupciones de conexión y comportamiento coherente entre navegadores."
+                }
+              }
+            },
+            "leadership": {
+              "title": "Liderazgo técnico de un equipo distribuido",
+              "content": "Lideré un equipo frontend distribuido de aproximadamente diez ingenieros. Establecí convenciones técnicas, asigné responsabilidades sobre páginas, delegué tareas de implementación y revisé código. Coordiné con diseñadores e ingenieros backend para convertir requisitos en cambios compatibles tanto con el producto existente como con la nueva arquitectura frontend. Orienté a ingenieros y gestioné la planificación técnica para avanzar la migración mientras seguíamos desarrollando y manteniendo las funcionalidades activas del producto."
+            },
             "outcome": {
-              "content": "La modernización actualizó la arquitectura del frontend para búsqueda, vídeo, chat y sesiones privadas, preservando las funciones existentes."
+              "content": "Completé la migración frontend durante el proyecto, lanzando la aplicación modernizada incrementalmente a producción y manteniendo la compatibilidad con el producto existente."
             }
           }
         },
         "3": {
-          "kicker": "Información pública y encuestas",
-          "summary": "Un sitio web municipal que ayuda a los residentes a conocer los cambios urbanísticos propuestos y participar en el proceso.",
+          "kicker": "Información pública y participación comunitaria",
+          "summary": "Desarrollo personalizado de WordPress y liderazgo técnico para la actualización del Plan General de San Anselmo, con encuestas a residentes y dos años de mantenimiento en producción.",
           "sections": {
             "overview": {
-              "title": "Sitio web de planificación urbana de San Anselmo",
-              "content": "Un sitio WordPress para la actualización del Plan General de San Anselmo de 2025, que informa sobre cambios propuestos en infraestructuras, zonificación y espacios públicos. Incluye noticias del proyecto, iniciativas de sostenibilidad, mejoras del transporte y encuestas para recoger opiniones de la comunidad."
+              "title": "Un sitio web para la actualización del Plan General",
+              "content": "El sitio web de la actualización del Plan General de San Anselmo proporcionaba a los residentes información pública sobre cambios propuestos en infraestructura local, zonificación, transporte y espacios públicos. Reunía información urbanística, novedades del proyecto e iniciativas de sostenibilidad, con oportunidades de participación ciudadana. Lideré el desarrollo del sitio y su presentación adaptable, convirtiendo el diseño en una aplicación WordPress pública."
+            },
+            "theme": {
+              "title": "Tema WordPress personalizado y sistema de diseño",
+              "content": "Desarrollé un tema WordPress personalizado con plantillas reutilizables y un sistema de diseño compartido. Trabajé a partir de diseños de Figma suministrados por un diseñador, implementando diseños adaptables para distintos tipos de información urbanística. Las plantillas proporcionaban una estructura coherente para presentar contenido en diferentes páginas y tamaños de pantalla."
+            },
+            "contributions": {
+              "title": "Funcionalidades para el público",
+              "nodes": {
+                "surveys": {
+                  "label": "Participación ciudadana",
+                  "detail": "Implementé encuestas públicas y funciones de comentarios para que los residentes pudieran responder a la información urbanística del sitio."
+                },
+                "responsive": {
+                  "label": "Implementación del diseño",
+                  "detail": "Convertí los diseños suministrados en layouts WordPress adaptables, usando el sistema de diseño y las plantillas compartidas para mantener la coherencia."
+                }
+              }
+            },
+            "leadership": {
+              "title": "Liderazgo del equipo y responsabilidad del proyecto",
+              "content": "Recluté y lideré un equipo de desarrolladores encargado de implementar el sitio. Coordiné su trabajo en torno a los diseños, el tema personalizado y las funciones de participación pública. Gestioné el despliegue y mantuve el sitio en producción durante dos años tras el lanzamiento."
             }
           }
         },
         "4": {
           "kicker": "Desarrollo del sitio web de una agencia",
-          "summary": "Un sitio web de marketing mantenible para una agencia de diseño y desarrollo del área de la bahía de San Francisco.",
+          "summary": "Desarrollo integral de un sitio WordPress personalizado con diseños adaptables, SVG animados y herramientas de compilación frontend.",
           "sections": {
             "overview": {
-              "title": "Sitio web de Launch Brigade",
-              "content": "Launch Brigade es una agencia de diseño y desarrollo web del área de la bahía de San Francisco. Contribuí al desarrollo de su sitio adaptable, incluidos los diseños de páginas, la presentación del contenido y la implementación frontend."
+              "title": "Sitio web de una agencia de diseño y desarrollo",
+              "content": "Launch Brigade es una agencia de diseño y desarrollo web del área de la bahía de San Francisco. Asumí el desarrollo del sitio de la agencia, trabajando directamente con diseñadores para convertir sus diseños en páginas web adaptables. El proyecto combinó un tema WordPress personalizado para presentar contenido con funciones interactivas propias de la identidad visual del sitio."
+            },
+            "theme": {
+              "title": "Tema y patrones de diseño reutilizables",
+              "content": "Desarrollé plantillas WordPress reutilizables y un sistema de diseño compartido para organizar los layouts y estilos. Implementé un frontend adaptable basado en esas plantillas, ajustando la presentación a distintos tamaños de pantalla sin perder coherencia entre páginas."
+            },
+            "contributions": {
+              "title": "Implementación frontend",
+              "nodes": {
+                "animations": {
+                  "label": "Animación y SVG",
+                  "detail": "Desarrollé animaciones personalizadas, incluidos gráficos SVG animados, e implementé funciones interactivas en colaboración con los diseñadores."
+                },
+                "tooling": {
+                  "label": "Herramientas de compilación",
+                  "detail": "Establecí las herramientas de compilación frontend con Webpack e implementé la arquitectura de estilos en SCSS. Asumí la responsabilidad de estas herramientas, del tema y de la implementación frontend."
+                }
+              }
+            },
+            "ownership": {
+              "title": "Del desarrollo a producción",
+              "content": "Me responsabilicé de todo el proyecto, desde implementar los diseños y establecer las herramientas de compilación hasta desplegar el sitio WordPress. Continué con el mantenimiento en producción tras el despliegue."
             }
           }
         },
         "5": {
-          "kicker": "Exploración de análisis de estudios clínicos",
-          "summary": "Un prototipo de análisis basado en Pandas para consultar y visualizar datos de estudios clínicos.",
+          "kicker": "Análisis configurable de estudios clínicos",
+          "summary": "Una prueba de concepto para analizar costes de estudios clínicos, carga para pacientes y volúmenes de extracción de sangre mediante informes configurables.",
           "sections": {
             "overview": {
-              "title": "Prueba de concepto de panel de análisis de datos",
-              "content": "El panel de análisis de datos era una prueba de concepto basada en Pandas que utilizaba datos de Study Designer almacenados en un esquema en estrella para crear un microservicio analítico y un frontend. Permitía filtrar y analizar los datos desde una interfaz conectada al servicio de análisis."
+              "title": "Análisis de estudios clínicos",
+              "content": "El diseño de estudios clínicos implica evaluar tanto los requisitos científicos como las consecuencias prácticas del protocolo. Las métricas incluyen el volumen de sangre extraído a un paciente durante el estudio, el coste estimado de los procedimientos y la carga para los participantes. Diseñé y desarrollé un microservicio de análisis independiente para explorar cómo los datos existentes de Study Designer podían permitir análisis configurables de estas métricas."
+            },
+            "modeling": {
+              "title": "Modelado dimensional de datos",
+              "content": "Colaboré con otro ingeniero en el diseño de un esquema en estrella para datos de estudios clínicos. El modelo dimensional permitía analizar métricas desde diferentes aspectos del estudio, en lugar de depender de un informe predefinido para cada combinación de datos. Desarrollé la prueba de concepto de análisis en torno a ese modelo."
+            },
+            "reporting": {
+              "title": "Informes configurables y jerarquías de datos",
+              "content": "La interfaz de informes permitía seleccionar métricas y dimensiones, aplicar filtros, cambiar criterios de agrupación y ajustar la jerarquía de datos. El servicio de análisis debía soportar dinámicamente estas combinaciones, permitiendo cambiar el alcance y la estructura del análisis sin implementar un nuevo informe para cada configuración."
+            },
+            "systemDiagram": {
+              "title": "Flujo de datos analíticos",
+              "nodes": {
+                "interface": {
+                  "label": "Interfaz de informes",
+                  "detail": "Configurar informes"
+                },
+                "analytics": {
+                  "label": "Servicio de análisis",
+                  "detail": "Procesar solicitudes de informes"
+                },
+                "data": {
+                  "label": "Datos de origen",
+                  "detail": "Modelo dimensional"
+                }
+              }
+            },
+            "contributions": {
+              "title": "Implementación del servicio de análisis",
+              "nodes": {
+                "service": {
+                  "label": "Microservicio Flask",
+                  "detail": "Construí desde cero el servicio Python independiente, implementando las funciones de análisis consumidas por la interfaz de informes."
+                },
+                "processing": {
+                  "label": "Procesamiento de datos con Pandas",
+                  "detail": "Implementé uniones de conjuntos de datos, análisis estadístico, filtrado y agregación, transformando datos del estudio en resultados adecuados para visualizaciones frontend."
+                },
+                "configuration": {
+                  "label": "Análisis dinámico",
+                  "detail": "Implementé soporte para métricas, dimensiones, filtros, agrupaciones y jerarquías definidos por el usuario dentro del servicio de análisis."
+                }
+              }
+            },
+            "evaluation": {
+              "title": "Evaluación técnica",
+              "content": "La prueba de concepto también evaluó si una implementación de análisis personalizada era adecuada para los requisitos del producto a largo plazo. Evalué los requisitos de cómputo y memoria de los análisis configurables a la escala prevista, equilibrando la flexibilidad del enfoque con las exigencias de conjuntos de datos mayores."
+            },
+            "technicalDecisions": {
+              "title": "Decisiones técnicas",
+              "items": {
+                "customAnalytics": {
+                  "title": "Evaluación de una implementación de análisis personalizada",
+                  "constraint": "Permitir análisis configurables de estudios clínicos y evaluar si una implementación personalizada podía admitir la escala de datos prevista.",
+                  "approach": "Construir una prueba de concepto independiente con Flask y Pandas usando un modelo dimensional, y evaluar sus capacidades analíticas y requisitos de recursos.",
+                  "tradeoffs": "Una solución personalizada ofrecía configuración flexible de informes, pero requería evaluar el esfuerzo de desarrollo, la mantenibilidad y la escalabilidad.",
+                  "outcome": "Demostré el prototipo internamente y utilicé la evaluación de escalabilidad para fundamentar la decisión de no continuar con una solución de análisis totalmente personalizada."
+                }
+              }
+            },
+            "outcome": {
+              "content": "Demostré internamente el prototipo funcional. La evaluación de escalabilidad fundamentó la decisión de no continuar con una solución de análisis totalmente personalizada."
             }
           }
         },
         "6": {
           "kicker": "Autenticación específica por organización",
-          "summary": "Inicio de sesión único independiente del proveedor de identidad para organizaciones que utilizan sus propios servicios de autenticación.",
+          "summary": "Inicio de sesión único en producción para Study Designer con Azure AD B2C y federación con proveedores de identidad externos.",
           "sections": {
             "overview": {
-              "title": "Implementación de SSO B2C de Faro",
-              "content": "Implementación de inicio de sesión único para Study Designer independiente del proveedor de identidad. Permitía a las organizaciones autenticar usuarios con sus proveedores existentes mediante integraciones basadas en SAML u OAuth y acceder de forma autenticada a la API de la aplicación."
+              "title": "Federación de identidades para Study Designer",
+              "content": "Implementé inicio de sesión único para organizaciones con proveedores de identidad externos. El trabajo incluyó configurar la federación de identidades e integrar el acceso autenticado en la aplicación."
+            },
+            "federation": {
+              "title": "Integraciones OAuth y SAML",
+              "content": "Implementé integraciones mediante los protocolos estándar OAuth y SAML 2.0, permitiendo autenticación federada para usuarios de organizaciones."
+            },
+            "policies": {
+              "title": "Políticas personalizadas de Azure AD B2C",
+              "content": "Desarrollé y mantuve políticas de autenticación personalizadas utilizando herramientas estándar de configuración de identidad, adaptando la integración a distintos requisitos organizativos."
+            },
+            "systemDiagram": {
+              "title": "Federación de identidades",
+              "description": "Ilustración conceptual del inicio de sesión federado y el acceso a la aplicación.",
+              "nodes": {
+                "external": {
+                  "label": "Proveedores de identidad externos",
+                  "detail": "Inicio de sesión federado"
+                },
+                "organization": {
+                  "label": "Identidades organizativas",
+                  "detail": "Inicio de sesión empresarial"
+                },
+                "identity": {
+                  "label": "Federación de identidades",
+                  "detail": "Autenticación unificada"
+                },
+                "application": {
+                  "label": "Aplicación",
+                  "detail": "Acceso autenticado"
+                }
+              }
+            },
+            "contributions": {
+              "title": "Integración de aplicaciones",
+              "nodes": {
+                "identity": {
+                  "label": "Configuración de proveedores de identidad",
+                  "detail": "Configuré integraciones con proveedores externos mediante protocolos estándar de federación."
+                },
+                "provisioning": {
+                  "label": "Integración de identidades",
+                  "detail": "Integré identidades federadas con las funcionalidades de la aplicación."
+                },
+                "api": {
+                  "label": "Integración de aplicaciones",
+                  "detail": "Implementé acceso autenticado mediante mecanismos estándar de identidad."
+                }
+              }
+            },
+            "outcome": {
+              "content": "Desplegué en producción el inicio de sesión único, permitiendo a las organizaciones clientes autenticarse mediante sus proveedores de identidad existentes."
             }
           }
         },
         "7": {
-          "kicker": "Sitio web de una plataforma de inventario de automóviles",
-          "summary": "Un sitio de producto que explica cómo los datos y el aprendizaje automático ayudan a los concesionarios a decidir sobre su inventario.",
+          "kicker": "Sitio web de una plataforma de inventario de vehículos",
+          "summary": "Un sitio de producto que explica cómo los datos y el aprendizaje automático ayudan a los concesionarios a tomar decisiones sobre inventario.",
           "sections": {
             "overview": {
               "title": "Sitio web de LotLinx",
-              "content": "LotLinx es una plataforma de gestión de inventario automotriz basada en IA que utiliza aprendizaje automático y análisis de datos para ayudar a los concesionarios a optimizar la rotación del inventario y la rentabilidad. El sitio explica cómo utiliza datos sobre demanda del mercado, precios y consumidores para tomar decisiones de inventario."
+              "content": "LotLinx es una plataforma de gestión de inventario automovilístico impulsada por IA que utiliza aprendizaje automático y análisis de datos para ayudar a los concesionarios a optimizar la rotación de inventario y la rentabilidad. El sitio explica cómo la plataforma utiliza la demanda del mercado, los precios y los datos de consumidores para apoyar las decisiones de inventario."
             }
           }
         },
         "8": {
-          "kicker": "Geometría compleja en el navegador",
-          "summary": "Prototipo frontend para una plataforma en la nube centrada en modelos complejos de fabricación aditiva.",
+          "kicker": "Modelado 3D interactivo",
+          "summary": "Arquitectura frontend e interacción en navegador con estructuras reticulares complejas para un MVP de fabricación aditiva dirigido a inversores.",
           "sections": {
             "overview": {
-              "title": "MVP de Metafold 3D",
-              "content": "Metafold 3D es una plataforma en la nube para diseñar modelos 3D complejos optimizados para fabricación aditiva. Contribuí al prototipo frontend para visualizar e interactuar con geometrías complejas como estructuras reticulares ligeras."
+              "title": "Un prototipo de modelado 3D en el navegador",
+              "content": "Metafold 3D es un producto en la nube para diseñar geometrías complejas destinadas a fabricación aditiva, incluidas estructuras reticulares ligeras. Desarrollé la arquitectura frontend de un producto mínimo viable dirigido a inversores que permitía visualizar e interactuar con estas estructuras directamente en el navegador. El prototipo combinaba una interfaz React y TypeScript con Three.js y WebGL para visualización 3D interactiva."
+            },
+            "interaction": {
+              "title": "Exploración interactiva de modelos",
+              "content": "El frontend debía permitir tanto inspeccionar como modificar modelos. Implementé controles de cámara, selección y escalado de objetos, así como interfaces para realizar distintas operaciones sobre estructuras reticulares. El trabajo integró controles 3D interactivos con la interfaz de aplicación del prototipo."
+            },
+            "contributions": {
+              "title": "Implementación frontend",
+              "nodes": {
+                "architecture": {
+                  "label": "Arquitectura de aplicación",
+                  "detail": "Establecí la estructura frontend de React y TypeScript para el MVP."
+                },
+                "visualization": {
+                  "label": "Visualización 3D",
+                  "detail": "Integré Three.js y WebGL para mostrar estructuras reticulares complejas e interactuar con ellas en el navegador."
+                },
+                "controls": {
+                  "label": "Interacción con modelos",
+                  "detail": "Implementé controles de movimiento de cámara, selección, escalado y otras operaciones sobre modelos."
+                }
+              }
             }
           }
         },
         "9": {
-          "kicker": "Hacer que los datos de audiencias sean consultables",
-          "summary": "Funciones de búsqueda e informes que mantenían coherentes las consultas y los filtros entre la interfaz, los servicios backend y las exportaciones CSV.",
+          "kicker": "Facilitar la búsqueda de inteligencia de audiencias",
+          "summary": "Funciones de búsqueda e informes que mantenían consultas y filtros coherentes entre la UI, los servicios backend y las exportaciones CSV.",
           "sections": {
             "challenge": {
-              "eyebrow": "El desafío",
-              "title": "Los usuarios necesitaban búsquedas rápidas, coherentes y basadas en similitud en datos de audiencias y canales.",
-              "content": "Los anunciantes necesitaban buscar registros de audiencias y canales, aplicar filtros, consultar datos históricos y exportar resultados. El comportamiento de búsqueda debía ser coherente en los filtros, la paginación, los informes históricos y las exportaciones."
+              "eyebrow": "El reto",
+              "title": "Los usuarios necesitaban búsquedas rápidas y coherentes por similitud en datos de audiencias y canales.",
+              "content": "Los anunciantes necesitaban buscar registros de audiencias y canales, aplicar filtros, revisar datos históricos y exportar resultados. El comportamiento de búsqueda debía ser coherente entre filtrado, paginación, informes históricos y exportaciones."
             },
             "architecture": {
-              "title": "Un contrato de búsqueda común en toda la arquitectura",
+              "title": "Capacidades de búsqueda e informes",
               "nodes": {
                 "interface": {
                   "label": "Interfaz de búsqueda",
@@ -519,30 +785,52 @@
                 },
                 "api": {
                   "label": "Desarrollo de API",
-                  "detail": "Contratos de paginación y consultas"
+                  "detail": "Paginación y contratos de consulta"
                 },
                 "search": {
-                  "label": "Consulta de datos",
-                  "detail": "Datos históricos y búsqueda indexada"
+                  "label": "Recuperación de datos",
+                  "detail": "Datos históricos y descubrimiento indexado"
                 },
                 "exports": {
                   "label": "Informes y exportaciones",
-                  "detail": "Lecturas rápidas y CSV con los filtros aplicados"
+                  "detail": "Salida CSV que respeta los filtros"
+                }
+              }
+            },
+            "systemDiagram": {
+              "title": "Conceptos de búsqueda e informes",
+              "description": "Ilustración conceptual de búsqueda, exploración e informes.",
+              "nodes": {
+                "records": {
+                  "label": "Datos",
+                  "detail": "Normalizar, transformar y cargar datos"
+                },
+                "search": {
+                  "label": "Búsqueda",
+                  "detail": "Buscar entradas vectorizadas similares"
+                },
+                "interface": {
+                  "label": "Investigación",
+                  "detail": "Explorar contenido similar"
+                },
+                "exports": {
+                  "label": "Informes",
+                  "detail": "Exportar resultados para consumidores posteriores"
                 }
               }
             },
             "progression": {
-              "title": "Desarrollo de ingeniería",
+              "title": "Progresión del desarrollo",
               "steps": {
                 "discover": {
                   "label": "Descubrir",
-                  "title": "Definir el proceso de búsqueda de audiencias",
-                  "content": "Definí requisitos de búsqueda, filtrado, paginación, informes históricos y exportación para la investigación de anunciantes."
+                  "title": "Definir el flujo de trabajo de audiencias",
+                  "content": "Definí requisitos de búsqueda, filtrado, paginación, informes históricos y exportaciones para la investigación de anunciantes."
                 },
                 "connect": {
                   "label": "Conectar",
-                  "title": "Interfaz de búsqueda",
-                  "content": "Integró funciones de búsqueda e informes para ofrecer un comportamiento coherente."
+                  "title": "Integrar funciones de búsqueda",
+                  "content": "Desarrollé e integré funciones de búsqueda e informes para garantizar un comportamiento coherente de cara al usuario."
                 },
                 "interact": {
                   "label": "Interactuar",
@@ -551,62 +839,62 @@
                 },
                 "export": {
                   "label": "Exportar",
-                  "title": "Conservar los filtros de búsqueda en las exportaciones",
-                  "content": "Las exportaciones CSV en streaming utilizaban los parámetros de búsqueda y filtros activos de la interfaz."
+                  "title": "Conservar filtros de búsqueda en las exportaciones",
+                  "content": "Las exportaciones CSV en streaming utilizaban los parámetros activos de búsqueda y filtrado de la interfaz."
                 },
                 "validate": {
                   "label": "Validar",
-                  "title": "Probar la búsqueda, los filtros y las exportaciones",
-                  "content": "Verifiqué el comportamiento de la interfaz, las API, la infraestructura de búsqueda y los servicios de datos para obtener resultados coherentes."
+                  "title": "Probar búsquedas, filtros y exportaciones",
+                  "content": "Verifiqué el comportamiento entre la interfaz, los límites de API, la infraestructura de búsqueda y los servicios de datos para garantizar resultados coherentes en cada ruta."
                 }
               }
             },
             "outcome": {
-              "content": "Los usuarios podían buscar y analizar datos de audiencias y exportar resultados con los mismos parámetros de búsqueda y filtros activos."
+              "content": "Los usuarios podían buscar y analizar datos de audiencias y exportar resultados usando los mismos parámetros activos de búsqueda y filtrado."
             }
           }
         },
         "10": {
           "kicker": "Mantener fiables grandes volúmenes de datos contextuales",
-          "summary": "Sistema de ingesta para normalizar URL, clasificar metadatos y recuperarse de errores de procesamiento.",
+          "summary": "Un sistema de ingesta para normalizar URL, clasificar metadatos y recuperarse de fallos de procesamiento.",
           "sections": {
             "challenge": {
               "eyebrow": "El problema de fiabilidad",
-              "title": "Las URL inconsistentes dificultan relacionar y combinar datos",
-              "content": "Las URL duplicadas y los metadatos inconsistentes dificultaban encontrar registros coincidentes. El procesamiento asíncrono también necesitaba un seguimiento y recuperación fiables de los trabajos."
+              "title": "Las URL incoherentes dificultan relacionar y combinar datos",
+              "content": "Las URL duplicadas y los metadatos incoherentes dificultaban relacionar registros. El procesamiento asíncrono también requería seguimiento fiable de tareas y recuperación."
             },
             "pipeline": {
-              "title": "La canalización de datos contextuales",
+              "title": "Pipeline de contexto",
               "steps": {
                 "ingest": {
                   "label": "Ingerir",
                   "title": "Ingerir datos de páginas web, vídeos y canales",
-                  "content": "Ayudé a desarrollar herramientas para ingerir datos de páginas web, vídeos y canales para su procesamiento asíncrono."
+                  "content": "Contribuí a herramientas de ingesta de datos de páginas web, vídeos y canales para procesamiento asíncrono."
                 },
                 "normalize": {
                   "label": "Normalizar",
-                  "title": "Normalizar URL para encontrar coincidencias",
-                  "content": "Estandaricé formatos de URL y alias para poder relacionar registros que hacían referencia al mismo recurso."
+                  "title": "Normalizar URL para relacionarlas de forma coherente",
+                  "content": "Estandaricé formatos y alias de URL para relacionar registros que apuntaban al mismo recurso."
                 },
                 "dedupe": {
                   "label": "Deduplicar",
-                  "title": "Identificar duplicados y reducir procesamiento repetido",
-                  "content": "La deduplicación y la conciliación de alias redujeron el procesamiento redundante, conservando las relaciones entre URL alternativas y registros canónicos."
+                  "title": "Identificar duplicados y reducir el procesamiento repetido",
+                  "content": "Implementé deduplicación y normalización de datos para mejorar la coherencia de registros."
                 },
                 "classify": {
                   "label": "Clasificar",
                   "title": "Clasificar contenido normalizado",
-                  "content": "El procesamiento por lotes enviaba metadatos normalizados a servicios posteriores de clasificación."
+                  "content": "Contribuí a la clasificación de metadatos como parte del procesamiento de datos."
                 },
                 "persist": {
-                  "label": "Guardar",
-                  "title": "Guardar metadatos y estado del procesamiento",
-                  "content": "Mejoró el almacenamiento y la coherencia de los datos."
+                  "label": "Persistir",
+                  "title": "Persistir metadatos y estado de procesamiento",
+                  "content": "Mejoré el almacenamiento de metadatos y la coherencia de datos."
                 },
                 "recover": {
                   "label": "Recuperar",
                   "title": "Facilitar el diagnóstico de fallos",
-                  "content": "Mejoró la fiabilidad del procesamiento y el diagnóstico de errores."
+                  "content": "Mejoré la fiabilidad del procesamiento y el diagnóstico operativo."
                 }
               }
             },
@@ -615,54 +903,94 @@
               "nodes": {
                 "urls": {
                   "label": "Normalización de URL",
-                  "detail": "Normalización, alias, análisis y alternativas"
+                  "detail": "Normalización y correspondencia de registros"
                 },
                 "services": {
                   "label": "Procesamiento de datos",
-                  "detail": "Procesamiento por lotes y almacenamiento de metadatos"
+                  "detail": "Procesamiento por lotes y persistencia de metadatos"
                 },
                 "serverless": {
-                  "label": "Procesamiento de datos",
-                  "detail": "Procesamiento asíncrono"
+                  "label": "Procesamiento en la nube",
+                  "detail": "Cargas de trabajo asíncronas"
                 },
                 "diagnostics": {
-                  "label": "Supervisión operativa",
-                  "detail": "Registros, supervisión e investigación de errores"
+                  "label": "Observabilidad",
+                  "detail": "Registro, monitorización e investigación de fallos"
+                }
+              }
+            },
+            "systemDiagram": {
+              "title": "Pipeline de procesamiento de datos",
+              "description": "Vista conceptual de recuperación, procesamiento, almacenamiento y acceso a datos.",
+              "nodes": {
+                "retrieval": {
+                  "label": "Recuperación de datos",
+                  "detail": "Recuperar registros de origen"
+                },
+                "etl": {
+                  "label": "ETL",
+                  "detail": "Transformar y normalizar datos"
+                },
+                "persist": {
+                  "label": "Persistencia",
+                  "detail": "Almacenar registros procesados"
+                },
+                "api": {
+                  "label": "API",
+                  "detail": "Proporcionar acceso a datos"
                 }
               }
             },
             "outcome": {
-              "content": "Las herramientas permitieron identificar y gestionar registros duplicados, reutilizar metadatos procesados y recuperarse de trabajos de ingesta fallidos."
+              "content": "Las herramientas permitían identificar y gestionar registros duplicados, reutilizar metadatos procesados y recuperarse de tareas de ingesta fallidas."
             }
           }
         },
         "11": {
-          "kicker": "Integración de datos publicitarios fragmentados",
-          "summary": "Búsqueda de anunciantes, conciliación de entidades, asignación de informes y exportaciones de plataformas publicitarias externas.",
+          "kicker": "Conectar datos publicitarios fragmentados",
+          "summary": "Búsqueda de anunciantes, correspondencia de entidades, mapeos de informes y exportaciones entre plataformas publicitarias externas.",
           "sections": {
             "challenge": {
               "eyebrow": "La brecha de integración",
-              "title": "Distintas plataformas describían de forma diferente a una misma empresa",
-              "content": "Las plataformas publicitarias externas utilizan distintos identificadores, estructuras de informes y convenciones de nombres. Los usuarios necesitan una búsqueda y unos informes coherentes."
+              "title": "Diferentes plataformas describían la misma empresa de forma distinta",
+              "content": "Las plataformas publicitarias externas utilizan identificadores, estructuras de informes y convenciones de nombres diferentes. Los usuarios necesitaban una forma coherente de encontrar anunciantes, distinguir registros duplicados, mapear emplazamientos y recuperar datos de informes."
             },
             "architecture": {
-              "title": "Conciliar antes de presentar",
+              "title": "Reconciliar antes de presentar",
               "nodes": {
                 "platforms": {
                   "label": "Plataformas externas",
-                  "detail": "Plataformas publicitarias externas"
+                  "detail": "Fuentes de datos publicitarios"
                 },
                 "resolution": {
                   "label": "Resolución de entidades",
-                  "detail": "Selecciones identificadas por origen y diferenciación de duplicados"
+                  "detail": "Selecciones identificadas por origen y desambiguación de duplicados"
                 },
                 "pipelines": {
-                  "label": "Canalizaciones de datos",
-                  "detail": "Procesamiento de datos"
+                  "label": "Pipelines de datos",
+                  "detail": "Transformación de datos e informes"
                 },
                 "workflows": {
-                  "label": "Funciones del producto",
-                  "detail": "Búsqueda, galerías, asignaciones y exportaciones CSV"
+                  "label": "Flujos de producto",
+                  "detail": "Búsqueda, galerías, mapeos y exportaciones CSV"
+                }
+              }
+            },
+            "systemDiagram": {
+              "title": "Integración de datos publicitarios",
+              "description": "Ilustración conceptual de integración de datos de fuentes externas.",
+              "nodes": {
+                "sources": {
+                  "label": "Proveedores de datos publicitarios",
+                  "detail": "Registros de origen"
+                },
+                "integration": {
+                  "label": "Integración de datos",
+                  "detail": "Correspondencia de entidades"
+                },
+                "workflows": {
+                  "label": "Flujos de informes",
+                  "detail": "Búsqueda y exportaciones"
                 }
               }
             },
@@ -672,32 +1000,32 @@
                 "connect": {
                   "label": "Conectar",
                   "title": "Integrar sistemas publicitarios externos",
-                  "content": "Desarrolló búsquedas de anunciantes y entidades de informes en fuentes de datos externas."
+                  "content": "Desarrollé búsquedas de anunciantes y entidades de informes entre fuentes externas de datos publicitarios."
                 },
                 "reconcile": {
-                  "label": "Conciliar",
+                  "label": "Reconciliar",
                   "title": "Resolver diferencias entre entidades",
-                  "content": "Conservé los identificadores de anunciantes asociados a sus plataformas de origen y distinguí registros con nombres idénticos."
+                  "content": "Mantuve los identificadores de anunciantes asociados a sus plataformas de origen, distinguiendo registros con nombres idénticos."
                 },
                 "sync": {
                   "label": "Sincronizar",
-                  "title": "Coordinar los datos de informes",
-                  "content": "Mejoró las transformaciones de datos y las funciones de informes."
+                  "title": "Coordinar datos de informes",
+                  "content": "Mejoré las transformaciones de datos y las funciones de informes."
                 },
                 "present": {
                   "label": "Presentar",
-                  "title": "Crear interfaces de búsqueda, asignación y exportación",
-                  "content": "Los resultados de búsqueda, galerías, asignaciones y exportaciones ofrecían una interfaz común para los datos de ambas plataformas."
+                  "title": "Construir interfaces de búsqueda, mapeo y exportación",
+                  "content": "Los resultados de búsqueda, galerías, mapeos y exportaciones proporcionaban una interfaz común para datos de múltiples fuentes."
                 }
               }
             },
             "outcome": {
-              "content": "Estas herramientas facilitaron encontrar anunciantes y seleccionar información de segmentación, conservando los identificadores de cada plataforma y los datos de informes asociados."
+              "content": "Las herramientas resultantes facilitaron explorar entidades publicitarias y seleccionar información de segmentación, conservando los identificadores originales de plataforma y los datos de informes asociados."
             }
           }
         },
         "12": {
-          "kicker": "Mejorar la fiabilidad de una plataforma con múltiples servicios",
+          "kicker": "Mejorar la fiabilidad de una plataforma multiservicio",
           "summary": "Trabajo de infraestructura, pruebas, observabilidad y lanzamientos entre repositorios para una plataforma publicitaria en producción.",
           "sections": {
             "architecture": {
@@ -705,19 +1033,19 @@
               "nodes": {
                 "frontend": {
                   "label": "Frontend",
-                  "detail": "Amplió la cobertura de pruebas y mejoró la infraestructura."
+                  "detail": "Cobertura de Cypress y cobertura inicial de Playwright"
                 },
                 "apis": {
                   "label": "API de aplicación",
-                  "detail": "Desarrollo de API"
+                  "detail": "Contratos de API y mejoras de configuración de servicios"
                 },
                 "pipelines": {
                   "label": "Procesamiento de datos",
-                  "detail": "Procesamiento de datos"
+                  "detail": "Mejoras de ETL e informes"
                 },
                 "infrastructure": {
-                  "label": "Infraestructura AWS",
-                  "detail": "Supervisión operativa"
+                  "label": "Infraestructura en la nube",
+                  "detail": "Herramientas operativas y monitorización"
                 }
               }
             },
@@ -726,39 +1054,39 @@
               "steps": {
                 "identify": {
                   "label": "Identificar",
-                  "title": "Investigar problemas entre servicios",
-                  "content": "Investigó problemas de producción en las capas de aplicación e infraestructura."
+                  "title": "Rastrear problemas entre servicios",
+                  "content": "Investigué incidencias de producción en capas de aplicación e infraestructura."
                 },
                 "improve": {
                   "label": "Mejorar",
-                  "title": "Reforzar las pruebas y la infraestructura",
-                  "content": "Amplió la cobertura de pruebas y mejoró la infraestructura."
+                  "title": "Reforzar pruebas e infraestructura",
+                  "content": "Amplié la cobertura de Cypress, introduje pruebas Playwright y contribuí a mejoras de infraestructura y configuración."
                 },
                 "release": {
-                  "label": "Publicar",
-                  "title": "Coordinar lanzamientos entre repositorios",
-                  "content": "Coordiné cambios de código relacionados, actualizaciones de seguridad de frameworks y lanzamientos en varios repositorios."
+                  "label": "Lanzar",
+                  "title": "Coordinar la entrega entre repositorios",
+                  "content": "Coordiné cambios de código relacionados, actualizaciones de seguridad de frameworks y lanzamientos en múltiples repositorios."
                 },
                 "monitor": {
-                  "label": "Supervisar",
-                  "title": "Supervisar producción e investigar errores",
-                  "content": "Investigó problemas de producción en las capas de aplicación e infraestructura."
+                  "label": "Monitorizar",
+                  "title": "Monitorizar producción e investigar fallos",
+                  "content": "Utilicé monitorización operativa y comprobaciones posteriores al lanzamiento para investigar incidencias de producción."
                 }
               }
             },
             "outcome": {
-              "content": "El trabajo incluyó ampliar la cobertura de pruebas, mejorar el procesamiento sin servidor, actualizar la seguridad de frameworks, corregir configuraciones de servicios, sincronizar ETL y coordinar lanzamientos."
+              "content": "El trabajo incluyó ampliación de cobertura de pruebas, mejoras de infraestructura, actualizaciones de frameworks, mejoras de procesamiento de datos y lanzamientos coordinados."
             }
           }
         },
         "13": {
-          "kicker": "Crear interfaces coherentes en un producto complejo",
-          "summary": "Componentes React compartidos, tokens de diseño semánticos y gestión coherente del estado de interfaz basado en API.",
+          "kicker": "Construir interfaces coherentes para un producto complejo",
+          "summary": "Componentes React compartidos, tokens de diseño semánticos y gestión coherente del comportamiento de UI impulsado por API.",
           "sections": {
             "challenge": {
-              "eyebrow": "El desafío del producto",
-              "title": "Las funciones analíticas necesitaban componentes y comportamiento de interfaz coherentes",
-              "content": "Los paneles, tablas, galerías y herramientas de búsqueda evolucionaban junto con nuevos conjuntos de datos y funciones. La interfaz necesitaba componentes reutilizables que estandarizaran su comportamiento."
+              "eyebrow": "El reto del producto",
+              "title": "Las funcionalidades analíticas necesitaban componentes y comportamientos de UI coherentes",
+              "content": "Los paneles, tablas, galerías y herramientas de búsqueda evolucionaban junto con nuevos conjuntos de datos y flujos. La interfaz necesitaba componentes reutilizables que estandarizaran el comportamiento entre funcionalidades."
             },
             "architecture": {
               "title": "Componentes compartidos y tokens de diseño",
@@ -781,51 +1109,73 @@
                 }
               }
             },
+            "systemDiagram": {
+              "title": "Arquitectura de interfaz compartida",
+              "description": "Relación entre tokens de diseño, componentes reutilizables, datos de aplicación e interfaces de producto.",
+              "nodes": {
+                "tokens": {
+                  "label": "Sistema de diseño",
+                  "detail": "Reglas visuales compartidas"
+                },
+                "api": {
+                  "label": "Datos de aplicación",
+                  "detail": "Respuestas de API y estado frontend"
+                },
+                "components": {
+                  "label": "Componentes reutilizables",
+                  "detail": "Patrones de interacción reutilizables"
+                },
+                "interfaces": {
+                  "label": "Interfaces de producto",
+                  "detail": "Paneles, tablas, galerías y búsqueda"
+                }
+              }
+            },
             "progression": {
-              "title": "Desarrollo del sistema de diseño",
+              "title": "Evolución del sistema de diseño",
               "steps": {
                 "audit": {
                   "label": "Auditar",
-                  "title": "Identificar problemas de UX repetidos",
-                  "content": "Detecté inconsistencias en paneles, tablas, galerías, búsqueda, filtros y estados de carga."
+                  "title": "Detectar problemas de UX repetidos",
+                  "content": "Identifiqué incoherencias en paneles, tablas, galerías, búsquedas, filtros y estados de carga."
                 },
                 "systemize": {
                   "label": "Sistematizar",
-                  "title": "Crear patrones de interfaz reutilizables",
-                  "content": "Los tokens semánticos, las variantes de Material UI y los componentes React compartidos reemplazaron implementaciones inconsistentes."
+                  "title": "Construir patrones de interfaz reutilizables",
+                  "content": "Los tokens semánticos, las variantes de Material UI y los componentes React compartidos sustituyeron implementaciones incoherentes."
                 },
                 "integrate": {
                   "label": "Integrar",
-                  "title": "Integrar consumidores con las API de la aplicación",
-                  "content": "Implementé la gestión del estado de componentes para respuestas de API, paginación, autocompletado y exportaciones."
+                  "title": "Integrar consumidores con API de aplicación",
+                  "content": "Implementé la gestión de estado de componentes para respuestas de API, paginación, autocompletado y exportaciones."
                 },
                 "validate": {
                   "label": "Validar",
-                  "title": "Probar la funcionalidad de la interfaz",
-                  "content": "La cobertura con Jest, Cypress y Playwright verificó rutas autenticadas y redujo las regresiones."
+                  "title": "Probar las funcionalidades de UI",
+                  "content": "Desarrollé pruebas Jest, Cypress y Playwright para verificar el comportamiento de la aplicación."
                 }
               }
             },
             "outcome": {
-              "content": "Los componentes React y patrones de interfaz compartidos redujeron implementaciones duplicadas y estandarizaron las interfaces de búsqueda, filtrado e informes."
+              "content": "Los componentes React compartidos y los patrones de UI redujeron implementaciones duplicadas y estandarizaron las interfaces de búsqueda, filtrado e informes."
             }
           }
         }
       },
       "description": {
-        "1": "Funciones de diseño de estudios clínicos, procesos de colaboración, integraciones de servicios y mejoras de despliegue para un producto sanitario",
-        "2": "Modernización del frontend y funciones en tiempo real para vídeo, chat, búsqueda y sesiones de Cams",
-        "3": "Desarrollo de un sitio de planificación urbana con información pública y encuestas vecinales",
-        "4": "Desarrollo web adaptable, diseño de páginas y organización de contenido para una agencia de diseño de la bahía de San Francisco",
-        "5": "Prueba de concepto analítica con informes filtrables basados en datos de estudios clínicos",
-        "6": "SSO independiente del proveedor de identidad para satisfacer los requisitos de autenticación de cada organización",
-        "7": "Implementación de un sitio de marketing para una plataforma de inventario automotriz con IA",
-        "8": "Prototipo frontend para visualizar estructuras reticulares complejas en un producto de modelado geométrico",
-        "9": "Mejoras de búsqueda, filtrado, análisis y exportación para encontrar audiencias y canales más rápido y con mayor fiabilidad",
-        "10": "Normalización de URL, procesamiento de metadatos, detección de duplicados y recuperación de trabajos asíncronos de ingesta",
-        "11": "Búsqueda de entidades, controles de campañas, informes y exportaciones que integraron datos de operaciones publicitarias",
-        "12": "Mejoras de pruebas, infraestructura, observabilidad, seguridad y lanzamientos que redujeron los riesgos de la plataforma",
-        "13": "Componentes React reutilizables, actualizaciones del sistema de diseño y mejoras de búsqueda, filtrado, paneles e interacciones de interfaz"
+        "1": "Funcionalidades full-stack para diseño de estudios clínicos, interfaces reactivas, modelado PostgreSQL, pruebas y flujos de despliegue",
+        "2": "Arquitectura frontend, liderazgo técnico, migración incremental a React y Next.js, vídeo en directo y desarrollo de sesiones en tiempo real",
+        "3": "Tema WordPress personalizado, encuestas públicas, diseño adaptable y liderazgo técnico para un sitio de planificación municipal",
+        "4": "Desarrollo WordPress personalizado, animaciones SVG, layouts adaptables y herramientas de compilación Webpack/SCSS para una agencia de diseño",
+        "5": "Servicio independiente de análisis con Flask y Pandas para informes configurables de estudios clínicos y evaluación de escalabilidad",
+        "6": "Federación de identidades Azure AD B2C, políticas XML de autenticación personalizadas, integraciones SAML y OAuth, aprovisionamiento de cuentas y autenticación de API",
+        "7": "Implementación de un sitio de marketing para un producto de inventario automovilístico con IA",
+        "8": "Arquitectura frontend React y Three.js, visualización WebGL y operaciones interactivas sobre estructuras reticulares",
+        "9": "Mejoras de búsqueda, filtrado, análisis y exportación que agilizaron y aumentaron la fiabilidad del descubrimiento de audiencias y canales",
+        "10": "Normalización de URL, procesamiento de metadatos, detección de duplicados y herramientas de recuperación de tareas de ingesta asíncrona",
+        "11": "Flujos de informes, búsqueda de entidades, control de campañas y exportación que conectaron datos de operaciones publicitarias",
+        "12": "Mejoras de pruebas, infraestructura, observabilidad, seguridad y lanzamientos que redujeron el riesgo de plataforma",
+        "13": "Componentes React reutilizables, actualizaciones del sistema de diseño y mejoras de búsqueda, filtrado, paneles e interacciones de UI"
       }
     }
   }

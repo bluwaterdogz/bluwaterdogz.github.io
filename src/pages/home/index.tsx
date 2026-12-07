@@ -6,7 +6,7 @@ import { LeadershipSection } from "@components/home/leadership-section";
 export const HomePage = () => {
   return (
     <main>
-      <HeroSection imgUrl="/images/home/portrait_small.png"/>
+      <HeroSection />
       <AboutSection />
       <ExperienceSection />
       <LeadershipSection />

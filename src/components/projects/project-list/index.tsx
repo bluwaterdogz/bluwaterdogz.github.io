@@ -10,6 +10,7 @@ import { PageHeading } from "@components/common/page-heading";
 import { githubProfileUrl } from "@service/consts";
 import { ProjectCollection } from "./project-collection";
 import { useProjectFilters } from "./use-project-filters";
+import { ParallaxLayer } from "@components/common/parallax-layer";
 
 export const ProjectList = () => {
   const { filters, setEmployer, setSearchTerm, setSkills } =
@@ -45,17 +46,18 @@ export const ProjectList = () => {
   return (
     <>
       <div className={styles.header}>
-        <PositionedPolyhedron
-          className={styles.headerPolyhedron}
-          placement={{ top: 0, right: 0, width: "38%", height: "300px" }}
-          style={{ transform: "scaleX(1.5)" }}
-          vertexCount={18}
-          initialSpinSpeed={0.06}
-          objectOpacity={0.585}
-          glowIntensity={0.39}
-          depthContrast={1.3}
-          fillRatio={0.9}
-        />
+        <ParallaxLayer className={styles.headerPolyhedron} speed="fast">
+          <PositionedPolyhedron
+            placement={{ top: 0, left: 0, width: "100%", height: "100%" }}
+            style={{ transform: "scaleX(1.5)" }}
+            vertexCount={18}
+            initialSpinSpeed={0.06}
+            objectOpacity={0.585}
+            glowIntensity={0.39}
+            depthContrast={1.3}
+            fillRatio={0.9}
+          />
+        </ParallaxLayer>
         <PageHeading
           className={styles.introduction}
           description={t("projects.introduction")}

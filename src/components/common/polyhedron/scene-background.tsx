@@ -32,6 +32,8 @@ export type PolyhedraBackgroundProps = {
   style?: CSSProperties;
 
   objectCount?: number;
+  /** Number of objects guaranteed to use the upper half of the size range. */
+  largeObjectCount?: number;
 
   minSize?: number;
   maxSize?: number;
@@ -73,6 +75,7 @@ type PointerState = {
 
 type InternalConfig = {
   objectCount: number;
+  largeObjectCount: number;
 
   minSize: number;
   maxSize: number;
@@ -148,11 +151,13 @@ class Polyhedron {
   constructor(
     width: number,
     height: number,
-    private config: InternalConfig
+    private config: InternalConfig,
+    minSize = config.minSize,
+    maxSize = config.maxSize,
   ) {
     this.geometry = createConvexGeometry();
     this.glowNodes = this.geometry.vertices.map(() => Math.random());
-    this.size = random(config.minSize, config.maxSize);
+    this.size = random(minSize, maxSize);
 
     const safeWidth = Math.max(this.size, width - this.size);
     const safeHeight = Math.max(this.size, height - this.size);
@@ -551,6 +556,7 @@ export function PolyhedraBackground({
   style,
 
   objectCount = 7,
+  largeObjectCount = 0,
 
   minSize = 70,
   maxSize = 120,
@@ -609,6 +615,7 @@ export function PolyhedraBackground({
 
     const config: InternalConfig = {
       objectCount: clamp(Math.floor(objectCount), 0, 24),
+      largeObjectCount: clamp(Math.floor(largeObjectCount), 0, Math.floor(objectCount)),
 
       minSize,
       maxSize,
@@ -712,9 +719,12 @@ export function PolyhedraBackground({
     const createObjects = () => {
       if (!drawable) return;
       const positionedObjects: Polyhedron[] = [];
+      const largeSizeFloor = mix(config.minSize, config.maxSize, 0.55);
       for (let index = 0; index < config.objectCount; index++) {
         // Generate exactly one geometry per object; only retry position.
-        const candidate = new Polyhedron(width, height, config);
+        const candidate = index < config.largeObjectCount
+          ? new Polyhedron(width, height, config, largeSizeFloor, config.maxSize)
+          : new Polyhedron(width, height, config, config.minSize, largeSizeFloor);
         candidate.glowSeed = (index + random(0, 0.35)) / Math.max(1, config.objectCount);
         candidate.depth = mix(-160, 160, config.objectCount > 1 ? index / (config.objectCount - 1) : 0.5) + random(-15, 15);
         let bestX = candidate.x, bestY = candidate.y;
@@ -901,6 +911,7 @@ export function PolyhedraBackground({
     };
   }, [
     objectCount,
+    largeObjectCount,
     minSize,
     maxSize,
     baseColor.r, baseColor.g, baseColor.b,

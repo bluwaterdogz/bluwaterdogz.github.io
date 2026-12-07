@@ -58,9 +58,12 @@ $image-offset: clamp($space * 3, 6vw, $space * 9);
       margin-right: -$space * 2;
       max-height: none;
       max-width: none;
-      object-fit: cover;
-      object-position: top center;
       width: 80vw;
+
+      img {
+        object-fit: cover;
+        object-position: top center;
+      }
     }
 
     .content h1 {

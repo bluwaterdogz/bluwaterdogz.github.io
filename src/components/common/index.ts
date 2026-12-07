@@ -16,6 +16,7 @@ export { Badge } from "./badge";
 export { Timeline, type TimelineItem } from "./timeline";
 export { PageBackground } from "./page-background";
 export { PageEnder } from "./page-ender";
+export { ParallaxLayer } from "./parallax-layer";
 export { InteractivePolyhedron, type InteractivePolyhedronProps } from "./polyhedron/interactive-polyhedron";
 export { PolyhedraBackground, type PolyhedraBackgroundProps } from "./polyhedron/scene-background";
 export { PositionedPolyhedron } from "./polyhedron/positioned-polyhedron";

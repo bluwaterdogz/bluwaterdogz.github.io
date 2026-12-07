@@ -52,17 +52,20 @@
 
 .portrait {
   align-self: end;
-  flex: 0 1 48%;
-  height: 96vh;
-  max-height: 980px;
-  max-width: 48%;
-  min-width: 0;
-  object-fit: contain;
-  object-position: bottom right;
+  aspect-ratio: 745 / 937;
+  flex: 0 0 auto;
+  height: min(96vh, 980px);
   order: 2;
   pointer-events: none;
-  width: auto;
   z-index: 1;
+
+  img {
+    display: block;
+    height: 100%;
+    object-fit: contain;
+    object-position: bottom right;
+    width: 100%;
+  }
 }
 
 .topBar {
@@ -135,11 +138,18 @@
 
 @media (max-width: $medium-screen) {
   .topBar { display: none; }
+  .container { padding-inline: $space * 5; }
+}
 
-  .container {
-    padding-inline: $space * 5;
+@media (min-width: #{$small-screen + 1px}) and (max-width: 1400px) {
+  .container { justify-content: flex-start; }
+
+  .portrait {
+    bottom: 0;
+    height: 88vh;
+    position: absolute;
+    right: 0;
   }
-  .content { max-width: $content-width-expanded; }
 }
 
 @media (max-height: 760px) and (min-width: 901px) {

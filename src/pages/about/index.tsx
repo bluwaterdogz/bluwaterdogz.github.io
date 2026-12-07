@@ -45,7 +45,10 @@ export const AboutPage = () => {
             </a>
           </PageHeading>
           <div className={styles.portrait}>
-            <img alt={t("about.portraitAlt")} src="/images/about/prof3.png" />
+          <picture>
+            <source  type="image/webp" className={styles.portrait} srcSet={"/images/about/prof3.webp"} />
+            <img src={"/images/about/prof3.png"} alt={t("about.portraitAlt")}/>
+          </picture>
           </div>
         </section>
 

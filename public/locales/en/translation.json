@@ -802,20 +802,20 @@
               "description": "Conceptual illustration of search, exploration and reporting.",
               "nodes": {
                 "records": {
-                  "label": "Source data",
-                  "detail": "Queryable records"
+                  "label": "Data",
+                  "detail": "Normalize, transform, and load data"
                 },
                 "search": {
                   "label": "Search",
-                  "detail": "Find relevant records"
+                  "detail": "Search through similar vectorized entries"
                 },
                 "interface": {
-                  "label": "Research interface",
-                  "detail": "Explore results"
+                  "label": "Research",
+                  "detail": "Explore similar content"
                 },
                 "exports": {
                   "label": "Reporting",
-                  "detail": "Export results"
+                  "detail": "Export results for downstream consumers"
                 }
               }
             },

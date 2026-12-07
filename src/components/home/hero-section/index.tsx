@@ -32,13 +32,15 @@ interface HeroSectionProps {
   blobBackground?: BlobBackgroundConfig;
   geometricBackground?: GeometricBackgroundConfig;
   imgUrl?: string;
+  fallbackImgUrl?: string;
 }
 
 export const HeroSection = (props: HeroSectionProps) => {
   const {
     blobBackground = {},
     geometricBackground = {},
-    imgUrl = "/images/home/portrait_small.png",
+    imgUrl = "/images/home/portrait_small.webp",
+    fallbackImgUrl = "/images/home/portrait_small.png",
   } = props;
   const { t } = useTranslation();
   const theme = useThemeStore((state) => state.theme);
@@ -53,7 +55,7 @@ export const HeroSection = (props: HeroSectionProps) => {
   const {
     maxShapeSize = 320,
     minShapeSize = 70,
-    shapeCount = 6,
+    shapeCount = 5,
   } = geometricBackground;
 
 
@@ -83,6 +85,7 @@ export const HeroSection = (props: HeroSectionProps) => {
           ] : [canvasColors.white]}
           maxSize={maxShapeSize}
           minSize={minShapeSize}
+          largeObjectCount={2}
           objectCount={shapeCount}
         />
       </div>
@@ -90,7 +93,10 @@ export const HeroSection = (props: HeroSectionProps) => {
         <Lang className={styles.languageDropdown} />
       </div>
       <div className={styles.container}>
-        <img alt="" className={styles.portrait} src={imgUrl} />
+        <picture className={styles.portrait}>
+          <source type="image/webp" srcSet={imgUrl} />
+          <img alt="" src={fallbackImgUrl} />
+        </picture>
         <div className={styles.content}>
           <h1>
             <span className={styles.desktopHeadline}>

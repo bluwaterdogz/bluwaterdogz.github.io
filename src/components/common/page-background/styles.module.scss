@@ -1,5 +1,6 @@
 @use "../../../styles/gradients" as *;
 .clip { position: absolute; inset: 0; overflow: clip; pointer-events: none; z-index: -1; }
+.parallax { position: absolute; inset: 0; }
 .mesh {
   height: min(200svh, 1920px);
   inset: 0 0 auto;

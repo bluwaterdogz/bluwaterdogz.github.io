@@ -1,97 +1,97 @@
 {
   "common": {
-    "noneFound": "未找到"
+    "noneFound": "未找到结果"
   },
   "placeholder": {
-    "comingSoon": "即将推出..."
+    "comingSoon": "敬请期待……"
   },
   "home": {
-    "header": "<span>你好<br />我是Brian Velasquez，<br /><em>高级软件<br />工程师。</em></span>",
+    "header": "<span>你好<br /> 我是 Brian Velasquez，<br /><em>高级软件<br />工程师。</em></span>",
     "heroEyebrow": "高级软件工程师",
     "heroBrand": "brian velasquez",
-    "heroHeadlineStart": "构建",
+    "heroHeadlineStart": "打造系统",
     "heroHeadlineAccent": "支撑",
-    "heroHeadlineEnd": "优秀产品的系统。",
-    "heroHeadlineCompact": "<start>构建支撑</start><end><accent>优秀</accent>产品的系统。</end>",
-    "heroHeadlineDark": "<start>构建</start><phrase><accent>支撑</accent></phrase><end>优秀产品的系统<dot>。</dot></end>",
-    "heroPrimaryCta": "看看我的作品",
-    "heroSecondaryCta": "联系我们",
-    "heroSkillsLabel": "特色技能",
-    "heroName": "I'm Brian Velasquez,",
+    "heroHeadlineEnd": "卓越的产品。",
+    "heroHeadlineCompact": "<start>打造系统</start><phrase>支撑<accent>卓越的</accent></phrase><end>产品。</end>",
+    "heroHeadlineDark": "<start>打造系统</start><phrase><accent>支撑</accent></phrase><end>卓越的产品<dot>。</dot></end>",
+    "heroPrimaryCta": "查看我的作品",
+    "heroSecondaryCta": "联系我",
+    "heroSkillsLabel": "核心技能",
+    "heroName": "我是 Brian Velasquez，",
     "heroRole": "高级软件工程师。",
-    "heroIntroduction": "我是 Brian。我构建直观的界面、可靠的 APIs 和数据密集型平台，从第一个原型到大规模生产。",
-    "switchBackground": "切换英雄背景",
+    "heroIntroduction": "我是 Brian。我构建直观的界面、可靠的 API 和数据密集型平台，涵盖从最初原型到大规模生产环境的全过程。",
+    "switchBackground": "切换首页背景",
     "backgrounds": {
-      "type1": "1型",
+      "type1": "类型 1",
       "type2": "类型 2"
     },
     "aboutHeader": "我是谁？",
-    "aboutLead": "我是一名全栈软件工程师，拥有扎实的前端开发基础，并具备构建支撑复杂产品的系统的经验。",
-    "about": "我的工作涵盖搜索、数据分析、数据处理、API 和用户界面，涉及广告技术、医疗健康和面向消费者的平台。我也曾主导前端现代化改造，与不同团队协作改进系统架构、解决复杂的技术问题，并交付可靠、可扩展且易于使用的软件。",
-    "aboutEyebrow": "关于我",
-    "aboutTitle": "软件工程和技术领导力",
-    "aboutLink": "关于我的更多信息",
+    "aboutLead": "我是一名全栈软件工程师，拥有扎实的前端开发基础，并具有构建复杂产品背后系统的经验。",
+    "about": "我的工作涵盖广告技术、医疗健康和消费者平台中的搜索、分析、数据处理、API 和用户界面。我也曾主导前端现代化改造，跨团队协作，改善架构、解决复杂技术问题，交付可靠、可扩展且易用的软件。",
+    "aboutEyebrow": "关于",
+    "aboutTitle": "软件工程与技术领导力",
+    "aboutLink": "更多关于我",
     "features": {
-      "experience": "多年经验",
-      "projects": "项目已部署",
+      "experience": "从业年限",
+      "projects": "已部署项目",
       "international": "国际项目",
-      "collaboration": "合作",
-      "focus": "重点",
+      "collaboration": "协作",
+      "focus": "专注方向",
       "performance": "性能、可扩展性、用户体验"
     },
-    "section1Title": "经验丰富",
-    "section1Content1": "作为制药科技初创公司Faro Health的高级软件工程师，我使用TypeScript、Node.js、PostgreSQL、Jest和React构建并优化了基于REST和CQRS的微服务和UI模块。我设计和开发了功能切片和概念验证，编写了单元测试和集成测试，优化了应用程序性能，并使用GitHub Actions构建了部署管道。",
-    "section1Content2": "此前，我曾在 Various Inc. 领导一支国际化的远程前端团队，与设计师紧密合作，对传统的 JavaScript 和基于 Perl 的视频流媒体应用程序进行现代化改造。我们将其迁移到可扩展、高性能的 React 和 TypeScript 技术栈，并结合 Next.js、MOBX、WebSockets 和 Python，以及 REST、APIs 和 CI/CD 流水线，实现了无缝部署。",
+    "section1Title": "丰富经验",
+    "section1Content1": "在医药科技初创公司 Faro Health 担任高级软件工程师期间，我使用 TypeScript、Node.js、PostgreSQL、Jest 和 React 构建并优化基于 REST 和 CQRS 的微服务及 UI 模块。我设计和开发纵向功能切片及概念验证，编写单元和集成测试，优化应用性能，并利用 GitHub Actions 搭建部署流水线。",
+    "section1Content2": "此前，我在 Various Inc. 领导国际远程前端团队，与设计师紧密合作，对基于 JavaScript 和 Perl 的旧版视频流应用进行现代化改造。我们将其迁移至采用 React、TypeScript、Next.js、MobX、WebSockets 和 Python 的高性能、可扩展技术栈，并通过 REST API 和 CI/CD 流水线实现顺畅部署。",
     "experience": {
-      "eyebrow": "有经验",
-      "title": "经验丰富",
-      "lead": "我开发和改进涵盖产品界面、API、数据系统、搜索和云基础设施的生产软件。",
-      "summary": "最近的工作将这些部分应用于受众分析与广告业务。",
-      "scope": "早期的工作经历包括：在Faro Health公司负责临床研究工具，以及在Various Inc.公司负责Cams的视频流媒体服务。",
-      "copy1": "我是一名全栈软件工程师，拥有扎实的前端开发基础，并具备开发前端应用、API、搜索功能和数据处理系统的经验。我的工作涵盖广告技术、医疗保健和消费者平台中的搜索、分析、数据处理、API 和用户界面。我也领导过前端现代化工作，与不同团队合作改进架构、解决技术难题，交付可靠、可扩展且易于使用的软件。",
-      "copy2": "我构建并改进了 Next.js、React、TypeScript、FastAPI、PostgreSQL、OpenSearch、Snowflake、Dagster、Redis 和 AWS 的搜索、筛选、分页、自动完成、CSV 导出、统计、缓存行为、导入工具和报告工作流程。",
-      "copy3": "工作涵盖前端、后端、ETL、搜索和基础设施。我还解决了生产环境问题、扩大了测试覆盖范围、协调了版本发布，并参与跨代码库的数据集成和实体匹配。",
-      "copy4": "在加入 Mobian 之前，我曾帮助构建 Faro Health 的临床研究设计平台，贡献了前端功能、服务集成、测试和交付改进。",
-      "copy5": "之前在 Various Inc.，我领导了 Cams 的前端现代化工作，将高流量的实时视频和聊天应用程序迁移到更具可扩展性的 React、TypeScript、Next.js、WebSocket 和 Python 平台。",
-      "link": "查看我的体验",
+      "eyebrow": "工作经历",
+      "title": "十余年技术工作经验",
+      "lead": "我构建并改进生产环境中的软件，涵盖产品界面、API、数据系统、搜索和云基础设施。",
+      "summary": "近期工作将这些层面连接到受众洞察和广告业务流程中。",
+      "scope": "此前曾在 Faro Health 开发临床研究工具，并在 Various Inc. 为 Cams 开发视频流应用。",
+      "copy1": "我是一名全栈软件工程师，拥有扎实的前端开发基础及前端应用、API、搜索功能和数据处理系统的开发经验。工作涵盖广告技术、医疗健康和消费者平台中的搜索、分析、数据处理、API 和用户界面。我也曾主导前端现代化改造，跨团队协作，改善架构、解决复杂技术问题，交付可靠、可扩展且易用的软件。",
+      "copy2": "我使用 Next.js、React、TypeScript、FastAPI、PostgreSQL、OpenSearch、Snowflake、Dagster、Redis 和 AWS 构建并完善搜索、过滤、分页、自动补全、CSV 导出、统计、缓存机制、数据摄取工具及报表流程。",
+      "copy3": "工作经常跨越前端、后端、ETL、搜索和基础设施。我还解决生产问题、扩大测试覆盖率、协调发布，并参与跨代码仓库的数据集成和实体对账。",
+      "copy4": "加入 Mobian 之前，我参与构建 Faro Health 的临床研究设计平台，贡献前端功能、服务集成、测试及交付改进。",
+      "copy5": "更早在 Various Inc.，我领导 Cams 的前端现代化改造，将高流量实时视频和聊天应用迁移至更具可扩展性的 React、TypeScript、Next.js、WebSocket 和 Python 平台。",
+      "link": "查看我的工作经历",
       "timeline": {
-        "mobianPeriod": "2025年至今",
+        "mobianPeriod": "2025 年至今",
         "mobianCompany": "Mobian",
-        "mobianSummary": "为受众智能和广告工作流程构建了搜索、分析、报告、数据处理和可靠性功能。",
+        "mobianSummary": "为受众洞察和广告流程开发搜索、分析、报表、数据处理和可靠性功能。",
         "contractorPeriod": "2024 - 2025",
-        "contractorCompany": "Independent Contractor",
-        "contractorSummary": "为独立客户提供网络应用程序、产品和技术咨询服务。",
+        "contractorCompany": "独立承包工程师",
+        "contractorSummary": "为独立客户交付 Web 应用、产品开发及技术咨询项目。",
         "faroPeriod": "2022 - 2024",
         "faroCompany": "Faro Health",
-        "faroSummary": "为医疗保健软件平台的临床研究设计产品功能、服务集成、测试和部署改进做出了贡献。",
+        "faroSummary": "为医疗软件平台贡献临床研究设计功能、服务集成、测试及部署改进。",
         "variousPeriod": "2018 - 2021",
         "variousCompany": "Various Inc.",
-        "variousSummary": "领导视频流媒体应用程序的现代化改造，在成熟的高流量平台上实现不间断的实时视频、聊天和支付工作流程。",
+        "variousSummary": "领导视频流应用现代化改造，在成熟的高流量平台上维持实时视频、聊天和支付流程不间断运行。",
         "launchPeriod": "2015 - 2018",
         "launchCompany": "Launch Brigade",
-        "launchSummary": "为一家 Bay Area 设计和开发机构构建和维护响应式客户网站和数字产品。"
+        "launchSummary": "为旧金山湾区设计和开发机构构建并维护响应式客户网站和数字产品。"
       }
     },
     "leadership": {
-      "eyebrow": "技术负责人",
-      "title": "技术负责人",
-      "copy1": "我曾领导并与遍布美国、欧洲、Taiwan和China的分布式团队合作，涉及产品、设计、工程、数据和基础设施等领域。",
-      "copy2": "我的工作方式很直接：明确技术方向，提前规划并识别风险，协调工作，并专注于交付可靠的软件。在之前的岗位上，我协调过多个服务和代码库的变更，同时保持 API 稳定并改善用户体验。",
-      "copy3": "我能够轻松地在架构和实现之间切换，设计系统，审查和评估权衡取舍，改进开发工作流程，并帮助团队将广泛的需求转化为具体的、可扩展的解决方案。",
-      "link": "阅读我的方法",
-      "regionsHeading": "我与他人合作的地方",
+      "eyebrow": "领导力",
+      "title": "促进积极高效的团队合作",
+      "copy1": "我曾领导并与美国、欧洲、台湾和中国的分布式团队合作，工作涉及产品、设计、工程、数据和基础设施。",
+      "copy2": "我的方法很直接：明确技术方向，提前规划并预判风险，妥善协调，专注于交付可靠成果。以往工作中，这意味着协调多个服务和代码仓库的变更，同时保持 API 稳定并改善用户体验。",
+      "copy3": "我能自如地在架构与实现之间切换，设计系统、评估技术取舍、改善开发流程，帮助团队将宽泛需求转化为具体、可扩展的解决方案。",
+      "link": "了解我的工作方法",
+      "regionsHeading": "协作地区",
       "regions": {
-        "northAmerica": "北美",
+        "northAmerica": "北美洲",
         "southAmerica": "南美洲",
         "europe": "欧洲",
         "asia": "亚洲"
       },
       "summary": "跨产品、设计、工程、数据和基础设施的跨职能领导力。",
       "stats": {
-        "regions": "4个区域",
+        "regions": "4 个地区",
         "timeZones": "多个时区"
       },
-      "approachStatement": "对系统的信任始于团队层面。",
+      "approachStatement": "对系统的信任始于团队",
       "practices": {
         "crossFunctional": {
           "title": "跨职能领导力",
@@ -99,89 +99,89 @@
         },
         "async": {
           "title": "异步协作",
-          "description": "清晰的书面沟通、责任归属和详细的交接。"
+          "description": "清晰的书面沟通、明确的责任归属和详尽的工作交接。"
         },
         "delivery": {
           "title": "跨团队协调",
-          "description": "协调跨服务、存储库和发布周期的工作。"
+          "description": "协调多个服务、代码仓库和发布周期中的工作。"
         },
         "systems": {
           "title": "系统思维",
-          "description": "通过有效的规划，平衡可扩展性、开发、稳定性和业务需求。"
+          "description": "通过有效规划平衡可扩展性、开发、稳定性及业务需求"
         }
       }
     },
     "section2Title": "技术负责人",
-    "section2Content1": "我曾领导分布在美国、欧洲、台湾和中国的大型国际团队，熟悉 TypeScript、Node.js、PostgreSQL、Jest 和 React。除了技术设计和开发，我还帮助团队保持协作，专注于关键里程碑和公司目标。"
+    "section2Content1": "我曾领导覆盖美国、欧洲、台湾和中国的大型国际团队，凭借 TypeScript、Node.js、PostgreSQL、Jest 和 React 的深厚经验推动创新。除了技术设计与开发，我的领导能力帮助团队保持目标一致、专注工作，朝关键里程碑和公司目标迈进。"
   },
   "about": {
     "eyebrow": "关于我",
     "portraitAlt": "Brian Velasquez",
-    "title": "嗨，我是布莱恩",
+    "title": "你好，我是 Brian",
     "role": "高级软件工程师",
-    "section1": "我是一位经验丰富的资深软件工程师，热衷于编写优雅、可扩展的代码和打造简洁、直观的用户体验。",
-    "section2": "闲暇时我喜欢攀岩、下棋、骑摩托车探险和练习泰拳。",
-    "location": "目前位于 Chiang Mai，Thailand",
-    "cta": "联系我们",
-    "outsideCode": "爱好",
+    "section1": "我是一名经验丰富的高级软件工程师，热衷于优雅、可扩展的代码，以及简洁直观的用户体验。",
+    "section2": "业余时间，我喜欢攀岩、下国际象棋、骑摩托车探索和练习泰拳。",
+    "location": "目前居住在泰国清迈",
+    "cta": "联系我",
+    "outsideCode": "兴趣爱好",
     "buildWith": "工具",
     "interests": {
       "climbing": {
-        "title": "攀登",
-        "description": "将复杂问题分解，尝试不同的方法，并从每一次尝试中学习。"
+        "title": "攀岩",
+        "description": "分解复杂问题、尝试不同方法，并从每次尝试中学习。"
       },
       "chess": {
-        "title": "棋",
-        "description": "战略规划、在限制条件下解决问题以及在情况变化时进行调整。"
+        "title": "国际象棋",
+        "description": "战略规划、在约束条件下解决问题，以及适应不断变化的局势。"
       },
       "dirtbike": {
         "title": "越野摩托车",
-        "description": "无尽的好奇心，探索陌生的地方，以及发现下一个转角处有什么的自由。"
+        "description": "保持无尽的好奇心，探索陌生地方，自由发现下一个弯道后的风景。"
       },
       "muayThai": {
         "title": "泰拳",
-        "description": "思维清晰，能在压力下保持专注，并且有不断进步的自律精神。"
+        "description": "保持思路清晰、在压力下专注，并以自律不断进步。"
       }
     },
-    "quote": "我坚信应该编写简洁、可扩展且经久耐用的代码。我重视用户体验和能够真正产生影响的产品。",
+    "quote": "我相信代码应当简洁、可扩展且经久耐用。我重视经过深思熟虑的用户体验和能够产生实际影响的产品。",
     "process": {
-      "eyebrow": "流程",
-      "title": "从问题到生产",
-      "description": "从探索到发布，始终保持目标、技术决策和需求清晰的协作式迭代方法。",
-      "generativeTitle": "人工智能辅助软件工程，辅以经验丰富的人工监督",
-      "generativeDescription": "我利用人工智能加速研究、规划、审查、测试和文档编写，同时对照代码库和实际系统行为验证每个输出结果。",
+      "eyebrow": "工作流程",
+      "title": "从问题到生产环境",
+      "description": "通过协作和迭代，从需求探索到发布始终明确目标、技术决策和需求。",
+      "generativeTitle": "由经验丰富的工程师监督的 AI 辅助软件工程",
+      "generativeDescription": "我利用 AI 加速调研、规划、评审、测试及文档编写，同时根据代码库和系统实际行为验证每项输出。",
       "steps": {
         "align": {
           "title": "对齐",
-          "description": "明确问题、限制条件、依赖关系以及成功的定义。"
+          "description": "明确问题、约束、依赖关系和成功标准。"
         },
         "map": {
-          "title": "地图",
-          "description": "追踪相关的用户界面、服务、数据流和运营风险。"
+          "title": "梳理",
+          "description": "梳理相关 UI、服务、数据流和运营风险。"
         },
         "shape": {
-          "title": "形状",
-          "description": "比较不同方法，对不确定的想法进行原型设计，并将工作分解成重点突出的小步骤。"
+          "title": "设计",
+          "description": "比较不同方案，对不确定的想法制作原型，并将工作拆分为明确的迭代任务。"
         },
         "build": {
-          "title": "建造",
-          "description": "使用清晰、可重用、DRY（Don't Repeat Yourself，避免重复）且可扩展的模式，在整个技术栈中实现功能。"
+          "title": "构建",
+          "description": "在整个技术栈中使用清晰、可复用、遵循 DRY 原则且可扩展的模式实现功能。"
         },
         "verify": {
-          "title": "核实",
-          "description": "通过单元测试、集成测试、端到端测试和手动验证进行持续测试。"
+          "title": "验证",
+          "description": "持续进行单元、集成、端到端测试及人工验证。"
         },
         "improve": {
-          "title": "提升",
-          "description": "验证版本发布，审查生产环境运行情况，并根据数据和反馈进行改进。"
+          "title": "改进",
+          "description": "验证发布、审查生产环境行为，并根据数据和反馈持续完善。"
         }
       }
     }
   },
   "skills": {
     "eyebrow": "技能",
-    "previous": "先前的技能类型",
-    "next": "下一个技能类型",
+    "previous": "上一技能类别",
+    "next": "下一技能类别",
     "projectsLink": "查看项目",
     "projectsMenu": "项目",
     "names": {
@@ -243,90 +243,90 @@
       "41": "Claude"
     },
     "groups": {
-      "Languages": "语言",
-      "BackendData": "后端和数据",
+      "Languages": "编程语言",
+      "BackendData": "后端与数据",
       "Frontend": "前端",
-      "CloudTools": "云和工具",
+      "CloudTools": "云服务与工具",
       "Frameworks": "框架",
       "DevTools": "开发工具",
-      "IT": "它",
+      "IT": "IT",
       "Design": "设计",
       "AiAssistedDesign": "AI 辅助设计"
     },
     "views": {
       "development": {
-        "title": "发展",
-        "description": "我用来构建、交付和扩展可靠产品的技术和工具。"
+        "title": "开发",
+        "description": "我用于构建、交付和扩展可靠产品的技术与工具。"
       },
       "infrastructure": {
         "title": "基础设施",
-        "description": "我使用开发工具、云平台、交付系统和运维实践来运行可靠的软件。"
+        "description": "我用于运行可靠软件的开发工具、云平台、交付系统和运营实践。"
       },
       "frameworks": {
         "title": "框架",
-        "description": "我使用的应用程序框架可以将产品理念转化为可维护的接口和服务。"
+        "description": "我用于将产品创意转化为易维护界面和服务的应用框架。"
       },
       "devTools": {
         "title": "开发工具",
-        "description": "我用来开发、测试、编写文档和发布可靠软件的工具。"
+        "description": "我用于开发、测试、记录和交付可靠软件的工具。"
       },
       "it": {
-        "title": "它",
+        "title": "IT",
         "description": "我使用的云服务、部署平台和系统管理工具。"
       },
       "design": {
         "title": "设计",
-        "description": "我用于界面设计、原型制作和素材制作的工具。"
+        "description": "我用于界面设计、原型制作和设计资源的工具。"
       }
     }
   },
   "projects": {
     "eyebrow": "项目",
-    "title": "我建造过的东西",
+    "title": "我的作品",
     "introduction": "精选项目涵盖前端开发、后端服务、数据处理和基础设施。",
     "search": "搜索项目",
-    "github": "Github",
+    "github": "GitHub",
     "jobs": {
-      "label": "按职位筛选",
-      "all": "所有职位",
+      "label": "按工作经历筛选",
+      "all": "全部工作经历",
       "mobian": "Mobian",
       "faro": "Faro Health",
-      "independent": "独立承包商",
+      "independent": "独立承包工程师",
       "various": "Various Inc.",
       "launchBrigade": "Launch Brigade"
     },
     "skills": {
       "technology": "技术",
       "label": "按技能筛选",
-      "all": "所有技能",
+      "all": "全部技能",
       "clear": "清除",
-      "selected": "{{count}} 选定技能"
+      "selected": "已选择 {{count}} 项技能"
     },
-    "technologies": "{{name}} 技术",
+    "technologies": "{{name}} 使用的技术",
     "viewProject": "查看 {{name}}",
     "detail": {
       "decisionFields": {
         "constraint": "约束",
         "approach": "方案",
-        "tradeoffs": "权衡",
-        "outcome": "成果"
+        "tradeoffs": "取舍",
+        "outcome": "结果"
       },
       "eyebrow": "项目",
-      "back": "所有项目",
+      "back": "全部项目",
       "additionalTechnologies": "其他技术"
     },
     "categories": {
       "label": "项目类别",
       "all": "全部",
-      "web": "网站",
-      "mobile": "移动的",
+      "web": "Web",
+      "mobile": "移动端",
       "backend": "后端",
       "data": "数据"
     },
     "cta": {
-      "title": "心中有想法了吗？",
-      "description": "我一直对有趣的项目和合作持开放态度。",
-      "label": "我们来建造一些东西吧。"
+      "title": "有新的想法？",
+      "description": "我始终乐于参与有趣的项目和合作。",
+      "label": "一起创造点什么"
     }
   },
   "theme": {
@@ -347,7 +347,7 @@
     "norwegian": "挪威语"
   },
   "nav": {
-    "home": "家",
+    "home": "首页",
     "skills": "技能",
     "projects": "项目",
     "microapps": "微应用",
@@ -359,365 +359,693 @@
     "projects": {
       "name": {
         "1": "Faro Study Designer",
-        "2": "Various Inc Viewer",
-        "3": "San Anselmo City Plan Website",
-        "4": "Launch Brigade Website",
-        "5": "Faro Data Analytics Dashboard POC",
-        "6": "Faro B2C SSO Implementation",
-        "7": "LotLinx Website",
+        "2": "Various Inc. 播放器",
+        "3": "San Anselmo 城市规划网站",
+        "4": "Launch Brigade 网站",
+        "5": "Faro 数据分析仪表板概念验证",
+        "6": "Faro B2C 单点登录实现",
+        "7": "LotLinx 网站",
         "8": "Metafold 3D MVP",
-        "9": "Persona & Channel Intelligence",
-        "10": "Context Ingestion & Brand-Safety Tooling",
-        "11": "Advertising Operations & Reporting Integrations",
-        "12": "Platform Engineering, Infrastructure and Releases",
-        "13": "UI Components & Design System"
+        "9": "受众画像与渠道洞察",
+        "10": "上下文数据摄取与品牌安全工具",
+        "11": "广告运营与报表集成",
+        "12": "平台工程、基础设施及发布",
+        "13": "UI 组件与设计系统"
       },
       "stories": {
         "1": {
           "kicker": "临床研究产品工程",
-          "summary": "临床研究设计功能、后端集成、自动化测试和部署管道。",
+          "summary": "围绕响应式界面、CQRS 和事件溯源构建的临床研究设计平台全栈开发。",
           "sections": {
+            "outcome": {
+              "content": "工作扩展了临床研究功能、自动化测试覆盖范围以及对后续开发的支持。"
+            },
             "overview": {
               "title": "临床研究设计平台",
-              "content": "我参与开发了医疗保健产品 Faro Study Designer，该产品用于规划、记录和评估临床方案。我使用 React 和 TypeScript 开发了临床研究功能，集成了后端服务，并贡献了自动化测试和部署流程。"
+              "content": "Faro Study Designer 支持临床研究方案的规划、记录和评估。开发工作将产品需求转化为跨浏览器、应用服务和底层临床研究数据模型的功能。我使用 React、TypeScript、Node.js 和 PostgreSQL，在既有事件溯源架构中开发新功能并维护现有功能，结合交互式产品开发、服务集成、数据建模和自动化测试。"
             },
-            "contributions": {
-              "title": "贡献与成果",
+            "interfaces": {
+              "title": "交互式与响应式界面",
+              "content": "我为研究设计流程开发拖放交互、复杂表单和交互式可视化模块。界面需要反映应用数据变化，并响应用户直接操作。我通过响应式编程管理异步更新，使显示状态与应用数据保持一致，同时开发新功能并修复现有界面的缺陷。"
+            },
+            "domain": {
+              "title": "基于 CQRS 和事件溯源的功能开发",
+              "content": "我在既有命令查询职责分离（CQRS）和事件溯源架构中，以纵向切片实现功能。单项功能可能涉及领域模型、用于修改应用状态的命令及处理器、用于获取数据的查询及处理器，以及使用这些服务的 React 界面。我参与整合这些应用层，而非将前后端变更作为独立功能处理。"
+            },
+            "systemDiagram": {
+              "title": "CQRS 与事件溯源",
+              "description": "事件溯源应用中读写操作分离的概念示意图。",
               "nodes": {
-                "features": {
-                  "label": "产品特性",
-                  "detail": "为研究设计工作流程构建前端和后端功能切片"
+                "frontend": {
+                  "label": "前端",
+                  "detail": "用户界面"
                 },
-                "integrations": {
-                  "label": "服务集成",
-                  "detail": "集成了具有 REST 和 CQRS 样式服务边界的 UI 模块"
+                "commands": {
+                  "label": "命令",
+                  "detail": "提交变更"
                 },
-                "testing": {
-                  "label": "可靠性",
-                  "detail": "通过单元测试和集成测试提高可靠性"
+                "queries": {
+                  "label": "查询",
+                  "detail": "读取当前状态"
                 },
-                "delivery": {
-                  "label": "送货",
-                  "detail": "使用 GitHub Actions 支持自动化测试、构建和部署"
+                "eventStore": {
+                  "label": "事件存储",
+                  "detail": "已记录的变更"
+                },
+                "projections": {
+                  "label": "投影",
+                  "detail": "读模型"
+                }
+              },
+              "groups": {
+                "api": {
+                  "label": "应用服务"
+                },
+                "persistence": {
+                  "label": "持久化"
                 }
               }
             },
-            "outcome": {
-              "content": "这项工作扩展了临床研究功能、自动化测试覆盖范围以及对持续开发的支持。"
+            "persistence": {
+              "title": "数据建模、版本控制及审计",
+              "content": "随着应用演进，我设计和修改 PostgreSQL 数据模型、编写数据库查询及开发迁移脚本。临床研究方案在设计过程中会发生变化，因此保存修订记录是产品的重要部分。我参与既有版本管理和审计功能的开发，使用应用中记录研究数据变更的机制。"
+            },
+            "contributions": {
+              "title": "测试与交付",
+              "nodes": {
+                "testing": {
+                  "label": "单元和集成测试",
+                  "detail": "我在修改前后端的同时开发自动化测试，覆盖独立应用逻辑单元以及应用组件之间的交互。"
+                },
+                "e2e": {
+                  "label": "前端端到端测试",
+                  "detail": "我参与基于浏览器的 Cypress 流程测试，通过从用户界面验证应用来补充底层测试。"
+                },
+                "delivery": {
+                  "label": "CI/CD 迁移",
+                  "detail": "我将既有 Jenkins 脚本迁移至 GitHub Actions，并实现和修改自动化测试、构建与部署流程。"
+                }
+              }
+            },
+            "engineering": {
+              "title": "跨应用层协作",
+              "content": "功能开发需要协调 UI、应用服务和数据库的变更，而非分别独立实现各层。我遵循产品既有架构约定，跨层参与开发并扩展临床研究设计人员可用的功能。除应用代码本身外，自动化测试和交付流程也是开发工作的一部分。"
             }
           }
         },
         "2": {
-          "kicker": "实时产品现代化",
-          "summary": "前端现代化改造，用于实时发现、视频、聊天和互动会话工作流程。",
+          "kicker": "实时应用现代化",
+          "summary": "我领导高流量直播视频与聊天平台的前端迁移，同时继续开发实时产品功能。",
           "sections": {
             "overview": {
-              "title": "Cams 实时产品现代化",
-              "content": "我主导了 Cams 的前端现代化工作。该平台拥有大量流量，提供实时发现、视频、聊天、公共房间和私人互动会话。我们在保留现有功能的同时，将旧版 JavaScript 和 Perl 应用迁移至 React、TypeScript 和 Next.js，并集成 WebSocket 和 Python 服务。"
+              "title": "成熟流媒体平台的现代化改造",
+              "content": "Cams 是一个成熟的消费者平台，集直播内容发现、视频播放、聊天、公共房间及私密互动会话于一体。我领导前端工程团队，将由 Perl 服务支持的旧版 JavaScript 界面替换为现代 React 和 TypeScript 应用。迁移期间既有产品持续运行，因此新界面必须保留原有产品行为，并在整个过渡期兼容现有后端服务。"
             },
-            "contributions": {
-              "title": "贡献与成果",
-              "nodes": {
-                "leadership": {
-                  "label": "团队领导力",
-                  "detail": "协调国际前端团队，统筹产品、设计和工程方面的优先事项。"
-                },
-                "discovery": {
-                  "label": "产品工作流程",
-                  "detail": "改进了发现、在线状态、聊天和会话状态界面"
-                },
-                "realtime": {
-                  "label": "实时行为",
-                  "detail": "支持实时 UI 更新，不会中断正在进行的视频流和聊天会话。"
-                },
-                "modernization": {
-                  "label": "现代化",
-                  "detail": "将原有接口和功能迁移到 React 和 TypeScript"
+            "frontend": {
+              "title": "前端架构与迁移策略",
+              "content": "我建立基于 React、TypeScript 和 Next.js 的前端架构，包括组件、共享库及应用状态的组织。应用逐页渐进式迁移，而非一次性替换。我开发模块化适配器以保持与旧服务的兼容，使现代化页面得以上线，而平台其他部分继续使用原有实现。迁移过程中，我与后端团队协调前端变更。"
+            },
+            "technicalDecisions": {
+              "title": "技术决策",
+              "items": {
+                "incrementalMigration": {
+                  "title": "渐进式前端迁移",
+                  "constraint": "在保持现有产品功能的同时，对成熟应用进行现代化改造。",
+                  "approach": "逐页迁移至 React、TypeScript 和 Next.js，通过模块化适配器保持与既有服务兼容。",
+                  "tradeoffs": "过渡期内新旧前端实现必须共存，因此需要兼容性开发和跨团队协调。",
+                  "outcome": "通过渐进式生产发布完成迁移。"
                 }
               }
             },
+            "video": {
+              "title": "直播视频与互动会话",
+              "content": "我使用标准流媒体和实时通信技术开发前端视频播放和会话界面。视频播放属于更广泛的交互流程，包括实时聊天、房间活动、会话管理及通知。我实现了能反映活动会话期间异步更新的界面。"
+            },
+            "state": {
+              "title": "应用状态与响应式更新",
+              "content": "我使用 MobX 管理应用状态，并通过 RxJS 处理响应式数据流。流媒体产品会独立于用户操作接收聊天消息、通知和会话状态变化等更新。我负责将这些事件与用户交互结合的前端行为，特别关注渲染性能、并发事件处理、连接恢复及浏览器兼容性。"
+            },
+            "systemDiagram": {
+              "title": "实时应用概念",
+              "description": "视频与互动通信的概念示意图。",
+              "nodes": {
+                "streaming": {
+                  "label": "媒体流传输",
+                  "detail": "直播视频"
+                },
+                "events": {
+                  "label": "实时通信",
+                  "detail": "交互式更新"
+                },
+                "interface": {
+                  "label": "用户界面",
+                  "detail": "视频与聊天"
+                }
+              }
+            },
+            "contributions": {
+              "title": "主要工程职责",
+              "nodes": {
+                "legacy": {
+                  "label": "旧系统兼容性",
+                  "detail": "我为现有应用服务实现适配器，使新前端能够逐步引入。"
+                },
+                "video": {
+                  "label": "流媒体界面",
+                  "detail": "我在 React 应用中开发视频播放和互动会话功能，并与现有流媒体后端集成。"
+                },
+                "sessions": {
+                  "label": "实时交互",
+                  "detail": "我开发聊天和会话界面，使其响应传入的 WebSocket 事件以及用户直接输入。"
+                },
+                "performance": {
+                  "label": "浏览器行为",
+                  "detail": "我改进渲染效率、并发事件处理、连接中断后的恢复以及跨浏览器的一致性。"
+                }
+              }
+            },
+            "leadership": {
+              "title": "分布式团队的技术领导",
+              "content": "我领导约十名工程师组成的分布式前端团队，制定技术规范、分配页面责任、委派实现工作并评审代码。我与设计师及后端工程师协作，将需求转化为兼容现有产品和新前端架构的变更。我指导工程师并管理技术规划，在推进迁移的同时持续开发和维护产品现有功能。"
+            },
             "outcome": {
-              "content": "此次现代化改造更新了实时发现、视频、聊天和私人会话的前端架构，同时保留了现有功能。"
+              "content": "我在项目期间完成前端迁移，逐步将现代化应用发布至生产环境，同时保持与既有产品兼容。"
             }
           }
         },
         "3": {
-          "kicker": "公共信息和调查",
-          "summary": "一个市民网站，帮助居民了解拟议的规划变更并参与其中。",
+          "kicker": "公共信息与社区参与",
+          "summary": "为 San Anselmo 总体规划更新项目提供定制 WordPress 开发和技术领导，包括居民调查及两年生产环境维护。",
           "sections": {
             "overview": {
-              "title": "圣安塞尔莫城市规划网站",
-              "content": "这是一个用于 2025 年圣安塞尔莫总体规划更新的 WordPress 网站，为居民介绍该镇基础设施、分区规划和公共空间的拟议变更。网站包括项目进展、可持续发展举措、交通改进和社区意见调查。"
+              "title": "总体规划更新网站",
+              "content": "San Anselmo 总体规划更新网站为居民提供公共信息资源，介绍拟议的本地基础设施、土地用途分区、交通和公共空间变更。网站汇集规划信息、项目动态和可持续发展倡议，并提供居民反馈渠道。我领导网站及响应式界面的开发，将设计转化为面向公众的 WordPress 应用。"
+            },
+            "theme": {
+              "title": "定制 WordPress 主题与设计系统",
+              "content": "我开发了定制 WordPress 主题，包含可复用页面模板和共享设计系统。根据设计师提供的 Figma 设计，我实现适应不同规划信息类型的响应式布局。模板为不同页面和屏幕尺寸提供一致的内容展示结构。"
+            },
+            "contributions": {
+              "title": "面向公众的功能",
+              "nodes": {
+                "surveys": {
+                  "label": "居民参与",
+                  "detail": "我实现公共调查问卷和反馈功能，使居民能够对网站呈现的规划信息作出回应。"
+                },
+                "responsive": {
+                  "label": "设计实现",
+                  "detail": "我将提供的设计转化为响应式 WordPress 布局，通过共享设计系统和页面模板保持一致性。"
+                }
+              }
+            },
+            "leadership": {
+              "title": "团队领导与项目负责",
+              "content": "我招募并领导负责网站实现的开发团队，协调团队围绕既定设计、定制主题及公众参与功能开展工作。我负责部署，并在上线后继续维护生产网站两年。"
             }
           }
         },
         "4": {
-          "kicker": "代理机构网站开发",
-          "summary": "为一家 San Francisco Bay Area 设计和开发机构打造一个可维护的营销网站。",
+          "kicker": "设计机构网站开发",
+          "summary": "定制 WordPress 网站的端到端开发，包括响应式布局、SVG 动画和前端构建工具。",
           "sections": {
             "overview": {
-              "title": "Launch Brigade 网站",
-              "content": "Launch Brigade 是一家位于 San Francisco Bay Area 的网页设计和开发机构。我参与了该机构响应式网站的开发，包括页面布局、内容呈现和前端实现。"
+              "title": "设计与开发机构的网站",
+              "content": "Launch Brigade 是一家位于旧金山湾区的网页设计与开发机构。我负责机构网站开发，直接与设计师合作，将设计转化为响应式网页。项目结合了用于内容展示的定制 WordPress 主题和构成网站视觉形象的定制交互功能。"
+            },
+            "theme": {
+              "title": "主题与可复用设计模式",
+              "content": "我开发可复用的 WordPress 页面模板和共享设计系统，用于组织网站布局及样式。基于这些模板实现响应式前端，适配不同屏幕尺寸并保持页面设计一致。"
+            },
+            "contributions": {
+              "title": "前端实现",
+              "nodes": {
+                "animations": {
+                  "label": "动画与 SVG",
+                  "detail": "我开发定制动画，包括 SVG 动画图形，并与设计师合作实现交互功能。"
+                },
+                "tooling": {
+                  "label": "构建工具",
+                  "detail": "我使用 Webpack 建立前端构建工具链，并以 SCSS 实现样式架构，同时负责工具链、主题和前端实现。"
+                }
+              }
+            },
+            "ownership": {
+              "title": "从开发到生产环境",
+              "content": "我负责整个开发项目，从实现提供的设计、搭建构建工具到部署 WordPress 网站，并在部署后继续承担生产维护。"
             }
           }
         },
         "5": {
-          "kicker": "探索临床研究分析",
-          "summary": "基于 Pandas 的分析原型，用于查询和可视化临床研究数据。",
+          "kicker": "可配置临床研究分析",
+          "summary": "通过可配置报表分析临床研究成本、患者负担和采血量的概念验证。",
           "sections": {
             "overview": {
-              "title": "数据分析仪表板概念验证",
-              "content": "数据分析仪表盘是一个基于 Pandas 的概念验证，它使用存储在星型模式中的 Study Designer 数据来创建分析微服务和前端。它允许用户通过连接到分析服务的前端来筛选和分析 Study Designer 数据。"
+              "title": "临床研究分析",
+              "content": "临床研究设计需要评估科学要求和研究方案的实际影响。相关指标包括研究期间每位患者的采血量、研究流程的预估成本及参与者负担。我设计并开发独立的分析微服务，探索如何利用 Study Designer 现有数据支持这些指标的可配置分析。"
+            },
+            "modeling": {
+              "title": "维度数据建模",
+              "content": "我与另一位工程师合作设计临床研究数据的星型模式。维度模型为从多个研究角度分析指标提供基础，无需针对每种数据组合依赖独立预定义报表。我基于此模型开发分析概念验证。"
+            },
+            "reporting": {
+              "title": "可配置报表与数据层级",
+              "content": "报表界面允许用户选择分析指标及维度、应用过滤条件、调整分组标准及数据层级。分析服务必须动态支持不同组合，使用户能够改变分析范围和结构，而无需为每种配置开发新报表。"
+            },
+            "systemDiagram": {
+              "title": "分析数据流",
+              "nodes": {
+                "interface": {
+                  "label": "报表界面",
+                  "detail": "配置报表"
+                },
+                "analytics": {
+                  "label": "分析服务",
+                  "detail": "处理报表请求"
+                },
+                "data": {
+                  "label": "源数据",
+                  "detail": "维度模型"
+                }
+              }
+            },
+            "contributions": {
+              "title": "分析服务实现",
+              "nodes": {
+                "service": {
+                  "label": "Flask 微服务",
+                  "detail": "我从零构建独立 Python 服务，实现报表界面使用的分析功能。"
+                },
+                "processing": {
+                  "label": "Pandas 数据处理",
+                  "detail": "我实现数据集连接、统计分析、过滤和聚合，将研究数据转化为适用于前端可视化的结果。"
+                },
+                "configuration": {
+                  "label": "动态分析",
+                  "detail": "我在分析服务中实现对用户自定义指标、维度、过滤、分组和层级的支持。"
+                }
+              }
+            },
+            "evaluation": {
+              "title": "技术评估",
+              "content": "概念验证还评估定制分析实现是否符合产品长期需求。我评估在目标数据规模下执行可配置分析的计算和内存需求，在方案灵活性与更大数据集的要求之间进行权衡。"
+            },
+            "technicalDecisions": {
+              "title": "技术决策",
+              "items": {
+                "customAnalytics": {
+                  "title": "评估定制分析实现",
+                  "constraint": "支持可配置临床研究分析，并评估定制实现能否满足目标数据规模。",
+                  "approach": "基于维度数据模型构建独立 Flask 和 Pandas 概念验证，并评估其分析能力和资源需求。",
+                  "tradeoffs": "定制方案提供灵活的报表配置，但需要评估开发成本、可维护性和可扩展性。",
+                  "outcome": "我在内部展示原型，并通过可扩展性评估为不继续采用完全定制的分析方案提供决策依据。"
+                }
+              }
+            },
+            "outcome": {
+              "content": "我在内部展示可运行的原型。可扩展性评估为不继续采用完全定制的分析方案提供了决策依据。"
             }
           }
         },
         "6": {
-          "kicker": "组织特定身份验证",
-          "summary": "与身份提供商无关的 SSO，适用于使用自有身份验证服务的组织。",
+          "kicker": "面向特定组织的身份验证",
+          "summary": "利用 Azure AD B2C 和外部身份提供商联合身份验证，为 Study Designer 实现生产环境单点登录。",
           "sections": {
             "overview": {
-              "title": "Faro B2C SSO 实现",
-              "content": "为 Study Designer 提供了一种与身份提供商无关的单点登录实现。它允许组织通过其现有的身份提供商，使用基于 SAML 或 OAuth 的集成来验证用户身份，从而获得对应用程序 API 的已验证访问权限。"
+              "title": "Study Designer 身份联合",
+              "content": "我为使用外部身份提供商的组织实现单点登录，包括配置身份联合以及将经过身份验证的访问集成至应用。"
+            },
+            "federation": {
+              "title": "OAuth 和 SAML 集成",
+              "content": "我使用标准 OAuth 和 SAML 2.0 协议实现集成，支持组织用户的联合身份验证。"
+            },
+            "policies": {
+              "title": "定制 Azure AD B2C 策略",
+              "content": "我使用标准身份配置工具开发并维护定制身份验证策略，以适应不同组织的身份验证需求。"
+            },
+            "systemDiagram": {
+              "title": "身份联合",
+              "description": "联合登录与应用访问的概念示意图。",
+              "nodes": {
+                "external": {
+                  "label": "外部身份提供商",
+                  "detail": "联合登录"
+                },
+                "organization": {
+                  "label": "组织身份",
+                  "detail": "企业登录"
+                },
+                "identity": {
+                  "label": "身份联合",
+                  "detail": "统一身份验证"
+                },
+                "application": {
+                  "label": "应用",
+                  "detail": "经过身份验证的访问"
+                }
+              }
+            },
+            "contributions": {
+              "title": "应用集成",
+              "nodes": {
+                "identity": {
+                  "label": "身份提供商配置",
+                  "detail": "我使用标准联合身份协议配置外部身份提供商集成。"
+                },
+                "provisioning": {
+                  "label": "身份集成",
+                  "detail": "我将联合身份与应用功能集成。"
+                },
+                "api": {
+                  "label": "应用集成",
+                  "detail": "我使用标准身份机制实现经过身份验证的访问。"
+                }
+              }
+            },
+            "outcome": {
+              "content": "我将单点登录部署至生产环境，使客户组织可通过现有身份提供商完成身份验证。"
             }
           }
         },
         "7": {
           "kicker": "汽车库存平台网站",
-          "summary": "一个产品网站，解释数据和机器学习如何支持经销商的库存决策。",
+          "summary": "介绍数据和机器学习如何支持经销商库存决策的产品网站。",
           "sections": {
             "overview": {
               "title": "LotLinx 网站",
-              "content": "LotLinx 是一个由人工智能驱动的汽车库存管理平台，利用机器学习和数据分析帮助经销商优化库存周转率与盈利能力。该网站介绍平台如何利用市场需求、定价和消费者数据支持库存决策。"
+              "content": "LotLinx 是一个 AI 驱动的汽车库存管理平台，使用机器学习和数据分析帮助经销商优化库存周转与盈利能力。网站介绍平台如何利用市场需求、定价和消费者数据支持库存决策。"
             }
           }
         },
         "8": {
-          "kicker": "浏览器中的复杂几何图形",
-          "summary": "为专注于复杂增材制造模型的云平台进行前端原型设计工作。",
+          "kicker": "交互式 3D 建模",
+          "summary": "面向投资者的增材制造 MVP 的前端架构及浏览器内复杂晶格结构交互。",
           "sections": {
             "overview": {
-              "title": "Metafold 3D MVP",
-              "content": "Metafold 3D 是一个用于设计复杂增材制造 3D 模型的云平台。我参与了前端原型开发，用于可视化和操作轻量化晶格结构等复杂几何形状。"
+              "title": "基于浏览器的 3D 建模原型",
+              "content": "Metafold 3D 是用于设计增材制造复杂几何结构（包括轻量晶格结构）的云端产品。我为面向投资者的最小可行产品开发前端架构，使用户能直接在浏览器中查看并操作这些结构。原型结合 React、TypeScript 界面与 Three.js、WebGL，实现交互式 3D 可视化。"
+            },
+            "interaction": {
+              "title": "交互式模型探索",
+              "content": "前端需支持查看模型和修改模型。我实现摄像机控制、对象选择、缩放以及执行不同晶格结构操作的界面。原型将交互式 3D 控件与应用界面整合在一起。"
+            },
+            "contributions": {
+              "title": "前端实现",
+              "nodes": {
+                "architecture": {
+                  "label": "应用架构",
+                  "detail": "我建立 MVP 的 React 和 TypeScript 前端结构。"
+                },
+                "visualization": {
+                  "label": "3D 可视化",
+                  "detail": "我集成 Three.js 和 WebGL，在浏览器中显示复杂晶格结构并实现交互。"
+                },
+                "controls": {
+                  "label": "模型交互",
+                  "detail": "我实现摄像机移动、选择、缩放和其他模型操作控件。"
+                }
+              }
             }
           }
         },
         "9": {
-          "kicker": "让受众情报可搜索",
-          "summary": "搜索和报告功能，使查询和筛选条件在用户界面、后端服务和 CSV 导出中保持一致。",
+          "kicker": "让受众洞察数据可搜索",
+          "summary": "搜索和报表功能在 UI、后端服务和 CSV 导出中保持查询及过滤条件一致。",
           "sections": {
             "challenge": {
               "eyebrow": "挑战",
-              "title": "用户需要快速、一致且基于相似性的跨受众和渠道数据的搜索。",
-              "content": "广告主需要搜索受众和渠道记录、应用筛选条件、查看历史数据并导出结果。搜索行为在筛选、分页、历史报告和导出过程中必须保持一致。"
+              "title": "用户需要对受众及渠道数据进行快速、一致的相似性搜索。",
+              "content": "广告主需要搜索受众和渠道记录、应用过滤条件、查看历史数据并导出结果。搜索行为必须在过滤、分页、历史报表和导出之间保持一致。"
             },
             "architecture": {
-              "title": "整个堆栈的单一搜索合约",
+              "title": "搜索与报表功能",
               "nodes": {
                 "interface": {
                   "label": "搜索界面",
-                  "detail": "自动完成、无限滚动、日期筛选"
+                  "detail": "自动补全、无限滚动、日期过滤"
                 },
                 "api": {
                   "label": "API 开发",
-                  "detail": "分页和查询合同"
+                  "detail": "分页及查询契约"
                 },
                 "search": {
-                  "label": "数据查询",
-                  "detail": "历史数据和索引发现"
+                  "label": "数据检索",
+                  "detail": "历史数据及索引检索"
                 },
                 "exports": {
-                  "label": "报表和导出",
-                  "detail": "快速读取和支持过滤器的 CSV 输出"
+                  "label": "报表与导出",
+                  "detail": "遵循过滤条件的 CSV 输出"
+                }
+              }
+            },
+            "systemDiagram": {
+              "title": "搜索与报表概念",
+              "description": "搜索、探索及报表的概念示意图。",
+              "nodes": {
+                "records": {
+                  "label": "数据",
+                  "detail": "规范化、转换和加载数据"
+                },
+                "search": {
+                  "label": "搜索",
+                  "detail": "搜索相似的向量化条目"
+                },
+                "interface": {
+                  "label": "研究",
+                  "detail": "探索相似内容"
+                },
+                "exports": {
+                  "label": "报表",
+                  "detail": "导出结果供下游使用者使用"
                 }
               }
             },
             "progression": {
-              "title": "工程进展",
+              "title": "工程实施过程",
               "steps": {
                 "discover": {
-                  "label": "发现",
+                  "label": "探索",
                   "title": "定义受众工作流程",
-                  "content": "我为广告商研究定义了搜索、筛选、分页、历史报告和导出要求。"
+                  "content": "我为广告主研究定义搜索、过滤、分页、历史报表及导出需求。"
                 },
                 "connect": {
                   "label": "连接",
-                  "title": "搜索界面",
-                  "content": "集成搜索与报表功能，确保面向用户的行为一致。"
+                  "title": "集成搜索功能",
+                  "content": "我开发并集成搜索和报表功能，以支持一致的用户端行为。"
                 },
                 "interact": {
-                  "label": "相互影响",
+                  "label": "交互",
                   "title": "实现交互式搜索",
-                  "content": "我在 React 和 Next.js 中构建了服务器端自动完成、无限滚动、日期筛选和频道统计功能。"
+                  "content": "我使用 React 和 Next.js 构建服务端自动补全、无限滚动、日期过滤及渠道统计。"
                 },
                 "export": {
-                  "label": "出口",
-                  "title": "在文件导出中保留搜索筛选条件",
-                  "content": "流式 CSV 导出使用界面中的活动搜索和筛选参数。"
+                  "label": "导出",
+                  "title": "在文件导出中保留搜索过滤条件",
+                  "content": "流式 CSV 导出使用界面当前的搜索和过滤参数。"
                 },
                 "validate": {
-                  "label": "证实",
-                  "title": "测试搜索、筛选和导出功能",
-                  "content": "我验证了界面、API 边界、搜索基础架构和数据服务的行为，确保每条路径都能产生一致的结果。"
+                  "label": "验证",
+                  "title": "测试搜索、过滤和导出",
+                  "content": "我跨界面、API 边界、搜索基础设施和数据服务验证行为，确保各路径产生一致结果。"
                 }
               }
             },
             "outcome": {
-              "content": "用户可以搜索和分析受众数据，然后使用相同的搜索和筛选参数导出结果。"
+              "content": "用户可以搜索并分析受众数据，再使用相同的当前搜索和过滤参数导出结果。"
             }
           }
         },
         "10": {
-          "kicker": "保持海量上下文数据的可靠性",
+          "kicker": "确保大量上下文数据的可靠性",
           "summary": "用于 URL 规范化、元数据分类和处理故障恢复的数据摄取系统。",
           "sections": {
             "challenge": {
               "eyebrow": "可靠性问题",
-              "title": "不一致的URL使得数据匹配和合并变得困难。",
-              "content": "重复的URL和不一致的元数据导致记录匹配困难。异步处理也需要可靠的作业跟踪和恢复机制。"
+              "title": "URL 不一致导致数据难以匹配和合并",
+              "content": "重复 URL 和不一致的元数据使记录难以匹配。异步处理也需要可靠的任务跟踪及恢复机制。"
             },
             "pipeline": {
-              "title": "上下文管道",
+              "title": "上下文数据流水线",
               "steps": {
                 "ingest": {
-                  "label": "摄入",
-                  "title": "摄取网页、视频和频道数据",
-                  "content": "我协助开发了用于摄取网页、视频和频道数据以进行异步处理的工具。"
+                  "label": "摄取",
+                  "title": "摄取网页、视频及渠道数据",
+                  "content": "我参与开发用于异步处理的网页、视频和渠道数据摄取工具。"
                 },
                 "normalize": {
-                  "label": "标准化",
-                  "title": "对 URL 进行规范化，以实现一致的匹配",
-                  "content": "标准化 URL 格式和别名，以便匹配指向同一资源的记录。"
+                  "label": "规范化",
+                  "title": "规范化 URL 以实现一致匹配",
+                  "content": "我统一 URL 格式和别名，使指向同一资源的记录能够匹配。"
                 },
                 "dedupe": {
                   "label": "去重",
                   "title": "识别重复项并减少重复处理",
-                  "content": "去重和别名协调减少了冗余处理，同时保持了备用 URL 与其规范记录之间的关联。"
+                  "content": "我实现去重和数据规范化，以提高记录一致性。"
                 },
                 "classify": {
                   "label": "分类",
                   "title": "对规范化内容进行分类",
-                  "content": "批量处理将规范化的元数据传递给下游分类服务。"
+                  "content": "我参与数据处理中的元数据分类。"
                 },
                 "persist": {
-                  "label": "坚持",
-                  "title": "持久化元数据和处理状态",
-                  "content": "改进数据存储与一致性。"
+                  "label": "持久化",
+                  "title": "持久化元数据及处理状态",
+                  "content": "我改善元数据存储及数据一致性。"
                 },
                 "recover": {
                   "label": "恢复",
                   "title": "使故障可诊断",
-                  "content": "提高处理可靠性并改进故障诊断。"
+                  "content": "我提高处理可靠性并改善运营诊断。"
                 }
               }
             },
             "architecture": {
-              "title": "处理、持久化和恢复组件",
+              "title": "处理、持久化及恢复组件",
               "nodes": {
                 "urls": {
-                  "label": "URL规范化",
-                  "detail": "规范化、别名、解析、回退"
+                  "label": "URL 规范化",
+                  "detail": "规范化与记录匹配"
                 },
                 "services": {
                   "label": "数据处理",
-                  "detail": "批量处理和元数​​据持久化"
+                  "detail": "批处理与元数据持久化"
                 },
                 "serverless": {
-                  "label": "数据处理",
-                  "detail": "异步处理"
+                  "label": "云端处理",
+                  "detail": "异步工作负载"
                 },
                 "diagnostics": {
-                  "label": "运行监控",
-                  "detail": "日志记录、监控和故障调查"
+                  "label": "可观测性",
+                  "detail": "日志、监控和故障调查"
+                }
+              }
+            },
+            "systemDiagram": {
+              "title": "数据处理流水线",
+              "description": "数据检索、处理、存储及访问的概念概览。",
+              "nodes": {
+                "retrieval": {
+                  "label": "数据检索",
+                  "detail": "检索源记录"
+                },
+                "etl": {
+                  "label": "ETL",
+                  "detail": "转换并规范化数据"
+                },
+                "persist": {
+                  "label": "持久化",
+                  "detail": "存储处理后的记录"
+                },
+                "api": {
+                  "label": "API",
+                  "detail": "提供数据访问"
                 }
               }
             },
             "outcome": {
-              "content": "该工具支持识别和处理重复记录、重用已处理的元数据以及从失败的摄取作业中恢复。"
+              "content": "工具支持识别和处理重复记录、复用已处理元数据，以及从摄取任务失败中恢复。"
             }
           }
         },
         "11": {
-          "kicker": "连接分散的广告数据",
+          "kicker": "连接碎片化广告数据",
           "summary": "跨外部广告平台的广告主搜索、实体匹配、报表映射和导出。",
           "sections": {
             "challenge": {
-              "eyebrow": "整合差距",
-              "title": "不同的平台对同一业务的描述各不相同。",
-              "content": "外部广告平台采用不同的标识符、报表结构和命名规则。用户需要一致的搜索和报表功能。"
+              "eyebrow": "集成差距",
+              "title": "不同平台对同一企业的描述不同",
+              "content": "外部广告平台使用不同的标识符、报表结构及命名规范。用户需要一致的方法查找广告主、区分重复记录、映射广告位并检索报表数据。"
             },
             "architecture": {
-              "title": "提交前请核对清楚",
+              "title": "先对账再展示",
               "nodes": {
                 "platforms": {
                   "label": "外部平台",
-                  "detail": "外部广告平台"
+                  "detail": "广告数据源"
                 },
                 "resolution": {
                   "label": "实体解析",
-                  "detail": "来源限定选择和重复项消除"
+                  "detail": "带来源标识的选择及重复项消歧"
                 },
                 "pipelines": {
-                  "label": "数据管道",
-                  "detail": "数据处理"
+                  "label": "数据流水线",
+                  "detail": "数据转换和报表"
                 },
                 "workflows": {
                   "label": "产品工作流程",
-                  "detail": "搜索、图库、地图和 CSV 导出"
+                  "detail": "搜索、图库、映射及 CSV 导出"
+                }
+              }
+            },
+            "systemDiagram": {
+              "title": "广告数据集成",
+              "description": "集成外部来源数据的概念示意图。",
+              "nodes": {
+                "sources": {
+                  "label": "广告数据提供商",
+                  "detail": "源记录"
+                },
+                "integration": {
+                  "label": "数据集成",
+                  "detail": "实体匹配"
+                },
+                "workflows": {
+                  "label": "报表工作流程",
+                  "detail": "搜索和导出"
                 }
               }
             },
             "progression": {
-              "title": "一体化",
+              "title": "集成",
               "steps": {
                 "connect": {
                   "label": "连接",
-                  "title": "整合外部广告系统",
-                  "content": "开发了跨外部数据源的广告主及报表实体搜索功能。"
+                  "title": "集成外部广告系统",
+                  "content": "我构建跨外部广告数据源的广告主及报表实体搜索功能。"
                 },
                 "reconcile": {
-                  "label": "调和",
+                  "label": "对账",
                   "title": "解决实体差异",
-                  "content": "保留与广告主来源平台关联的广告主标识符，同时区分名称相同的记录。"
+                  "content": "我将广告主标识符与来源平台关联，同时区分同名记录。"
                 },
                 "sync": {
                   "label": "同步",
-                  "title": "协调报告数据",
-                  "content": "改进了数据转换和报表功能。"
+                  "title": "协调报表数据",
+                  "content": "我改善数据转换和报表功能。"
                 },
                 "present": {
                   "label": "展示",
-                  "title": "构建搜索、地图和导出接口",
-                  "content": "搜索结果、图库、地图和导出功能为来自两个平台的数据提供了一个通用界面。"
+                  "title": "构建搜索、映射与导出界面",
+                  "content": "搜索结果、图库、映射和导出为多来源数据提供统一界面。"
                 }
               }
             },
             "outcome": {
-              "content": "由此产生的工具使广告实体更容易浏览，目标信息更容易选择，同时保留了原始平台标识符及其相关的报告数据。"
+              "content": "这些工具使广告实体更易浏览、定向信息更易选择，同时保留原始平台标识符及其关联报表数据。"
             }
           }
         },
         "12": {
-          "kicker": "提高多服务平台的可靠性",
-          "summary": "为生产广告平台构建跨存储库基础设施、测试、可观测性和发布工作。",
+          "kicker": "提高多服务平台可靠性",
+          "summary": "面向生产广告平台的跨代码仓库基础设施、测试、可观测性和发布工作。",
           "sections": {
             "architecture": {
               "title": "跨服务边界的可靠性",
               "nodes": {
                 "frontend": {
                   "label": "前端",
-                  "detail": "扩大测试覆盖范围并改进基础设施。"
+                  "detail": "Cypress 及初步 Playwright 测试覆盖"
                 },
                 "apis": {
-                  "label": "应用程序 APIs",
-                  "detail": "API 开发"
+                  "label": "应用 API",
+                  "detail": "API 契约及服务配置改进"
                 },
                 "pipelines": {
                   "label": "数据处理",
-                  "detail": "数据处理"
+                  "detail": "ETL 和报表改进"
                 },
                 "infrastructure": {
-                  "label": "AWS 基础设施",
-                  "detail": "运行监控"
+                  "label": "云基础设施",
+                  "detail": "运营工具与监控"
                 }
               }
             },
@@ -725,59 +1053,81 @@
               "title": "运营贡献",
               "steps": {
                 "identify": {
-                  "label": "确认",
+                  "label": "识别",
                   "title": "跨服务追踪问题",
-                  "content": "调查应用与基础设施各层的生产环境问题。"
+                  "content": "我调查跨应用和基础设施层的生产问题。"
                 },
                 "improve": {
-                  "label": "提升",
-                  "title": "加强检测和基础设施建设",
-                  "content": "扩大测试覆盖范围并改进基础设施。"
+                  "label": "改进",
+                  "title": "加强测试及基础设施",
+                  "content": "我扩大 Cypress 覆盖率，引入 Playwright 测试，并参与基础设施和配置改进。"
                 },
                 "release": {
                   "label": "发布",
-                  "title": "协调跨存储库交付",
-                  "content": "我协调了多个代码库中的相关代码更改、框架安全更新和版本发布。"
+                  "title": "协调跨代码仓库交付",
+                  "content": "我协调多个代码仓库的相关代码变更、框架安全更新及发布。"
                 },
                 "monitor": {
-                  "label": "监视器",
-                  "title": "监控生产过程并调查故障",
-                  "content": "调查应用与基础设施各层的生产环境问题。"
+                  "label": "监控",
+                  "title": "监控生产环境并调查故障",
+                  "content": "我利用运营监控及发布后检查调查生产问题。"
                 }
               }
             },
             "outcome": {
-              "content": "这项工作包括扩大测试覆盖范围、改进无服务器处理、更新框架安全、修复服务配置、ETL 同步和协调发布。"
+              "content": "工作涵盖扩大测试覆盖率、改进基础设施、更新框架、改善数据处理和协调发布。"
             }
           }
         },
         "13": {
-          "kicker": "在复杂的产品中构建一致的界面",
-          "summary": "共享 React 组件、语义设计标记以及对 API 驱动的 UI 行为的一致处理。",
+          "kicker": "为复杂产品构建一致的界面",
+          "summary": "共享 React 组件、语义化设计令牌以及 API 驱动 UI 行为的一致处理。",
           "sections": {
             "challenge": {
               "eyebrow": "产品挑战",
-              "title": "分析功能需要一致的 UI 组件和行为",
-              "content": "随着新的数据集和工作流程的出现，仪表盘、表格、图库和搜索工具也在不断发展。界面需要可重用的组件，以确保不同功能之间的行为标准化。"
+              "title": "分析功能需要一致的 UI 组件与行为",
+              "content": "仪表板、表格、图库和搜索工具与新数据集和工作流程同步发展。界面需要可复用组件，以标准化不同功能之间的行为。"
             },
             "architecture": {
-              "title": "共享组件和设计令牌",
+              "title": "共享组件与设计令牌",
               "nodes": {
                 "tokens": {
-                  "label": "语义标记",
-                  "detail": "共享视觉语言和Material UI变体"
+                  "label": "语义化令牌",
+                  "detail": "共享视觉语言及 Material UI 变体"
                 },
                 "patterns": {
                   "label": "交互模式",
-                  "detail": "自动完成、筛选、分页和加载状态"
+                  "detail": "自动补全、过滤、分页和加载状态"
                 },
                 "integration": {
                   "label": "数据集成",
-                  "detail": "API 响应、分页和前端状态管理"
+                  "detail": "API 响应、分页及前端状态管理"
                 },
                 "coverage": {
-                  "label": "回归覆盖率",
+                  "label": "回归测试覆盖",
                   "detail": "Jest、Cypress 和 Playwright 验证"
+                }
+              }
+            },
+            "systemDiagram": {
+              "title": "共享界面架构",
+              "description": "设计令牌、可复用组件、应用数据与产品界面之间的关系。",
+              "nodes": {
+                "tokens": {
+                  "label": "设计系统",
+                  "detail": "共享视觉规则"
+                },
+                "api": {
+                  "label": "应用数据",
+                  "detail": "API 响应与前端状态"
+                },
+                "components": {
+                  "label": "可复用组件",
+                  "detail": "可复用交互模式"
+                },
+                "interfaces": {
+                  "label": "产品界面",
+                  "detail": "仪表板、表格、图库及搜索"
                 }
               }
             },
@@ -785,47 +1135,47 @@
               "title": "设计系统演进",
               "steps": {
                 "audit": {
-                  "label": "审计",
-                  "title": "找出反复出现的用户体验问题",
-                  "content": "我发现仪表盘、表格、图库、搜索、筛选器和加载状态存在不一致之处。"
+                  "label": "审查",
+                  "title": "查找反复出现的 UX 问题",
+                  "content": "我识别仪表板、表格、图库、搜索、过滤及加载状态中的不一致问题。"
                 },
                 "systemize": {
                   "label": "系统化",
-                  "title": "构建可重用的接口模式",
-                  "content": "语义标记、Material UI 变体和共享的 React 组件取代了不一致的实现。"
+                  "title": "构建可复用界面模式",
+                  "content": "语义化令牌、Material UI 变体和共享 React 组件替代了不一致的实现。"
                 },
                 "integrate": {
-                  "label": "整合",
-                  "title": "将消费者与应用程序 APIs 集成",
-                  "content": "我实现了 API 响应、分页、自动完成和导出功能的组件状态处理。"
+                  "label": "集成",
+                  "title": "将调用方与应用 API 集成",
+                  "content": "我实现组件对 API 响应、分页、自动补全和导出功能的状态处理。"
                 },
                 "validate": {
-                  "label": "证实",
-                  "title": "测试用户界面功能",
-                  "content": "Jest、Cypress 和 Playwright 覆盖率验证了认证路径并减少了回归。"
+                  "label": "验证",
+                  "title": "测试 UI 功能",
+                  "content": "我开发 Jest、Cypress 和 Playwright 测试以验证应用行为。"
                 }
               }
             },
             "outcome": {
-              "content": "共享的 React 组件和 UI 模式减少了重复的实现，并标准化了搜索、筛选和报告界面。"
+              "content": "共享 React 组件和 UI 模式减少重复实现，并标准化搜索、过滤及报表界面。"
             }
           }
         }
       },
       "description": {
-        "1": "医疗保健产品的临床研究设计特性、协作工作流程、服务集成和交付改进",
-        "2": "针对Cams视频、聊天、发现和会话工作流程的前端现代化和实时产品开发",
-        "3": "开发包含公共信息和居民调查的城市规划网站",
-        "4": "为一家Bay Area设计机构提供响应式网站开发、布局设计和内容组织服务",
-        "5": "利用研究设计数据创建可筛选报告的分析概念验证",
-        "6": "支持组织特定身份验证要求的身份提供商无关的 SSO 工作",
-        "7": "人工智能汽车库存产品的营销网站实施",
-        "8": "为一款专注于复杂晶格结构可视化的几何建模产品开发前端原型。",
-        "9": "搜索、筛选、分析和导出功能的改进，使受众和渠道的发现速度更快、更可靠。",
-        "10": "异步摄取作业的 URL 规范化、元数据处理、重复检测和恢复工具",
-        "11": "报告、实体搜索、广告系列控制和导出工作流程连接了广告运营数据",
-        "12": "测试、基础设施、可观测性、安全性和发布方面的改进降低了平台风险",
-        "13": "可重用的 React 组件、设计系统更新以及对搜索、筛选、仪表板和 UI 交互的改进"
+        "1": "临床研究设计全栈功能、响应式界面、PostgreSQL 数据建模、测试及部署流程",
+        "2": "前端架构、技术领导、React 和 Next.js 渐进式迁移、直播视频及实时会话开发",
+        "3": "市政规划网站的定制 WordPress 主题、公共调查、响应式设计及技术领导",
+        "4": "为设计机构提供定制 WordPress 开发、SVG 动画、响应式布局及 Webpack/SCSS 构建工具",
+        "5": "基于 Flask 和 Pandas 的独立分析服务，用于可配置临床研究报表及可扩展性评估",
+        "6": "Azure AD B2C 身份联合、定制 XML 身份验证策略、SAML 和 OAuth 集成、账户配置及 API 身份验证",
+        "7": "AI 汽车库存产品营销网站实现",
+        "8": "React 和 Three.js 前端架构、WebGL 可视化及晶格结构交互操作",
+        "9": "改善搜索、过滤、分析和导出，使受众与渠道发现更快、更可靠",
+        "10": "URL 规范化、元数据处理、重复检测及异步摄取任务恢复工具",
+        "11": "连接广告运营数据的报表、实体搜索、广告活动控制及导出流程",
+        "12": "降低平台风险的测试、基础设施、可观测性、安全及发布改进",
+        "13": "可复用 React 组件、设计系统更新及搜索、过滤、仪表板和 UI 交互改进"
       }
     }
   }

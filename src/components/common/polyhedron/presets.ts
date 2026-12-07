@@ -15,6 +15,6 @@ export const mutedBackgroundPreset = {
 } satisfies Partial<MeshBackgroundProps>;
 
 export const pageEndingPreset = {
-  speed: 0.03, density: 6, stripDepth: 0.196, stripPosition: 0.83,
+  speed: 0.045, density: 6, stripDepth: 0.196, stripPosition: 0.83,
   vertexGlow: 0.65, edgeGlow: 0.26, depthContrast: 2.9,
 } satisfies Partial<MeshBackgroundProps>;

@@ -5,6 +5,7 @@ import styles from "./styles.module.scss";
 import { PageHeading } from "@components/common/page-heading";
 import { getSkillsForProject } from "@service/project/selectors";
 import { SkillPills } from "@components/common/skill-pills";
+import { ParallaxLayer } from "@components/common/parallax-layer";
 
 interface ProjectHeaderProps {
   project: Project;
@@ -17,10 +18,12 @@ export const ProjectHeader = ({ project }: ProjectHeaderProps) => {
 
   return (
     <header className={styles.hero}>
-      <PositionedPolyhedron className={styles.backgroundPolyhedron}
-        placement={{ top: 0, right: 0, width: "32%", height: "320px" }}
-        vertexCount={18} initialSpinSpeed={0.06} objectOpacity={0.45}
-        glowIntensity={0.3} depthContrast={1.3} fillRatio={0.9} />
+      <ParallaxLayer className={styles.backgroundPolyhedron} speed="fast">
+        <PositionedPolyhedron
+          placement={{ top: 0, left: 0, width: "100%", height: "100%" }}
+          vertexCount={18} initialSpinSpeed={0.06} objectOpacity={0.45}
+          glowIntensity={0.3} depthContrast={1.3} fillRatio={0.9} />
+      </ParallaxLayer>
       <div className={styles.container}>
         <PageHeading
           className={styles.copy}

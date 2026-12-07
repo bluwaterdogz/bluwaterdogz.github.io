@@ -9,7 +9,7 @@ interface ThemeState {
 
 const initialTheme = (): Theme => {
   const savedTheme = window.localStorage.getItem("theme");
-  return savedTheme === "dark" ? "dark" : "light";
+  return savedTheme === "light" ? "light" : "dark";
 };
 
 const applyTheme = (theme: Theme) => {

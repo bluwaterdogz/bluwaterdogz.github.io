@@ -1,0 +1,32 @@
+@use "../../../styles/variables" as *;
+
+.layer {
+  animation: parallax linear both;
+  animation-timeline: scroll(root block);
+  pointer-events: none;
+  will-change: translate;
+}
+
+.slow {
+  --parallax-start: -#{$space * 3};
+  --parallax-end: #{$space * 3};
+  animation-range: 0 100%;
+}
+
+.fast {
+  --parallax-start: 0;
+  --parallax-end: #{$space * 7.5};
+  animation-range: 0 #{$space * 60};
+}
+
+@keyframes parallax {
+  from { translate: 0 var(--parallax-start); }
+  to { translate: 0 var(--parallax-end); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .layer {
+    animation: none;
+    translate: none;
+  }
+}

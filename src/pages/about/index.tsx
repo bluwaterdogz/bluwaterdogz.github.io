@@ -14,7 +14,6 @@ const allSkillGroups = skillGroupings;
 
 export const AboutPage = () => {
   const { t } = useTranslation();
-
   return (
     <PageShell
       background={<PageBackground />}
